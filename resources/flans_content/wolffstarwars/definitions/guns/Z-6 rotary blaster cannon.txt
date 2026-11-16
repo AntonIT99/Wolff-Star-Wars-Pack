@@ -50,10 +50,8 @@ NumGenericAttachmentSlots 1
 
 // Sounds
 WarmupSound z6blasterwarmup
-SpinSound MinigunSpin
 CooldownSound z6blastercooldown
 WarmupSoundLength 13
-SpinSoundLength 9
 ShootSound z6blastershoot
 SoundLength 30
 ReloadSound MG42Reload
