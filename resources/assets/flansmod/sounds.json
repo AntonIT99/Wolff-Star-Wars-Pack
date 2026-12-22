@@ -213,5 +213,11 @@
     "sounds": [
       "flansmod:stg44shoot"
     ]
+  },
+  "creeperexplode": {
+    "category": "player",
+    "sounds": [
+      "flansmod:creeperexplode"
+    ]
   }
 }
