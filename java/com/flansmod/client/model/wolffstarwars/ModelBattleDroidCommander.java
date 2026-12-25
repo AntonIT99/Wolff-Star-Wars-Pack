@@ -9,76 +9,75 @@
 
 package com.flansmod.client.model.wolffstarwars; //Path where the model is located
 
-import com.flansmod.client.model.ModelCustomArmour;
 import com.flansmod.client.tmt.ModelRendererTurbo;
 
-public class ModelBattleDroidCommander extends ModelCustomArmour //Same as Filename
+public class ModelBattleDroidCommander extends ModelBattleDroidBase //Same as Filename
 {
 	int textureX = 128;
 	int textureY = 128;
 
 	public ModelBattleDroidCommander() //Same as Filename
 	{
-		headModel = new ModelRendererTurbo[14];
-		headModel[0] = new ModelRendererTurbo(this, 25, 1, textureX, textureY); // Box 9
-		headModel[1] = new ModelRendererTurbo(this, 33, 1, textureX, textureY); // Box 10
-		headModel[2] = new ModelRendererTurbo(this, 49, 1, textureX, textureY); // Box 11
-		headModel[3] = new ModelRendererTurbo(this, 57, 1, textureX, textureY); // Box 12
-		headModel[4] = new ModelRendererTurbo(this, 65, 1, textureX, textureY); // Box 13
-		headModel[5] = new ModelRendererTurbo(this, 73, 1, textureX, textureY); // Box 14
-		headModel[6] = new ModelRendererTurbo(this, 81, 1, textureX, textureY); // Box 17
-		headModel[7] = new ModelRendererTurbo(this, 89, 1, textureX, textureY); // Box 18
-		headModel[8] = new ModelRendererTurbo(this, 97, 1, textureX, textureY); // Box 20
-		headModel[9] = new ModelRendererTurbo(this, 121, 49, textureX, textureY); // Box 115
-		headModel[10] = new ModelRendererTurbo(this, 17, 57, textureX, textureY); // Box 116
-		headModel[11] = new ModelRendererTurbo(this, 1, 82, textureX, textureY); // Box 118
-		headModel[12] = new ModelRendererTurbo(this, 1, 94, textureX, textureY); // Box 119
-		headModel[13] = new ModelRendererTurbo(this, 25, 57, textureX, textureY); // Box 99
+		headModel = new ModelRendererTurbo[13];
+		bodyModel = new ModelRendererTurbo[38];
+		bodyModel[37] = new ModelRendererTurbo(this, 25, 1, textureX, textureY); // Box 9
+		headModel[0] = new ModelRendererTurbo(this, 33, 1, textureX, textureY); // Box 10
+		headModel[1] = new ModelRendererTurbo(this, 49, 1, textureX, textureY); // Box 11
+		headModel[2] = new ModelRendererTurbo(this, 57, 1, textureX, textureY); // Box 12
+		headModel[3] = new ModelRendererTurbo(this, 65, 1, textureX, textureY); // Box 13
+		headModel[4] = new ModelRendererTurbo(this, 73, 1, textureX, textureY); // Box 14
+		headModel[5] = new ModelRendererTurbo(this, 81, 1, textureX, textureY); // Box 17
+		headModel[6] = new ModelRendererTurbo(this, 89, 1, textureX, textureY); // Box 18
+		headModel[7] = new ModelRendererTurbo(this, 97, 1, textureX, textureY); // Box 20
+		headModel[8] = new ModelRendererTurbo(this, 121, 49, textureX, textureY); // Box 115
+		headModel[9] = new ModelRendererTurbo(this, 17, 57, textureX, textureY); // Box 116
+		headModel[10] = new ModelRendererTurbo(this, 1, 82, textureX, textureY); // Box 118
+		headModel[11] = new ModelRendererTurbo(this, 1, 94, textureX, textureY); // Box 119
+		headModel[12] = new ModelRendererTurbo(this, 25, 57, textureX, textureY); // Box 99
 
-		headModel[0].addShapeBox(-0.5F, -7F, 0.5F, 1, 7, 1, 0F, 0F, 0.0F, -0.2F, 0F, 0F, -0.2F, 0F, 0F, -0.2F, 0F, 0F, -0.2F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F); // Box 9
+		bodyModel[37].addShapeBox(-0.5F, -7F, 0.5F, 1, 7, 1, 0F, 0F, 0.0F, -0.2F, 0F, 0F, -0.2F, 0F, 0F, -0.2F, 0F, 0F, -0.2F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F); // Box 9
+		bodyModel[37].setRotationPoint(0F, 0F, 0F);
+
+		headModel[0].addShapeBox(-1F, -8F, -3.5F, 2, 3, 4, 0F, -0.5F, -4.5F, 0.5F, -0.5F, -4.5F, 0.5F, 0F, 0F, -1F, 0F, 0F, -1F, -0.25F, 2F, 0F, -0.25F, 2F, 0F, 0F, -2F, 0F, 0F, -2F, 0F); // Box 10
 		headModel[0].setRotationPoint(0F, 0F, 0F);
 
-		headModel[1].addShapeBox(-1F, -8F, -3.5F, 2, 3, 4, 0F, -0.5F, -4.5F, 0.5F, -0.5F, -4.5F, 0.5F, 0F, 0F, -1F, 0F, 0F, -1F, -0.25F, 2F, 0F, -0.25F, 2F, 0F, 0F, -2F, 0F, 0F, -2F, 0F); // Box 10
+		headModel[1].addShapeBox(-1F, -8F, 0.5F, 2, 1, 1, 0F, 0F, 0.0F, 1F, 0F, 0F, 1F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F); // Box 11
 		headModel[1].setRotationPoint(0F, 0F, 0F);
 
-		headModel[2].addShapeBox(-1F, -8F, 0.5F, 2, 1, 1, 0F, 0F, 0.0F, 1F, 0F, 0F, 1F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F); // Box 11
+		headModel[2].addShapeBox(-0.5F, -7F, 1.5F, 1, 2, 2, 0F, 0F, 0.0F, 0F, 0F, 0F, 0F, 0F, 0F, -1F, 0F, 0F, -1F, 0F, -1F, -0.75F, 0F, -1F, -0.75F, 0F, -1.5F, -0.67F, 0F, -1.5F, -0.67F); // Box 12
 		headModel[2].setRotationPoint(0F, 0F, 0F);
 
-		headModel[3].addShapeBox(-0.5F, -7F, 1.5F, 1, 2, 2, 0F, 0F, 0.0F, 0F, 0F, 0F, 0F, 0F, 0F, -1F, 0F, 0F, -1F, 0F, -1F, -0.75F, 0F, -1F, -0.75F, 0F, -1.5F, -0.67F, 0F, -1.5F, -0.67F); // Box 12
+		headModel[3].addShapeBox(-1F, -8F, 1.5F, 2, 1, 1, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, -1F, 0F, 0F, -1F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F); // Box 13
 		headModel[3].setRotationPoint(0F, 0F, 0F);
 
-		headModel[4].addShapeBox(-1F, -8F, 1.5F, 2, 1, 1, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, -1F, 0F, 0F, -1F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F); // Box 13
+		headModel[4].addShapeBox(0.25F, -7F, 1.5F, 1, 2, 2, 0F, -0.25F, 0.0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, -1F, -0.25F, 0F, -1F, -0.25F, 0F, -1.5F, -0.25F, 0F, -1.5F, -0.25F, -0.5F, 0F, -0.25F, -0.5F, 0F); // Box 14
 		headModel[4].setRotationPoint(0F, 0F, 0F);
 
-		headModel[5].addShapeBox(0.25F, -7F, 1.5F, 1, 2, 2, 0F, -0.25F, 0.0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, -1F, -0.25F, 0F, -1F, -0.25F, 0F, -1.5F, -0.25F, 0F, -1.5F, -0.25F, -0.5F, 0F, -0.25F, -0.5F, 0F); // Box 14
+		headModel[5].addShapeBox(-0.5F, -7F, 0.5F, 1, 1, 1, 0F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F); // Box 17
 		headModel[5].setRotationPoint(0F, 0F, 0F);
 
-		headModel[6].addShapeBox(-0.5F, -7F, 0.5F, 1, 1, 1, 0F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F); // Box 17
+		headModel[6].addShapeBox(-0.5F, -7.4F, 0.5F, 1, 1, 1, 0F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F); // Box 18
 		headModel[6].setRotationPoint(0F, 0F, 0F);
 
-		headModel[7].addShapeBox(-0.5F, -7.4F, 0.5F, 1, 1, 1, 0F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F); // Box 18
+		headModel[7].addShapeBox(-0.5F, -6.6F, 0.5F, 1, 1, 1, 0F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, -0.25F); // Box 20
 		headModel[7].setRotationPoint(0F, 0F, 0F);
 
-		headModel[8].addShapeBox(-0.5F, -6.6F, 0.5F, 1, 1, 1, 0F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, 0.1F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, -0.25F, 0.75F, -0.3F, -0.25F); // Box 20
+		headModel[8].addShapeBox(-1.25F, -7F, 1.5F, 1, 2, 2, 0F, -0.25F, 0.0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, -1F, -0.25F, 0F, -1F, -0.25F, 0F, -1.5F, -0.25F, 0F, -1.5F, -0.25F, -0.5F, 0F, -0.25F, -0.5F, 0F); // Box 115
 		headModel[8].setRotationPoint(0F, 0F, 0F);
 
-		headModel[9].addShapeBox(-1.25F, -7F, 1.5F, 1, 2, 2, 0F, -0.25F, 0.0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, -1F, -0.25F, 0F, -1F, -0.25F, 0F, -1.5F, -0.25F, 0F, -1.5F, -0.25F, -0.5F, 0F, -0.25F, -0.5F, 0F); // Box 115
+		headModel[9].addShapeBox(-0.5F, -8F, -1.5F, 1, 1, 1, 0F, 0F, -0.9F, -0.25F, 0F, -0.9F, -0.25F, 0.5F, 0F, 0F, 0.5F, 0F, 0F, 0F, 1F, -0.25F, 0F, 1F, -0.25F, 0F, 0F, 0F, 0F, 0F, 0F); // Box 116
 		headModel[9].setRotationPoint(0F, 0F, 0F);
 
-		headModel[10].addShapeBox(-0.5F, -8F, -1.5F, 1, 1, 1, 0F, 0F, -0.9F, -0.25F, 0F, -0.9F, -0.25F, 0.5F, 0F, 0F, 0.5F, 0F, 0F, 0F, 1F, -0.25F, 0F, 1F, -0.25F, 0F, 0F, 0F, 0F, 0F, 0F); // Box 116
+		headModel[10].addShapeBox(-0.75F, -6.75F, -11.5F, 10, 1, 10, 0F, 0F, -0.35F, -9.75F, -9.6F, -0.35F, -9.75F, -9.6F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, -10F, -9.6F, 0F, -10F, -9.6F, 0F, 0F, 0F, 0F, 0F); // Box 118
 		headModel[10].setRotationPoint(0F, 0F, 0F);
 
-		headModel[11].addShapeBox(-0.75F, -6.75F, -11.5F, 10, 1, 10, 0F, 0F, -0.35F, -9.75F, -9.6F, -0.35F, -9.75F, -9.6F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, -10F, -9.6F, 0F, -10F, -9.6F, 0F, 0F, 0F, 0F, 0F); // Box 118
+		headModel[11].addShapeBox(0.35F, -6.75F, -11.5F, 10, 1, 10, 0F, 0F, -0.35F, -9.75F, -9.6F, -0.35F, -9.75F, -9.6F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, -10F, -9.6F, 0F, -10F, -9.6F, 0F, 0F, 0F, 0F, 0F); // Box 119
 		headModel[11].setRotationPoint(0F, 0F, 0F);
 
-		headModel[12].addShapeBox(0.35F, -6.75F, -11.5F, 10, 1, 10, 0F, 0F, -0.35F, -9.75F, -9.6F, -0.35F, -9.75F, -9.6F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, -10F, -9.6F, 0F, -10F, -9.6F, 0F, 0F, 0F, 0F, 0F); // Box 119
+		headModel[12].addShapeBox(-0.5F, -5F, -3.5F, 1, 1, 1, 0F, -0.15F, -1.75F, 0.4F, -0.15F, -1.75F, 0.4F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 1F, 0F, 0F, 1F, 0F, 0F, 0F, 0F, 0F, 0F, 0F); // Box 99
 		headModel[12].setRotationPoint(0F, 0F, 0F);
 
-		headModel[13].addShapeBox(-0.5F, -5F, -3.5F, 1, 1, 1, 0F, -0.15F, -1.75F, 0.4F, -0.15F, -1.75F, 0.4F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 1F, 0F, 0F, 1F, 0F, 0F, 0F, 0F, 0F, 0F, 0F); // Box 99
-		headModel[13].setRotationPoint(0F, 0F, 0F);
 
-
-		bodyModel = new ModelRendererTurbo[37];
 		bodyModel[0] = new ModelRendererTurbo(this, 1, 1, textureX, textureY); // Import 
 		bodyModel[1] = new ModelRendererTurbo(this, 105, 1, textureX, textureY); // Box 22
 		bodyModel[2] = new ModelRendererTurbo(this, 33, 9, textureX, textureY); // Box 23
@@ -229,19 +228,20 @@ public class ModelBattleDroidCommander extends ModelCustomArmour //Same as Filen
 		bodyModel[36].setRotationPoint(0F, 0F, 0F);
 
 
-		leftArmModel = new ModelRendererTurbo[12];
+		leftArmModel = new ModelRendererTurbo[4];
+		leftForearmModel = new ModelRendererTurbo[8];
 		leftArmModel[0] = new ModelRendererTurbo(this, 121, 9, textureX, textureY); // Box 38
 		leftArmModel[1] = new ModelRendererTurbo(this, 33, 17, textureX, textureY); // Box 39
 		leftArmModel[2] = new ModelRendererTurbo(this, 41, 17, textureX, textureY); // Box 40
 		leftArmModel[3] = new ModelRendererTurbo(this, 73, 17, textureX, textureY); // Box 44
-		leftArmModel[4] = new ModelRendererTurbo(this, 81, 17, textureX, textureY); // Box 45
-		leftArmModel[5] = new ModelRendererTurbo(this, 73, 41, textureX, textureY); // Box 92
-		leftArmModel[6] = new ModelRendererTurbo(this, 81, 41, textureX, textureY); // Box 93
-		leftArmModel[7] = new ModelRendererTurbo(this, 89, 41, textureX, textureY); // Box 94
-		leftArmModel[8] = new ModelRendererTurbo(this, 97, 41, textureX, textureY); // Box 97
-		leftArmModel[9] = new ModelRendererTurbo(this, 105, 41, textureX, textureY); // Box 98
-		leftArmModel[10] = new ModelRendererTurbo(this, 113, 41, textureX, textureY); // Box 99
-		leftArmModel[11] = new ModelRendererTurbo(this, 121, 41, textureX, textureY); // Box 100
+		leftForearmModel[0] = new ModelRendererTurbo(this, 81, 17, textureX, textureY); // Box 45
+		leftForearmModel[1] = new ModelRendererTurbo(this, 73, 41, textureX, textureY); // Box 92
+		leftForearmModel[2] = new ModelRendererTurbo(this, 81, 41, textureX, textureY); // Box 93
+		leftForearmModel[3] = new ModelRendererTurbo(this, 89, 41, textureX, textureY); // Box 94
+		leftForearmModel[4] = new ModelRendererTurbo(this, 97, 41, textureX, textureY); // Box 97
+		leftForearmModel[5] = new ModelRendererTurbo(this, 105, 41, textureX, textureY); // Box 98
+		leftForearmModel[6] = new ModelRendererTurbo(this, 113, 41, textureX, textureY); // Box 99
+		leftForearmModel[7] = new ModelRendererTurbo(this, 121, 41, textureX, textureY); // Box 100
 
 		leftArmModel[0].addShapeBox(-0.5F, 2.25F, -0.5F, 1, 2, 2, 0F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, 0F, 0F, -0.75F, 0F, 0F, -0.75F, 0F, 0F, -0.75F, 0F); // Box 38
 		leftArmModel[0].setRotationPoint(0F, 0F, 0F);
@@ -255,44 +255,45 @@ public class ModelBattleDroidCommander extends ModelCustomArmour //Same as Filen
 		leftArmModel[3].addShapeBox(-0.5F, 0F, -0.5F, 1, 3, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F); // Box 44
 		leftArmModel[3].setRotationPoint(0F, 0F, 0F);
 
-		leftArmModel[4].addShapeBox(-0.5F, 5F, -0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F); // Box 45
-		leftArmModel[4].setRotationPoint(0F, 0F, 0F);
+		leftForearmModel[0].addShapeBox(-0.5F, 5F, -0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F); // Box 45
+		leftForearmModel[0].setRotationPoint(0F, 0F, 0F);
 
-		leftArmModel[5].addShapeBox(-0.5F, 6F, -0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -1.25F, 0F, 0F, -1.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -1.25F, 0F, 0.5F, -1.25F); // Box 92
-		leftArmModel[5].setRotationPoint(0F, 0F, 0F);
+		leftForearmModel[1].addShapeBox(-0.5F, 6F, -0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -1.25F, 0F, 0F, -1.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -1.25F, 0F, 0.5F, -1.25F); // Box 92
+		leftForearmModel[1].setRotationPoint(0F, 0F, 0F);
 
-		leftArmModel[6].addShapeBox(-0.25F, 8.5F, 0.5F, 1, 2, 2, 0F, -0.25F, 0.0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F); // Box 93
-		leftArmModel[6].setRotationPoint(0F, 0F, 0F);
+		leftForearmModel[2].addShapeBox(-0.25F, 8.5F, 0.5F, 1, 2, 2, 0F, -0.25F, 0.0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F); // Box 93
+		leftForearmModel[2].setRotationPoint(0F, 0F, 0F);
 
-		leftArmModel[7].addShapeBox(-0.5F, 7.5F, -0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F); // Box 94
-		leftArmModel[7].setRotationPoint(0F, 0F, 0F);
+		leftForearmModel[3].addShapeBox(-0.5F, 7.5F, -0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F); // Box 94
+		leftForearmModel[3].setRotationPoint(0F, 0F, 0F);
 
-		leftArmModel[8].addShapeBox(-0.5F, 6F, 0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -1.25F, 0F, 0F, -1.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -1.25F, 0F, 0.5F, -1.25F); // Box 97
-		leftArmModel[8].setRotationPoint(0F, 0F, 0F);
+		leftForearmModel[4].addShapeBox(-0.5F, 6F, 0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -1.25F, 0F, 0F, -1.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -1.25F, 0F, 0.5F, -1.25F); // Box 97
+		leftForearmModel[4].setRotationPoint(0F, 0F, 0F);
 
-		leftArmModel[9].addShapeBox(-0.25F, 8.75F, -0.5F, 1, 1, 2, 0F, -0.25F, -0.75F, -0.25F, -0.25F, -0.75F, -0.25F, -0.25F, -0.75F, -0.25F, -0.25F, -0.75F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F); // Box 98
-		leftArmModel[9].setRotationPoint(0F, 0F, 0F);
+		leftForearmModel[5].addShapeBox(-0.25F, 8.75F, -0.5F, 1, 1, 2, 0F, -0.25F, -0.75F, -0.25F, -0.25F, -0.75F, -0.25F, -0.25F, -0.75F, -0.25F, -0.25F, -0.75F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F); // Box 98
+		leftForearmModel[5].setRotationPoint(0F, 0F, 0F);
 
-		leftArmModel[10].addShapeBox(-1F, 8F, 0F, 1, 2, 2, 0F, 0F, 0F, -0.25F, -0.5F, 0F, -0.25F, -0.5F, 0F, -1.25F, 0F, 0F, -1.25F, 0F, 0.5F, -0.25F, -0.5F, 0.5F, -0.25F, -0.5F, 0.5F, -1.25F, 0F, 0.5F, -1.25F); // Box 99
-		leftArmModel[10].setRotationPoint(0F, 0F, 0F);
+		leftForearmModel[6].addShapeBox(-1F, 8F, 0F, 1, 2, 2, 0F, 0F, 0F, -0.25F, -0.5F, 0F, -0.25F, -0.5F, 0F, -1.25F, 0F, 0F, -1.25F, 0F, 0.5F, -0.25F, -0.5F, 0.5F, -0.25F, -0.5F, 0.5F, -1.25F, 0F, 0.5F, -1.25F); // Box 99
+		leftForearmModel[6].setRotationPoint(0F, 0F, 0F);
 
-		leftArmModel[11].addShapeBox(-0.25F, 8.5F, -0.5F, 1, 2, 2, 0F, -0.25F, 0.0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F); // Box 100
-		leftArmModel[11].setRotationPoint(0F, 0F, 0F);
+		leftForearmModel[7].addShapeBox(-0.25F, 8.5F, -0.5F, 1, 2, 2, 0F, -0.25F, 0.0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F); // Box 100
+		leftForearmModel[7].setRotationPoint(0F, 0F, 0F);
 
 
-		rightArmModel = new ModelRendererTurbo[12];
+		rightArmModel = new ModelRendererTurbo[4];
+		rightForearmModel = new ModelRendererTurbo[8];
 		rightArmModel[0] = new ModelRendererTurbo(this, 49, 17, textureX, textureY); // Box 41
 		rightArmModel[1] = new ModelRendererTurbo(this, 57, 17, textureX, textureY); // Box 42
 		rightArmModel[2] = new ModelRendererTurbo(this, 65, 17, textureX, textureY); // Box 43
 		rightArmModel[3] = new ModelRendererTurbo(this, 89, 17, textureX, textureY); // Box 46
-		rightArmModel[4] = new ModelRendererTurbo(this, 1, 49, textureX, textureY); // Box 101
-		rightArmModel[5] = new ModelRendererTurbo(this, 9, 49, textureX, textureY); // Box 102
-		rightArmModel[6] = new ModelRendererTurbo(this, 17, 49, textureX, textureY); // Box 103
-		rightArmModel[7] = new ModelRendererTurbo(this, 25, 49, textureX, textureY); // Box 104
-		rightArmModel[8] = new ModelRendererTurbo(this, 33, 49, textureX, textureY); // Box 105
-		rightArmModel[9] = new ModelRendererTurbo(this, 41, 49, textureX, textureY); // Box 106
-		rightArmModel[10] = new ModelRendererTurbo(this, 49, 49, textureX, textureY); // Box 107
-		rightArmModel[11] = new ModelRendererTurbo(this, 57, 49, textureX, textureY); // Box 108
+		rightForearmModel[0] = new ModelRendererTurbo(this, 1, 49, textureX, textureY); // Box 101
+		rightForearmModel[1] = new ModelRendererTurbo(this, 9, 49, textureX, textureY); // Box 102
+		rightForearmModel[2] = new ModelRendererTurbo(this, 17, 49, textureX, textureY); // Box 103
+		rightForearmModel[3] = new ModelRendererTurbo(this, 25, 49, textureX, textureY); // Box 104
+		rightForearmModel[4] = new ModelRendererTurbo(this, 33, 49, textureX, textureY); // Box 105
+		rightForearmModel[5] = new ModelRendererTurbo(this, 41, 49, textureX, textureY); // Box 106
+		rightForearmModel[6] = new ModelRendererTurbo(this, 49, 49, textureX, textureY); // Box 107
+		rightForearmModel[7] = new ModelRendererTurbo(this, 57, 49, textureX, textureY); // Box 108
 
 		rightArmModel[0].addShapeBox(-0.5F, 2.25F, -0.5F, 1, 2, 2, 0F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, 0F, 0F, -0.75F, 0F, 0F, -0.75F, 0F, 0F, -0.75F, 0F); // Box 41
 		rightArmModel[0].setRotationPoint(0F, 0F, 0F);
@@ -306,32 +307,34 @@ public class ModelBattleDroidCommander extends ModelCustomArmour //Same as Filen
 		rightArmModel[3].addShapeBox(-0.5F, 0F, -0.5F, 1, 3, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F); // Box 46
 		rightArmModel[3].setRotationPoint(0F, 0F, 0F);
 
-		rightArmModel[4].addShapeBox(-0.5F, 5F, -0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F); // Box 101
-		rightArmModel[4].setRotationPoint(0F, 0F, 0F);
+		rightForearmModel[0].addShapeBox(-0.5F, 5F, -0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F); // Box 101
+		rightForearmModel[0].setRotationPoint(0F, 0F, 0F);
 
-		rightArmModel[5].addShapeBox(-0.5F, 6F, -0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -1.25F, 0F, 0F, -1.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -1.25F, 0F, 0.5F, -1.25F); // Box 102
-		rightArmModel[5].setRotationPoint(0F, 0F, 0F);
+		rightForearmModel[1].addShapeBox(-0.5F, 6F, -0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -1.25F, 0F, 0F, -1.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -1.25F, 0F, 0.5F, -1.25F); // Box 102
+		rightForearmModel[1].setRotationPoint(0F, 0F, 0F);
 
-		rightArmModel[6].addShapeBox(-0.5F, 6F, 0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -1.25F, 0F, 0F, -1.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -1.25F, 0F, 0.5F, -1.25F); // Box 103
-		rightArmModel[6].setRotationPoint(0F, 0F, 0F);
+		rightForearmModel[2].addShapeBox(-0.5F, 6F, 0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -1.25F, 0F, 0F, -1.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -0.25F, 0F, 0.5F, -1.25F, 0F, 0.5F, -1.25F); // Box 103
+		rightForearmModel[2].setRotationPoint(0F, 0F, 0F);
 
-		rightArmModel[7].addShapeBox(-0.5F, 7.5F, -0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F); // Box 104
-		rightArmModel[7].setRotationPoint(0F, 0F, 0F);
+		rightForearmModel[3].addShapeBox(-0.5F, 7.5F, -0.5F, 1, 1, 2, 0F, 0F, 0.0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F, 0F, 0F, -0.25F); // Box 104
+		rightForearmModel[3].setRotationPoint(0F, 0F, 0F);
 
-		rightArmModel[8].addShapeBox(0.5F, 8F, 0F, 1, 2, 2, 0F, 0F, 0F, -0.25F, -0.5F, 0F, -0.25F, -0.5F, 0F, -1.25F, 0F, 0F, -1.25F, 0F, 0.5F, -0.25F, -0.5F, 0.5F, -0.25F, -0.5F, 0.5F, -1.25F, 0F, 0.5F, -1.25F); // Box 105
-		rightArmModel[8].setRotationPoint(0F, 0F, 0F);
+		rightForearmModel[4].addShapeBox(0.5F, 8F, 0F, 1, 2, 2, 0F, 0F, 0F, -0.25F, -0.5F, 0F, -0.25F, -0.5F, 0F, -1.25F, 0F, 0F, -1.25F, 0F, 0.5F, -0.25F, -0.5F, 0.5F, -0.25F, -0.5F, 0.5F, -1.25F, 0F, 0.5F, -1.25F); // Box 105
+		rightForearmModel[4].setRotationPoint(0F, 0F, 0F);
 
-		rightArmModel[9].addShapeBox(-0.75F, 8.5F, -0.5F, 1, 2, 2, 0F, -0.25F, 0.0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F); // Box 106
-		rightArmModel[9].setRotationPoint(0F, 0F, 0F);
+		rightForearmModel[5].addShapeBox(-0.75F, 8.5F, -0.5F, 1, 2, 2, 0F, -0.25F, 0.0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F); // Box 106
+		rightForearmModel[5].setRotationPoint(0F, 0F, 0F);
 
-		rightArmModel[10].addShapeBox(-0.75F, 8.75F, -0.5F, 1, 1, 2, 0F, -0.25F, -0.75F, -0.25F, -0.25F, -0.75F, -0.25F, -0.25F, -0.75F, -0.25F, -0.25F, -0.75F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F); // Box 107
-		rightArmModel[10].setRotationPoint(0F, 0F, 0F);
+		rightForearmModel[6].addShapeBox(-0.75F, 8.75F, -0.5F, 1, 1, 2, 0F, -0.25F, -0.75F, -0.25F, -0.25F, -0.75F, -0.25F, -0.25F, -0.75F, -0.25F, -0.25F, -0.75F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F); // Box 107
+		rightForearmModel[6].setRotationPoint(0F, 0F, 0F);
 
-		rightArmModel[11].addShapeBox(-0.75F, 8.5F, 0.5F, 1, 2, 2, 0F, -0.25F, 0.0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F); // Box 108
-		rightArmModel[11].setRotationPoint(0F, 0F, 0F);
+		rightForearmModel[7].addShapeBox(-0.75F, 8.5F, 0.5F, 1, 2, 2, 0F, -0.25F, 0.0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -0.25F, -0.25F, 0F, -1.25F, -0.25F, 0F, -1.25F); // Box 108
+		rightForearmModel[7].setRotationPoint(0F, 0F, 0F);
 
 
-		leftLegModel = new ModelRendererTurbo[12];
+		leftLegModel = new ModelRendererTurbo[7];
+		leftShinModel = new ModelRendererTurbo[1];
+		leftFootModel = new ModelRendererTurbo[4];
 		leftLegModel[0] = new ModelRendererTurbo(this, 57, 25, textureX, textureY); // Box 59
 		leftLegModel[1] = new ModelRendererTurbo(this, 65, 25, textureX, textureY); // Box 60
 		leftLegModel[2] = new ModelRendererTurbo(this, 73, 25, textureX, textureY); // Box 61
@@ -339,11 +342,11 @@ public class ModelBattleDroidCommander extends ModelCustomArmour //Same as Filen
 		leftLegModel[4] = new ModelRendererTurbo(this, 73, 33, textureX, textureY); // Box 72
 		leftLegModel[5] = new ModelRendererTurbo(this, 81, 33, textureX, textureY); // Box 73
 		leftLegModel[6] = new ModelRendererTurbo(this, 89, 33, textureX, textureY); // Box 74
-		leftLegModel[7] = new ModelRendererTurbo(this, 97, 33, textureX, textureY); // Box 75
-		leftLegModel[8] = new ModelRendererTurbo(this, 105, 33, textureX, textureY); // Box 76
-		leftLegModel[9] = new ModelRendererTurbo(this, 25, 41, textureX, textureY); // Box 86
-		leftLegModel[10] = new ModelRendererTurbo(this, 33, 41, textureX, textureY); // Box 87
-		leftLegModel[11] = new ModelRendererTurbo(this, 41, 41, textureX, textureY); // Box 88
+		leftShinModel[0] = new ModelRendererTurbo(this, 97, 33, textureX, textureY); // Box 75
+		leftFootModel[0] = new ModelRendererTurbo(this, 105, 33, textureX, textureY); // Box 76
+		leftFootModel[1] = new ModelRendererTurbo(this, 25, 41, textureX, textureY); // Box 86
+		leftFootModel[2] = new ModelRendererTurbo(this, 33, 41, textureX, textureY); // Box 87
+		leftFootModel[3] = new ModelRendererTurbo(this, 41, 41, textureX, textureY); // Box 88
 
 		leftLegModel[0].addShapeBox(0F, 0F, -0.5F, 1, 2, 2, 0F, 0F, -0.5F, 0F, 0F, -0.5F, 0F, 0F, -0.5F, 0F, 0F, -0.5F, 0F, 0F, -0.5F, 0F, 0F, -0.5F, 0F, 0F, -0.5F, 0F, 0F, -0.5F, 0F); // Box 59
 		leftLegModel[0].setRotationPoint(0F, 0F, 0F);
@@ -366,23 +369,25 @@ public class ModelBattleDroidCommander extends ModelCustomArmour //Same as Filen
 		leftLegModel[6].addShapeBox(-0.25F, 4.25F, -0.5F, 1, 2, 2, 0F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, 0F, 0F, -0.75F, 0F, 0F, -0.75F, 0F, 0F, -0.75F, 0F); // Box 74
 		leftLegModel[6].setRotationPoint(0F, 0F, 0F);
 
-		leftLegModel[7].addShapeBox(-0.25F, 7F, -0.5F, 1, 3, 2, 0F, 0.25F, 0.0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0.5F, -0.25F, 0.25F, 0.5F, -0.25F, 0.25F, 0.5F, -0.25F, 0.25F, 0.5F, -0.25F); // Box 75
-		leftLegModel[7].setRotationPoint(0F, 0F, 0F);
+		leftShinModel[0].addShapeBox(-0.25F, 7F, -0.5F, 1, 3, 2, 0F, 0.25F, 0.0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0.5F, -0.25F, 0.25F, 0.5F, -0.25F, 0.25F, 0.5F, -0.25F, 0.25F, 0.5F, -0.25F); // Box 75
+		leftShinModel[0].setRotationPoint(0F, 0F, 0F);
 
-		leftLegModel[8].addShapeBox(-0.25F, 10F, -2.5F, 1, 2, 4, 0F, 0.25F, -0.5F, -2.25F, 0.25F, -0.5F, -2.25F, 0.25F, -0.5F, -0.25F, 0.25F, -0.5F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F); // Box 76
-		leftLegModel[8].setRotationPoint(0F, 0F, 0F);
+		leftFootModel[0].addShapeBox(-0.25F, 10F, -2.5F, 1, 2, 4, 0F, 0.25F, -0.5F, -2.25F, 0.25F, -0.5F, -2.25F, 0.25F, -0.5F, -0.25F, 0.25F, -0.5F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F); // Box 76
+		leftFootModel[0].setRotationPoint(0F, 0F, 0F);
 
-		leftLegModel[9].addShapeBox(-0.25F, 10F, 0F, 1, 1, 1, 0F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F); // Box 86
-		leftLegModel[9].setRotationPoint(0F, 0F, 0F);
+		leftFootModel[1].addShapeBox(-0.25F, 10F, 0F, 1, 1, 1, 0F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F); // Box 86
+		leftFootModel[1].setRotationPoint(0F, 0F, 0F);
 
-		leftLegModel[10].addShapeBox(-0.25F, 9.6F, 0F, 1, 1, 1, 0F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F); // Box 87
-		leftLegModel[10].setRotationPoint(0F, 0F, 0F);
+		leftFootModel[2].addShapeBox(-0.25F, 9.6F, 0F, 1, 1, 1, 0F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F); // Box 87
+		leftFootModel[2].setRotationPoint(0F, 0F, 0F);
 
-		leftLegModel[11].addShapeBox(-0.25F, 10.4F, 0F, 1, 1, 1, 0F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F); // Box 88
-		leftLegModel[11].setRotationPoint(0F, 0F, 0F);
+		leftFootModel[3].addShapeBox(-0.25F, 10.4F, 0F, 1, 1, 1, 0F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F); // Box 88
+		leftFootModel[3].setRotationPoint(0F, 0F, 0F);
 
 
-		rightLegModel = new ModelRendererTurbo[12];
+		rightLegModel = new ModelRendererTurbo[7];
+		rightShinModel = new ModelRendererTurbo[1];
+		rightFootModel = new ModelRendererTurbo[4];
 		rightLegModel[0] = new ModelRendererTurbo(this, 33, 25, textureX, textureY); // Box 56
 		rightLegModel[1] = new ModelRendererTurbo(this, 41, 25, textureX, textureY); // Box 57
 		rightLegModel[2] = new ModelRendererTurbo(this, 49, 25, textureX, textureY); // Box 58
@@ -390,11 +395,11 @@ public class ModelBattleDroidCommander extends ModelCustomArmour //Same as Filen
 		rightLegModel[4] = new ModelRendererTurbo(this, 17, 33, textureX, textureY); // Box 66
 		rightLegModel[5] = new ModelRendererTurbo(this, 25, 33, textureX, textureY); // Box 67
 		rightLegModel[6] = new ModelRendererTurbo(this, 33, 33, textureX, textureY); // Box 68
-		rightLegModel[7] = new ModelRendererTurbo(this, 41, 33, textureX, textureY); // Box 69
-		rightLegModel[8] = new ModelRendererTurbo(this, 49, 33, textureX, textureY); // Box 70
-		rightLegModel[9] = new ModelRendererTurbo(this, 49, 41, textureX, textureY); // Box 89
-		rightLegModel[10] = new ModelRendererTurbo(this, 57, 41, textureX, textureY); // Box 90
-		rightLegModel[11] = new ModelRendererTurbo(this, 65, 41, textureX, textureY); // Box 91
+		rightShinModel[0] = new ModelRendererTurbo(this, 41, 33, textureX, textureY); // Box 69
+		rightFootModel[0] = new ModelRendererTurbo(this, 49, 33, textureX, textureY); // Box 70
+		rightFootModel[1] = new ModelRendererTurbo(this, 49, 41, textureX, textureY); // Box 89
+		rightFootModel[2] = new ModelRendererTurbo(this, 57, 41, textureX, textureY); // Box 90
+		rightFootModel[3] = new ModelRendererTurbo(this, 65, 41, textureX, textureY); // Box 91
 
 		rightLegModel[0].addShapeBox(-1F, 0.75F, -0.5F, 1, 2, 2, 0F, 0F, -0.75F, 0F, 0F, -0.75F, 0F, 0F, -0.75F, 0F, 0F, -0.75F, 0F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F); // Box 56
 		rightLegModel[0].setRotationPoint(0F, 0F, 0F);
@@ -417,20 +422,20 @@ public class ModelBattleDroidCommander extends ModelCustomArmour //Same as Filen
 		rightLegModel[6].addShapeBox(-0.75F, 5.75F, -0.5F, 1, 2, 2, 0F, 0F, -0.75F, 0F, 0F, -0.75F, 0F, 0F, -0.75F, 0F, 0F, -0.75F, 0F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F, 0F, -0.75F, -0.5F); // Box 68
 		rightLegModel[6].setRotationPoint(0F, 0F, 0F);
 
-		rightLegModel[7].addShapeBox(-0.75F, 7F, -0.5F, 1, 3, 2, 0F, 0.25F, 0.0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0.5F, -0.25F, 0.25F, 0.5F, -0.25F, 0.25F, 0.5F, -0.25F, 0.25F, 0.5F, -0.25F); // Box 69
-		rightLegModel[7].setRotationPoint(0F, 0F, 0F);
+		rightShinModel[0].addShapeBox(-0.75F, 7F, -0.5F, 1, 3, 2, 0F, 0.25F, 0.0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0.5F, -0.25F, 0.25F, 0.5F, -0.25F, 0.25F, 0.5F, -0.25F, 0.25F, 0.5F, -0.25F); // Box 69
+		rightShinModel[0].setRotationPoint(0F, 0F, 0F);
 
-		rightLegModel[8].addShapeBox(-0.75F, 10F, -2.5F, 1, 2, 4, 0F, 0.25F, -0.5F, -2.25F, 0.25F, -0.5F, -2.25F, 0.25F, -0.5F, -0.25F, 0.25F, -0.5F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F); // Box 70
-		rightLegModel[8].setRotationPoint(0F, 0F, 0F);
+		rightFootModel[0].addShapeBox(-0.75F, 10F, -2.5F, 1, 2, 4, 0F, 0.25F, -0.5F, -2.25F, 0.25F, -0.5F, -2.25F, 0.25F, -0.5F, -0.25F, 0.25F, -0.5F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F, 0.25F, 0F, -0.25F); // Box 70
+		rightFootModel[0].setRotationPoint(0F, 0F, 0F);
 
-		rightLegModel[9].addShapeBox(-0.75F, 10F, 0F, 1, 1, 1, 0F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F); // Box 89
-		rightLegModel[9].setRotationPoint(0F, 0F, 0F);
+		rightFootModel[1].addShapeBox(-0.75F, 10F, 0F, 1, 1, 1, 0F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F); // Box 89
+		rightFootModel[1].setRotationPoint(0F, 0F, 0F);
 
-		rightLegModel[10].addShapeBox(-0.75F, 10.4F, 0F, 1, 1, 1, 0F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F); // Box 90
-		rightLegModel[10].setRotationPoint(0F, 0F, 0F);
+		rightFootModel[2].addShapeBox(-0.75F, 10.4F, 0F, 1, 1, 1, 0F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F); // Box 90
+		rightFootModel[2].setRotationPoint(0F, 0F, 0F);
 
-		rightLegModel[11].addShapeBox(-0.75F, 9.6F, 0F, 1, 1, 1, 0F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F); // Box 91
-		rightLegModel[11].setRotationPoint(0F, 0F, 0F);
+		rightFootModel[3].addShapeBox(-0.75F, 9.6F, 0F, 1, 1, 1, 0F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, -0.25F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F, 0.5F, -0.3F, 0.1F); // Box 91
+		rightFootModel[3].setRotationPoint(0F, 0F, 0F);
 
 
 	}
