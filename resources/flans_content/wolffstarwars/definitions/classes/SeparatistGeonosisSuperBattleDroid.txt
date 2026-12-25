@@ -1,0 +1,11 @@
+// Identity
+Name B2 Super Battle Droid
+ShortName WolffStarWars_SeparatistGeonosisSuperBattleDroid
+Description Armoured heavy infantry with a built-in twin wrist blaster.
+
+// Armour
+Hat SuperBattleDroid
+
+// Items
+AddItem droidekablaster
+AddItem DroidekaAmmo 8
