@@ -8,6 +8,12 @@ Icon b2wristblaster
 Colour 255 255 255
 Model wolffstarwars.B2WristBlaster
 Texture b2wristblaster
+Paintjob b2wristblaster_camo b2wristblaster_camo brown 1
+Paintjob b2wristblaster_green b2wristblaster_green green 1
+Paintjob b2wristblaster_weathered b2wristblaster_weathered gray 1
+Paintjob b2wristblaster_grapple b2wristblaster_grapple blue 1
+Paintjob b2wristblaster_rocket b2wristblaster_rocket red 1
+Paintjob b2wristblaster_ha b2wristblaster_ha black 1
 ModelScale 1.0
 FlashModel wolffstarwars.MuzzleFlash
 FlashTexture sw_redflash

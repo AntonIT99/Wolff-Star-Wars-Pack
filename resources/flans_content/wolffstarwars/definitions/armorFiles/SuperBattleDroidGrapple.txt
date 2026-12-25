@@ -1,0 +1,25 @@
+// Identity
+Name Super Battle Droid B2 Grapple Droid
+ShortName SuperBattleDroidGrapple
+
+// Item and rendering
+Icon superbattledroidgrapple
+Colour 255 255 255
+ArmourTexture superbattledroidgrapple
+Model wolffstarwars.SuperBattleDroidGrapple
+
+// Protection
+Type Head
+Defence 0.33
+BulletDefence 0.32
+PenetrationResistance 2.40
+ArmorPoints 11
+Toughness 3
+
+// Movement
+MoveSpeedModifier 0.95
+
+// Effects
+SmokeProtection False
+NightVision True
+Invisible True
