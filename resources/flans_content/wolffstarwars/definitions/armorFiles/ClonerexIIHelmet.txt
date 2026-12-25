@@ -1,0 +1,21 @@
+// Identity
+Name Rex's Clone Helmet Phase 2
+ShortName rexcloneIIHelmet
+
+// Item and rendering
+Icon rexcloneiihelmet
+Colour 255 255 255
+ArmourTexture clonetrooperiirexhelmet
+Model wolffstarwars.CloneHelmetIIRex
+Overlay clonehelmet
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True
