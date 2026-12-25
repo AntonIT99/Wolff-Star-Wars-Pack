@@ -1,0 +1,18 @@
+// Identity
+Name Commander Cody - Phase II
+ShortName WolffStarWars_Republic212P2Cody
+SkinOverride wolffstarwars_cody
+Description Commander Cody with a DC-15A, DC-17 sidearm, and one thermal detonator.
+
+// Armour
+Hat codycloneIIHelmet
+Chest codycloneIIArmor
+Legs codycloneIIPants
+Shoes codycloneBoots
+
+// Items
+AddItem blasterDC-15A
+AddItem blasterDC-17
+AddItem ThermalDetonator
+AddItem Dc15Ammo 4
+AddItem Dc17Ammo 2

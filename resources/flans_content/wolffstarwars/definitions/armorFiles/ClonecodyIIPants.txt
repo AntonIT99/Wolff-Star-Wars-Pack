@@ -1,0 +1,20 @@
+// Identity
+Name Cody's Clone Pants Phase 2
+ShortName codycloneIIPants
+
+// Item and rendering
+Icon codycloneiipants
+Colour 255 255 255
+ArmourTexture codylegs
+Model wolffstarwars.ClonePantsIICody
+
+// Protection
+Type Pants
+Defence 0.12
+BulletDefence 0.14
+PenetrationResistance 1.24
+ArmorPoints 4
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

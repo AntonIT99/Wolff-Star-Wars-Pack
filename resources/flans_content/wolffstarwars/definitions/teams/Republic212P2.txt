@@ -19,3 +19,4 @@ AddClass WolffStarWars_Republic212P2Trooper
 AddClass WolffStarWars_Republic212P2Assault
 AddClass WolffStarWars_Republic212P2Heavy
 AddClass WolffStarWars_Republic212P2Marksman
+AddClass WolffStarWars_Republic212P2Cody
