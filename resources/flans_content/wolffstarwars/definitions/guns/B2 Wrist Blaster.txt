@@ -1,0 +1,58 @@
+// Identity
+Name B2 Wrist Blaster
+ShortName b2wristblaster
+Description Built-in twin blaster of the B2 Super Battle Droid. Uses E-5 Ammo
+
+// Item and rendering
+Icon b2wristblaster
+Colour 255 255 255
+Model wolffstarwars.B2WristBlaster
+Texture b2wristblaster
+ModelScale 1.0
+FlashModel wolffstarwars.MuzzleFlash
+FlashTexture sw_redflash
+EjectCasings False
+
+// Ammunition
+Ammo E-5Ammo
+ReloadTime 60
+NumBullets 2
+
+// Operation
+RoundsPerMin 300.0
+Mode FullAuto
+Deployable False
+OneHanded True
+
+// Ballistics
+Recoil 2
+Dispersion 0.32
+MuzzleVelocity 280.0
+
+// Damage and protection
+Damage 1
+
+// Optics
+Scope None
+ZoomLevel 1.0
+FOVZoomLevel 1.25
+
+// Attachments
+AllowAllAttachments false
+AllowBarrelAttachments false
+AllowScopeAttachments false
+AllowStockAttachments false
+AllowGripAttachments false
+NumGenericAttachmentSlots 0
+
+// Sounds
+ShootSound droidekashoot
+SoundLength 0
+DistortSound False
+ReloadSound MG42Reload
+
+// Tooltip
+ShowDamage True
+ShowRecoil True
+ShowAccuracy True
+ShowReloadTime True

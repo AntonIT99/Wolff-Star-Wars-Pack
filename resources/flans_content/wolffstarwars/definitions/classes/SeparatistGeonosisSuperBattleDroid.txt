@@ -7,5 +7,5 @@ Description Armoured heavy infantry with a built-in twin wrist blaster.
 Hat SuperBattleDroid
 
 // Items
-AddItem droidekablaster
-AddItem DroidekaAmmo 8
+AddItem b2wristblaster
+AddItem E-5Ammo 5
