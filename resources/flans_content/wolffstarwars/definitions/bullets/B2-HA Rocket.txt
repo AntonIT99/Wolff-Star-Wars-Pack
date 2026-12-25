@@ -1,0 +1,49 @@
+// Identity
+Name B2-HA Rocket
+ShortName b2harocket
+Description Homing rocket for the B2-HA Rocket Launcher
+
+// Item and rendering
+Model wolffstarwars.B2HARocket
+Colour 255 255 255
+Texture b2harocket
+Icon b2harocket
+
+// Ammunition
+MaxStackSize 4
+RoundsPerItem 1
+
+// Ballistics
+MuzzleVelocity 80
+FallSpeed 0
+Mass 4000
+PenetrationAt100m 200
+HEAT True
+BreaksGlass True
+HitBoxSize 0.1
+Penetrates False
+
+// Guidance
+WeaponType Missile
+Missile True
+LockOnForce 8
+LockOnToLivings True
+LockOnToPlayers True
+LockOnToVehicles True
+LockOnToPlanes True
+LockOnToMechas True
+MaxLockOnAngle 15
+
+// Damage and detonation
+Damage 300
+Explosion 2
+ExplodeOnImpact True
+Fuse 200
+Fire 0
+ExplosiveMassTNTg 600
+
+// Sounds and particles
+FlakParticles 0
+HitSound bullet
+SmokeTrail True
+TrailParticleType flansmod.rocketexhaust

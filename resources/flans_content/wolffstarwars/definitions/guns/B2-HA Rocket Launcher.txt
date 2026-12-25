@@ -1,0 +1,67 @@
+// Identity
+Name B2-HA Rocket Launcher
+ShortName b2harocketlauncher
+Description Built-in launcher of the B2-HA Super Battle Droid, meant for its left arm. Uses B2-HA Rockets
+
+// Item and rendering
+Icon b2harocketlauncher
+Colour 255 255 255
+Model wolffstarwars.B2HARocketLauncher
+Texture b2harocketlauncher
+ModelScale 1.0
+MirrorInLeftHand True
+FlashModel wolffstarwars.MuzzleFlash
+FlashTexture sw_redflash
+EjectCasings False
+
+// Ammunition
+Ammo b2harocket
+ReloadTime 120
+
+// Operation
+RoundsPerMin 10
+Mode SemiAuto
+Deployable False
+OneHanded True
+
+// Ballistics
+Recoil 4
+Dispersion 2.0
+MuzzleVelocity 80
+
+// Lock-on
+LockOnToLivings True
+LockOnToPlayers True
+LockOnToVehicles True
+LockOnToPlanes True
+LockOnToMechas True
+CanLockOnAngle 15
+MaxRangeLockOn 80
+
+// Damage and protection
+Damage 1
+
+// Optics
+Scope None
+ZoomLevel 1.0
+FOVZoomLevel 1.25
+
+// Attachments
+AllowAllAttachments false
+AllowBarrelAttachments false
+AllowScopeAttachments false
+AllowStockAttachments false
+AllowGripAttachments false
+NumGenericAttachmentSlots 0
+
+// Sounds
+ShootSound rocket2shoot
+SoundLength 0
+DistortSound False
+ReloadSound bazookaReload
+
+// Tooltip
+ShowDamage True
+ShowRecoil True
+ShowAccuracy True
+ShowReloadTime True

@@ -5,6 +5,12 @@
       "flansmod:blaster"
     ]
   },
+  "rocket2shoot": {
+    "category": "player",
+    "sounds": [
+      "flansmod:rocket2shoot"
+    ]
+  },
   "bullet": {
     "category": "player",
     "sounds": [
