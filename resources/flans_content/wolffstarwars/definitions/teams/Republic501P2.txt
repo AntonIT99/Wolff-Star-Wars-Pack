@@ -23,3 +23,4 @@ AddClass WolffStarWars_Republic501P2332Trooper
 AddClass WolffStarWars_Republic501P2332Assault
 AddClass WolffStarWars_Republic501P2332Heavy
 AddClass WolffStarWars_Republic501P2332Marksman
+AddClass WolffStarWars_Republic501P2Rex

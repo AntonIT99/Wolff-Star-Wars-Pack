@@ -1,0 +1,17 @@
+// Identity
+Name Captain Rex - Phase II
+ShortName WolffStarWars_Republic501P2Rex
+SkinOverride wolffstarwars_rex
+Description Captain Rex with two DC-17 blasters and one thermal detonator.
+
+// Armour
+Hat rexcloneIIHelmet
+Chest rexcloneIIArmor
+Legs rexclonePants
+Shoes rexcloneBoots
+
+// Items
+AddItem blasterDC-17
+AddItem blasterDC-17
+AddItem ThermalDetonator
+AddItem Dc17Ammo 4
