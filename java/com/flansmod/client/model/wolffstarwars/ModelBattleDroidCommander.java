@@ -18,6 +18,8 @@ public class ModelBattleDroidCommander extends ModelBattleDroidBase //Same as Fi
 
 	public ModelBattleDroidCommander() //Same as Filename
 	{
+		super(B1);
+
 		headModel = new ModelRendererTurbo[13];
 		bodyModel = new ModelRendererTurbo[38];
 		bodyModel[37] = new ModelRendererTurbo(this, 25, 1, textureX, textureY); // Box 9

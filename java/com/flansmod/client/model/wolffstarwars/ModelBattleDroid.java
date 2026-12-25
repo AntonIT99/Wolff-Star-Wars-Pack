@@ -18,6 +18,8 @@ public class ModelBattleDroid extends ModelBattleDroidBase //Same as Filename
 
 	public ModelBattleDroid() //Same as Filename
 	{
+		super(B1);
+
 		headModel = new ModelRendererTurbo[19];
 		bodyModel = new ModelRendererTurbo[45];
 		bodyModel[44] = new ModelRendererTurbo(this, 25, 1, textureX, textureY); // Box 9
