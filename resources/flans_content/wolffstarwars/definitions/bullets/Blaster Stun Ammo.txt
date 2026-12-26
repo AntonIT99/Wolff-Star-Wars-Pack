@@ -5,7 +5,7 @@ ShortName blasterStunAmmo
 // Item and rendering
 Model wolffstarwars.StunBeam
 Colour 255 255 255
-Texture wolffstarwars_laser_blue
+Texture wolffstarwars_stun_blue
 Icon laserblasterammo
 RoundsPerItem 50
 ModelScale 1.5

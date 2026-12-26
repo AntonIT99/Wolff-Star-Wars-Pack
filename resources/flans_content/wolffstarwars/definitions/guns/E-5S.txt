@@ -7,7 +7,7 @@ Icon blastere5s
 Colour 255 255 255
 Model wolffstarwars.E5S
 Texture wolffstarwars_e5s
-FlashModel wolffstarwars.MuzzleFlash
+FlashModel wolffstarwars.HeavyMuzzleFlash
 FlashTexture sw_redflash
 EjectCasings False
 
