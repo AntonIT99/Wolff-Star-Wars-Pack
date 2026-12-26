@@ -1,0 +1,58 @@
+// Identity
+Name Umbaran Blaster
+ShortName umbaranBlaster
+
+// Item and rendering
+Icon umbaranblaster
+Colour 255 255 255
+Model wolffstarwars.UmbaranBlaster
+Texture umbaranblaster
+ModelScale 0.8
+FlashModel wolffstarwars.UmbaranMuzzleFlash
+FlashTexture sw_umbaranflash
+animAimOffset 0 4 0
+EjectCasings False
+
+// Ammunition
+Ammo umbaranBlasterAmmo
+Ammo blasterStunAmmo
+ReloadTime 40
+
+// Operation
+RoundsPerMin 500.0
+Mode FullAuto
+Deployable False
+OneHanded True
+
+// Ballistics
+Recoil 3
+Dispersion 0.22
+MuzzleVelocity 290.0
+
+// Damage and protection
+Damage 1
+
+// Optics
+Scope None
+ZoomLevel 1.0
+FOVZoomLevel 1.25
+
+// Attachments
+AllowAllAttachments true
+NumGenericAttachmentSlots 2
+AllowBarrelAttachments true
+AllowScopeAttachments true
+AllowStockAttachments true
+AllowGripAttachments true
+
+// Sounds
+ShootSound dc17shoot
+SoundLength 0
+DistortSound False
+ReloadSound MG42Reload
+
+// Tooltip
+ShowDamage True
+ShowRecoil True
+ShowAccuracy True
+ShowReloadTime True

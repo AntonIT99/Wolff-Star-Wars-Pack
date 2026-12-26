@@ -1,0 +1,29 @@
+// Identity
+Name Umbaran Power Cell
+ShortName umbaranBlasterAmmo
+
+// Item and rendering
+Model wolffstarwars.UmbaranBolt
+Colour 255 255 255
+Texture wolffstarwars_umbaran_bolt
+Icon umbaranblasterammo
+RoundsPerItem 60
+
+// Ballistics
+MuzzleVelocity 290
+FallSpeed 0
+
+// Damage and detonation
+Damage 16
+Explosion 0
+ExplodeOnImpact false
+Fuse 0
+Fire 0
+BreaksGlass True
+HitBoxSize 0.1
+Penetrates False
+
+// Sounds and particles
+FlakParticles 0
+HitSound bullet
+SmokeTrail False

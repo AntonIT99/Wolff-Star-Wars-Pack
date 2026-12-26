@@ -1,7 +1,7 @@
 // Identity
 Name Umbaran Soldier
 ShortName WolffStarWars_SeparatistStandardUmbaranSoldier
-Description Umbaran ally of the Separatists with an E-5 and two thermal detonators.
+Description Umbaran ally of the Separatists with an Umbaran blaster and two thermal detonators.
 
 // Armour
 Hat umbaranSoldierHelmet
@@ -10,6 +10,6 @@ Legs umbaranSoldierPants
 Shoes umbaranSoldierBoots
 
 // Items
-AddItem blasterE-5
+AddItem umbaranBlaster
 AddItem ThermalDetonator 2
-AddItem E-5Ammo 4
+AddItem umbaranBlasterAmmo 5
