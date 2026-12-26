@@ -1,0 +1,15 @@
+// Identity
+Name Rebel Fleet Trooper
+ShortName WolffStarWars_RebelFleetTrooper
+Description Rebel Fleet Trooper with matching uniform and a combat loadout.
+
+// Armour
+Hat rebelFleetTrooperHelmet
+Chest rebelFleetTrooperArmor
+Legs rebelFleetTrooperPants
+Shoes rebelFleetTrooperBoots
+
+// Items
+AddItem blasterE-11
+AddItem ThermalDetonator
+AddItem E-11Ammo 4

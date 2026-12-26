@@ -1,0 +1,18 @@
+// Identity
+Name Rebel Alliance
+ShortName WolffStarWars_RebelAlliance
+
+// Appearance
+VictoryFlagTexture flag_team_rebel_alliance
+TextColour Red
+TeamColour 196 34 24
+Hat rebelFleetTrooperHelmet
+Chest rebelFleetTrooperArmor
+Legs rebelFleetTrooperPants
+Shoes rebelFleetTrooperBoots
+
+// Rounds
+AllowedForRoundsGenerator False
+
+// Classes
+AddClass WolffStarWars_RebelFleetTrooper

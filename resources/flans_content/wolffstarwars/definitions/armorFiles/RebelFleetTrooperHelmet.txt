@@ -1,0 +1,17 @@
+// Identity
+Name Rebel Fleet Trooper Helmet
+ShortName rebelFleetTrooperHelmet
+
+// Item and rendering
+Icon rebelfleettrooperhelmet
+Colour 255 255 255
+ArmourTexture rebelfleettrooperhelmet
+Model wolffstarwars.RebelFleetTrooperHelmet
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
