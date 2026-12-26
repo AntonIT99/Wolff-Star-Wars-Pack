@@ -5,10 +5,10 @@ SkinOverride wolffstarwars_clone_trooper_1
 Description Long-range support with a DC-15X and DC-17 sidearm.
 
 // Armour
-Hat clonetrooper501IIHelmet
-Chest clone501Armor
-Legs clone501Pants
-Shoes clone501Boots
+Hat clonespecialist501IIHelmet
+Chest clonespecialist501IIArmor
+Legs clonespecialist501IIPants
+Shoes clonetrooperBoots
 
 // Items
 AddItem blasterDC-15X

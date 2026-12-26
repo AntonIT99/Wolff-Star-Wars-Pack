@@ -1,0 +1,20 @@
+// Identity
+Name Clone 501st Heavy Trooper Pants Phase 2
+ShortName cloneheavy501IIPants
+
+// Item and rendering
+Icon cloneheavy501iipants
+Colour 255 255 255
+ArmourTexture clonetrooperii501heavylegs
+Model wolffstarwars.ClonePantsHeavy501
+
+// Protection
+Type Pants
+Defence 0.12
+BulletDefence 0.14
+PenetrationResistance 1.24
+ArmorPoints 4
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

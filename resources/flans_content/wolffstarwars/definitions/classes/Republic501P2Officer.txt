@@ -1,0 +1,18 @@
+// Identity
+Name Clone Officer
+ShortName WolffStarWars_Republic501P2Officer
+SkinOverride wolffstarwars_clone_trooper_1
+Description Squad leader with a DC-15A, DC-17 sidearm, and one thermal detonator.
+
+// Armour
+Hat cloneofficer501IIHelmet
+Chest cloneofficer501IIArmor
+Legs cloneofficer501IIPants
+Shoes cloneofficer501IIBoots
+
+// Items
+AddItem blasterDC-15A
+AddItem blasterDC-17
+AddItem ThermalDetonator
+AddItem Dc15Ammo 4
+AddItem Dc17Ammo 2

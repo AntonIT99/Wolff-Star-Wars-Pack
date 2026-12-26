@@ -1,0 +1,21 @@
+// Identity
+Name Clone 501st Specialist Helmet Phase 2
+ShortName clonespecialist501IIHelmet
+
+// Item and rendering
+Icon clonespecialist501iihelmet
+Colour 255 255 255
+ArmourTexture clonetrooperii501specialisthelmet
+Model wolffstarwars.CloneHelmetIISpecialist501
+Overlay clonehelmet
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True

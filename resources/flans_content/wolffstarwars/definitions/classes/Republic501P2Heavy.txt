@@ -5,10 +5,10 @@ SkinOverride wolffstarwars_clone_trooper_1
 Description Suppression specialist with a Z-6 rotary blaster and DC-17 sidearm.
 
 // Armour
-Hat clonetrooper501IIHelmet
-Chest clone501Armor
-Legs clone501Pants
-Shoes clone501Boots
+Hat cloneheavy501IIHelmet
+Chest cloneheavy501IIArmor
+Legs cloneheavy501IIPants
+Shoes cloneheavy501IIBoots
 
 // Items
 AddItem Z6rotaryblaster

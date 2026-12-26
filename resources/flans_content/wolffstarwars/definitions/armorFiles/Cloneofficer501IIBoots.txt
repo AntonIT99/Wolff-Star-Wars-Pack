@@ -1,0 +1,17 @@
+// Identity
+Name Clone 501st Officer Boots Phase 2
+ShortName cloneofficer501IIBoots
+
+// Item and rendering
+Icon cloneofficer501iiboots
+Colour 255 255 255
+ArmourTexture clonetrooperii501officerboots
+Model wolffstarwars.CloneBootsOfficer501
+
+// Protection
+Type Boots
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 0.67
+ArmorPoints 2
+Toughness 1
