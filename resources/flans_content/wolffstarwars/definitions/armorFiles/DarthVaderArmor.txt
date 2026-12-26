@@ -1,0 +1,21 @@
+// Identity
+Name Darth Vader Armor
+ShortName darthVaderArmor
+
+// Item and rendering
+Icon darthvaderarmor
+Colour 255 255 255
+ArmourTexture darthvaderchestplate
+Model wolffstarwars.DarthVaderChestplate
+CapeTexture wolffstarwars_cape_vader
+
+// Protection
+Type Body
+Defence 0.16
+BulletDefence 0.19
+PenetrationResistance 1.90
+ArmorPoints 6
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

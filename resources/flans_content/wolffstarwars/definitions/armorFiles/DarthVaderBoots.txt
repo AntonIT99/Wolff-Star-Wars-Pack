@@ -1,0 +1,17 @@
+// Identity
+Name Darth Vader Boots
+ShortName darthVaderBoots
+
+// Item and rendering
+Icon darthvaderboots
+Colour 255 255 255
+ArmourTexture darthvaderboots
+Model wolffstarwars.DarthVaderBoots
+
+// Protection
+Type Boots
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 0.67
+ArmorPoints 2
+Toughness 1
