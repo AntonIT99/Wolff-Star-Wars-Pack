@@ -19,7 +19,7 @@ public class ModelCloneJettrooperArmour extends ModelCustomArmour //Same as File
 
 	public ModelCloneJettrooperArmour() //Same as Filename
 	{
-		bodyModel = new ModelRendererTurbo[35];
+		bodyModel = new ModelRendererTurbo[52];
 		bodyModel[0] = new ModelRendererTurbo(this, 1, 1, textureX, textureY); // Import 
 		bodyModel[1] = new ModelRendererTurbo(this, 33, 1, textureX, textureY); // Box 3
 		bodyModel[2] = new ModelRendererTurbo(this, 49, 1, textureX, textureY); // Box 4
@@ -55,6 +55,23 @@ public class ModelCloneJettrooperArmour extends ModelCustomArmour //Same as File
 		bodyModel[32] = new ModelRendererTurbo(this, 81, 64, textureX, textureY); // Box 45
 		bodyModel[33] = new ModelRendererTurbo(this, 5, 102, textureX, textureY); // Box 46
 		bodyModel[34] = new ModelRendererTurbo(this, 2, 43, textureX, textureY); // Box 49
+		bodyModel[35] = new ModelRendererTurbo(this, 55, 78, textureX, textureY); // Jetpack top
+		bodyModel[36] = new ModelRendererTurbo(this, 55, 78, textureX, textureY); // Jetpack
+		bodyModel[37] = new ModelRendererTurbo(this, 30, 78, textureX, textureY); // Jetpack top bevel
+		bodyModel[38] = new ModelRendererTurbo(this, 55, 78, textureX, textureY); // Jetpack top panel
+		bodyModel[39] = new ModelRendererTurbo(this, 30, 78, textureX, textureY); // Jetpack bevel
+		bodyModel[40] = new ModelRendererTurbo(this, 55, 78, textureX, textureY); // Jetpack panel
+		bodyModel[41] = new ModelRendererTurbo(this, 55, 78, textureX, textureY); // Jetpack top
+		bodyModel[42] = new ModelRendererTurbo(this, 55, 78, textureX, textureY); // Jetpack
+		bodyModel[43] = new ModelRendererTurbo(this, 30, 78, textureX, textureY); // Jetpack top bevel
+		bodyModel[44] = new ModelRendererTurbo(this, 55, 78, textureX, textureY); // Jetpack top panel
+		bodyModel[45] = new ModelRendererTurbo(this, 30, 78, textureX, textureY); // Jetpack bevel
+		bodyModel[46] = new ModelRendererTurbo(this, 55, 78, textureX, textureY); // Jetpack panel
+		bodyModel[47] = new ModelRendererTurbo(this, 60, 78, textureX, textureY); // Jetpack channel
+		bodyModel[48] = new ModelRendererTurbo(this, 65, 78, textureX, textureY); // Jetpack channel cap
+		bodyModel[49] = new ModelRendererTurbo(this, 50, 78, textureX, textureY); // Jetpack thruster rod
+		bodyModel[50] = new ModelRendererTurbo(this, 70, 78, textureX, textureY); // Jetpack thruster
+		bodyModel[51] = new ModelRendererTurbo(this, 75, 78, textureX, textureY); // Jetpack thruster ridge
 
 		bodyModel[0].addShapeBox(-4F, 0F, -2F, 8, 11, 4, 0F, 0.01F, 0.1F, 0.4F, 0.01F, 0.1F, 0.4F, 0.01F, 0.1F, 0.4F, 0.01F, 0.1F, 0.4F, 0.01F, 0.1F, 0.4F, 0.01F, 0.1F, 0.4F, 0.01F, 0.1F, 0.4F, 0.01F, 0.1F, 0.4F); // Import 
 		bodyModel[0].setRotationPoint(0F, 0F, 0F);
@@ -161,6 +178,56 @@ public class ModelCloneJettrooperArmour extends ModelCustomArmour //Same as File
 		bodyModel[34].addShapeBox(-1.5F, 9.8F, -1.5F, 3, 3, 3, 0F, 2.52F, 0F, 0.52F, 2.52F, 0F, 0.52F, 2.52F, 0F, 0.52F, 2.52F, 0F, 0.52F, 2.52F, 0F, 0.52F, 2.52F, 0F, 0.52F, 2.52F, 0F, 0.52F, 2.52F, 0F, 0.52F); // Box 49
 		bodyModel[34].setRotationPoint(0F, 0F, 0F);
 
+		bodyModel[35].addShapeBox(0F, 0F, 2F, 1, 1, 1, 0F, -0.4F, -0.5F, -0.3F, 1F, -0.5F, -0.3F, 1F, -0.5F, 1.15F, -0.4F, -0.5F, 1.15F, -0.4F, 0.4F, -0.3F, 1.8F, 0.4F, -0.3F, 1.8F, 0.4F, 1.15F, -0.4F, 0.4F, 1.15F); // Jetpack top
+		bodyModel[35].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[36].addShapeBox(0F, 1F, 2F, 1, 1, 1, 0F, -0.4F, -0.4F, -0.3F, 1.8F, -0.4F, -0.3F, 1.8F, -0.4F, 1.15F, -0.4F, -0.4F, 1.15F, -0.4F, 6.35F, -0.3F, 0.75F, 6.35F, -0.3F, 0.75F, 6.35F, 1.15F, -0.4F, 6.35F, 1.15F); // Jetpack
+		bodyModel[36].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[37].addShapeBox(0F, 0F, 4F, 1, 1, 1, 0F, -0.4F, -0.5F, -0.15F, 1F, -0.5F, -0.15F, 0.8F, -0.8F, -0.5F, -0.4F, -0.8F, -0.5F, -0.4F, 0.4F, -0.15F, 1.8F, 0.4F, -0.15F, 1.4F, 0.4F, -0.5F, -0.4F, 0.4F, -0.5F); // Jetpack top bevel
+		bodyModel[37].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[38].addShapeBox(0F, 0F, 4F, 1, 1, 1, 0F, -0.4F, -0.8F, -0.45F, 0.8F, -0.8F, -0.45F, 0.8F, -0.8F, -0.46F, -0.4F, -0.8F, -0.46F, -0.4F, 0.4F, -0.45F, 1.4F, 0.4F, -0.45F, 1.4F, 0.4F, -0.46F, -0.4F, 0.4F, -0.46F); // Jetpack top panel
+		bodyModel[38].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[39].addShapeBox(0F, 1F, 4F, 1, 1, 1, 0F, -0.4F, -0.4F, -0.15F, 1.8F, -0.4F, -0.15F, 1.4F, -0.4F, -0.5F, -0.4F, -0.4F, -0.5F, -0.4F, 6.35F, -0.15F, 0.75F, 6.35F, -0.15F, 0.45F, 6.05F, -0.5F, -0.4F, 6.05F, -0.5F); // Jetpack bevel
+		bodyModel[39].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[40].addShapeBox(0F, 1F, 4F, 1, 1, 1, 0F, -0.4F, -0.4F, -0.45F, 1.4F, -0.4F, -0.45F, 1.4F, -0.4F, -0.46F, -0.4F, -0.4F, -0.46F, -0.4F, 6.05F, -0.45F, 0.45F, 6.05F, -0.45F, 0.45F, 6.05F, -0.46F, -0.4F, 6.05F, -0.46F); // Jetpack panel
+		bodyModel[40].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[41].addShapeBox(-3F, 0F, 2F, 1, 1, 1, 0F, -1F, -0.5F, -0.3F, 1.6F, -0.5F, -0.3F, 1.6F, -0.5F, 1.15F, -1F, -0.5F, 1.15F, -0.2F, 0.4F, -0.3F, 1.6F, 0.4F, -0.3F, 1.6F, 0.4F, 1.15F, -0.2F, 0.4F, 1.15F); // Jetpack top
+		bodyModel[41].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[42].addShapeBox(-3F, 1F, 2F, 1, 1, 1, 0F, -0.2F, -0.4F, -0.3F, 1.6F, -0.4F, -0.3F, 1.6F, -0.4F, 1.15F, -0.2F, -0.4F, 1.15F, -1.25F, 6.35F, -0.3F, 1.6F, 6.35F, -0.3F, 1.6F, 6.35F, 1.15F, -1.25F, 6.35F, 1.15F); // Jetpack
+		bodyModel[42].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[43].addShapeBox(-3F, 0F, 4F, 1, 1, 1, 0F, -1F, -0.5F, -0.15F, 1.6F, -0.5F, -0.15F, 1.6F, -0.8F, -0.5F, -1.2F, -0.8F, -0.5F, -0.2F, 0.4F, -0.15F, 1.6F, 0.4F, -0.15F, 1.6F, 0.4F, -0.5F, -0.6F, 0.4F, -0.5F); // Jetpack top bevel
+		bodyModel[43].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[44].addShapeBox(-3F, 0F, 4F, 1, 1, 1, 0F, -1.2F, -0.8F, -0.45F, 1.6F, -0.8F, -0.45F, 1.6F, -0.8F, -0.46F, -1.2F, -0.8F, -0.46F, -0.6F, 0.4F, -0.45F, 1.6F, 0.4F, -0.45F, 1.6F, 0.4F, -0.46F, -0.6F, 0.4F, -0.46F); // Jetpack top panel
+		bodyModel[44].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[45].addShapeBox(-3F, 1F, 4F, 1, 1, 1, 0F, -0.2F, -0.4F, -0.15F, 1.6F, -0.4F, -0.15F, 1.6F, -0.4F, -0.5F, -0.6F, -0.4F, -0.5F, -1.25F, 6.35F, -0.15F, 1.6F, 6.35F, -0.15F, 1.6F, 6.05F, -0.5F, -1.55F, 6.05F, -0.5F); // Jetpack bevel
+		bodyModel[45].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[46].addShapeBox(-3F, 1F, 4F, 1, 1, 1, 0F, -0.6F, -0.4F, -0.45F, 1.6F, -0.4F, -0.45F, 1.6F, -0.4F, -0.46F, -0.6F, -0.4F, -0.46F, -1.55F, 6.05F, -0.45F, 1.6F, 6.05F, -0.45F, 1.6F, 6.05F, -0.46F, -1.55F, 6.05F, -0.46F); // Jetpack panel
+		bodyModel[46].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[47].addShapeBox(-1F, 1F, 2F, 1, 1, 1, 0F, -0.58F, -0.5F, -0.3F, 0.42F, -0.5F, -0.3F, 0.42F, -0.5F, 0.7F, -0.58F, -0.5F, 0.7F, -0.58F, 6.3F, -0.3F, 0.42F, 6.3F, -0.3F, 0.42F, 6.3F, 0.7F, -0.58F, 6.3F, 0.7F); // Jetpack channel
+		bodyModel[47].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[48].addShapeBox(-1F, 0F, 2F, 1, 1, 1, 0F, -0.58F, -0.55F, -0.3F, 0.42F, -0.55F, -0.3F, 0.42F, -0.55F, 1.4F, -0.58F, -0.55F, 1.4F, -0.58F, 0.7F, -0.3F, 0.42F, 0.7F, -0.3F, 0.42F, 0.7F, 1.4F, -0.58F, 0.7F, 1.4F); // Jetpack channel cap
+		bodyModel[48].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[49].addShapeBox(-1F, 1F, 3F, 1, 1, 1, 0F, -0.82F, -0.7F, -0.6F, 0.18F, -0.7F, -0.6F, 0.18F, -0.7F, 0.2F, -0.82F, -0.7F, 0.2F, -0.82F, 1F, -0.6F, 0.18F, 1F, -0.6F, 0.18F, 1F, 0.2F, -0.82F, 1F, 0.2F); // Jetpack thruster rod
+		bodyModel[49].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[50].addShapeBox(-1F, 3F, 3F, 1, 1, 1, 0F, -0.66F, 0F, -0.6F, 0.34F, 0F, -0.6F, 0.34F, 0F, 0.3F, -0.66F, 0F, 0.3F, -0.66F, 4.1F, -0.6F, 0.34F, 4.1F, -0.6F, 0.34F, 4.1F, 0.3F, -0.66F, 4.1F, 0.3F); // Jetpack thruster
+		bodyModel[50].setRotationPoint(0F, 0F, 0F);
+
+		bodyModel[51].addShapeBox(-1F, 3F, 4F, 1, 1, 1, 0F, -0.8F, -0.5F, -0.2F, 0.2F, -0.5F, -0.2F, 0.2F, -0.5F, -0.5F, -0.8F, -0.5F, -0.5F, -0.8F, 4.1F, -0.2F, 0.2F, 4.1F, -0.2F, 0.2F, 4.1F, -0.5F, -0.8F, 4.1F, -0.5F); // Jetpack thruster ridge
+		bodyModel[51].setRotationPoint(0F, 0F, 0F);
 
 		leftArmModel = new ModelRendererTurbo[7];
 		leftArmModel[0] = new ModelRendererTurbo(this, 1, 41, textureX, textureY); // Box 36
@@ -191,7 +258,6 @@ public class ModelCloneJettrooperArmour extends ModelCustomArmour //Same as File
 
 		leftArmModel[6].addShapeBox(-1F, -2.2F, -2F, 4, 3, 4, 0F, -0.39F, -0.4F, 0.51F, -0.4F, -0.8F, 0.51F, -0.4F, -0.8F, 0.51F, -0.39F, -0.4F, 0.51F, -0.39F, -1.75F, 0.51F, 0F, 0.61F, 0.51F, 0F, 0.61F, 0.51F, -0.39F, -1.75F, 0.51F); // Box 48
 		leftArmModel[6].setRotationPoint(0F, 0F, 0F);
-
 
 		rightArmModel = new ModelRendererTurbo[8];
 		rightArmModel[0] = new ModelRendererTurbo(this, 105, 17, textureX, textureY); // Box 23
@@ -226,29 +292,6 @@ public class ModelCloneJettrooperArmour extends ModelCustomArmour //Same as File
 
 		rightArmModel[7].addShapeBox(-3F, -2.2F, -2F, 4, 3, 4, 0F, -0.4F, -0.8F, 0.51F, -0.39F, -0.4F, 0.51F, -0.39F, -0.4F, 0.51F, -0.4F, -0.8F, 0.51F, 0F, 0.61F, 0.51F, -0.39F, -1.75F, 0.51F, -0.39F, -1.75F, 0.51F, 0F, 0.61F, 0.51F); // Box 47
 		rightArmModel[7].setRotationPoint(0F, 0F, 0F);
-
-
-		leftLegModel = new ModelRendererTurbo[2];
-		leftLegModel[0] = new ModelRendererTurbo(this, 1, 1, textureX, textureY); // Box 51
-		leftLegModel[1] = new ModelRendererTurbo(this, 97, 86, textureX, textureY); // Box 53
-
-		leftLegModel[0].addShapeBox(-2F, 7.1F, -2F, 4, 3, 4, 0F, 0.1F, 0.8F, 0.4F, 0.41F, 0.8F, 0.4F, 0.41F, 0.8F, 0.4F, 0.1F, 0.8F, 0.4F, 0.1F, 0F, 0.4F, 0.41F, 0F, 0.4F, 0.41F, 0F, 0.4F, 0.1F, 0F, 0.4F); // Box 51
-		leftLegModel[0].setRotationPoint(0F, 0F, 0F);
-
-		leftLegModel[1].addShapeBox(-2F, 10.91F, -2F, 4, 1, 4, 0F, 0.1F, 0.8F, 0.4F, 0.41F, 0.8F, 0.4F, 0.41F, 0.8F, 0.4F, 0.1F, 0.8F, 0.4F, 0.1F, 0.1F, 1.8F, 0.41F, 0.1F, 1.8F, 0.41F, 0.1F, 0.4F, 0.1F, 0.1F, 0.4F); // Box 53
-		leftLegModel[1].setRotationPoint(0F, 0F, 0F);
-
-
-		rightLegModel = new ModelRendererTurbo[2];
-		rightLegModel[0] = new ModelRendererTurbo(this, 1, 1, textureX, textureY); // Box 50
-		rightLegModel[1] = new ModelRendererTurbo(this, 97, 86, textureX, textureY); // Box 52
-
-		rightLegModel[0].addShapeBox(-2F, 7.1F, -2F, 4, 3, 4, 0F, 0.41F, 0.8F, 0.4F, 0.1F, 0.8F, 0.4F, 0.1F, 0.8F, 0.4F, 0.41F, 0.8F, 0.4F, 0.41F, 0F, 0.4F, 0.1F, 0F, 0.4F, 0.1F, 0F, 0.4F, 0.41F, 0F, 0.4F); // Box 50
-		rightLegModel[0].setRotationPoint(0F, 0F, 0F);
-
-		rightLegModel[1].addShapeBox(-2F, 10.91F, -2F, 4, 1, 4, 0F, 0.41F, 0.8F, 0.4F, 0.1F, 0.8F, 0.4F, 0.1F, 0.8F, 0.4F, 0.41F, 0.8F, 0.4F, 0.41F, 0.1F, 1.8F, 0.1F, 0.1F, 1.8F, 0.1F, 0.1F, 0.4F, 0.41F, 0.1F, 0.4F); // Box 52
-		rightLegModel[1].setRotationPoint(0F, 0F, 0F);
-
 
 	}
 }

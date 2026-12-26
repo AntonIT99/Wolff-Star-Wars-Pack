@@ -1,5 +1,5 @@
 // Identity
-Name Clone Commander Pants
+Name Clone Jet Trooper Pants
 ShortName JettrooperPants
 
 // Item and rendering

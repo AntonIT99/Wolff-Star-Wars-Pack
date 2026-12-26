@@ -8,7 +8,7 @@ Description Jet Trooper with Phase I armor and a rifle-plus-sidearm loadout.
 Hat JettrooperHelmet
 Chest JettrooperArmor
 Legs JettrooperPants
-Shoes HighPoweredBoots
+Shoes clonetrooperBoots
 
 // Items
 AddItem blasterDC-15S

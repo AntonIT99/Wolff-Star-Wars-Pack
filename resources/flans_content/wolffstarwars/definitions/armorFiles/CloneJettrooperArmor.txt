@@ -10,12 +10,15 @@ Model wolffstarwars.CloneJettrooperArmour
 
 // Protection
 Type Body
-Defence 0.06
-BulletDefence 0.07
-PenetrationResistance 0.67
-ArmorPoints 2
+Defence 0.16
+BulletDefence 0.19
+PenetrationResistance 1.90
+ArmorPoints 6
 Toughness 1
 
 // Movement
+Jetpack True
+JetpackNozzle 1.6 8.5 4
+JetpackNozzle -1.6 8.5 4
 NegateFallDamage True
 MoveSpeedModifier 0.98
