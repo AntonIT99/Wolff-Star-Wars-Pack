@@ -1,0 +1,16 @@
+// Identity
+Name Darth Vader
+ShortName WolffStarWars_DarthVader
+Description Dark Lord of the Sith in heavy life support armor, wielding a red lightsaber.
+
+// Availability
+ClassLimit 1
+
+// Armour
+Hat darthVaderHelmet
+Chest darthVaderArmor
+Legs darthVaderPants
+Shoes darthVaderBoots
+
+// Items
+AddItem LightSaberRed

@@ -11,11 +11,11 @@ Overlay darthvaderhelmet
 
 // Protection
 Type Helmet
-Defence 0.06
-BulletDefence 0.07
-PenetrationResistance 1.90
-ArmorPoints 2
-Toughness 1
+Defence 0.10
+BulletDefence 0.10
+PenetrationResistance 2.40
+ArmorPoints 3
+Toughness 3
 
 // Effects
 SmokeProtection True

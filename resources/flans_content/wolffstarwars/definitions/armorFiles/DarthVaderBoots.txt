@@ -10,8 +10,8 @@ Model wolffstarwars.DarthVaderBoots
 
 // Protection
 Type Boots
-Defence 0.06
-BulletDefence 0.07
-PenetrationResistance 0.67
-ArmorPoints 2
-Toughness 1
+Defence 0.10
+BulletDefence 0.10
+PenetrationResistance 0.84
+ArmorPoints 3
+Toughness 3

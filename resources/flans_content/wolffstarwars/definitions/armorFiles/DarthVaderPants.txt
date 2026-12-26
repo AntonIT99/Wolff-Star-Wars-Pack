@@ -10,11 +10,11 @@ Model wolffstarwars.DarthVaderPants
 
 // Protection
 Type Pants
-Defence 0.12
-BulletDefence 0.14
-PenetrationResistance 1.24
-ArmorPoints 4
-Toughness 1
+Defence 0.20
+BulletDefence 0.19
+PenetrationResistance 1.56
+ArmorPoints 7
+Toughness 3
 
 // Movement
-MoveSpeedModifier 0.98
+MoveSpeedModifier 0.95

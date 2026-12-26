@@ -11,11 +11,11 @@ CapeTexture wolffstarwars_cape_vader
 
 // Protection
 Type Body
-Defence 0.16
-BulletDefence 0.19
-PenetrationResistance 1.90
-ArmorPoints 6
-Toughness 1
+Defence 0.26
+BulletDefence 0.26
+PenetrationResistance 2.40
+ArmorPoints 9
+Toughness 3
 
 // Movement
-MoveSpeedModifier 0.98
+MoveSpeedModifier 0.95
