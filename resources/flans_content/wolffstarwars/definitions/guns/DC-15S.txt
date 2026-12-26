@@ -6,10 +6,10 @@ ShortName blasterDC-15S
 Icon blasterdc-15s
 Colour 255 255 255
 Model wolffstarwars.DC15S
-Texture skindc15s
+Texture wolffstarwars_dc15s
 FlashModel wolffstarwars.MuzzleFlash
 FlashTexture sw_blueflash
-animAimOffset 0 1 0
+animAimOffset 0 1.44 0
 EjectCasings False
 
 // Ammunition

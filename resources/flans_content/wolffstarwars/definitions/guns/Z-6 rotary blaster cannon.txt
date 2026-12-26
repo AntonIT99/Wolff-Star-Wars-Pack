@@ -3,7 +3,7 @@ Name Z-6 Rotary Blaster Cannon
 ShortName Z6rotaryblaster
 
 // Item and rendering
-Icon minigun
+Icon z6rotaryblaster
 Colour 255 255 255
 DeployedModel None
 Model wolffstarwars.Z6Blaster

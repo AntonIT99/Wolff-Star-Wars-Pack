@@ -3,13 +3,13 @@ Name Blaster DC-19
 ShortName blasterDC-19
 
 // Item and rendering
-Icon blasterdc-15s
+Icon blasterdc-19
 Colour 255 255 255
-Model wolffstarwars.DC15S
-Texture skindc15s
+Model wolffstarwars.DC19
+Texture wolffstarwars_dc19
 FlashModel wolffstarwars.MuzzleFlash
 FlashTexture sw_stealthflash
-animAimOffset 0 1 0
+animAimOffset 0 1.44 0
 EjectCasings False
 
 // Ammunition

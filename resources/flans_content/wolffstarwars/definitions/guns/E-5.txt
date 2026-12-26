@@ -6,11 +6,11 @@ ShortName blasterE-5
 Icon blastere-5
 Colour 255 255 255
 Model wolffstarwars.E5
-Texture skindc15s
+Texture wolffstarwars_e5
 ModelScale 0.8
 FlashModel wolffstarwars.MuzzleFlash
 FlashTexture sw_redflash
-animAimOffset 0 2.5 1
+animAimOffset 0 2.12 0
 EjectCasings False
 
 // Ammunition

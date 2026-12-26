@@ -9,6 +9,7 @@ Model wolffstarwars.E11
 Texture e11
 FlashModel wolffstarwars.MuzzleFlash
 FlashTexture sw_redflash
+animAimOffset 0 1.09 0
 EjectCasings False
 
 // Ammunition

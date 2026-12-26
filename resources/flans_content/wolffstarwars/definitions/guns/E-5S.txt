@@ -6,7 +6,7 @@ ShortName blasterE-5s
 Icon blastere5s
 Colour 255 255 255
 Model wolffstarwars.E5S
-Texture skindc15s
+Texture wolffstarwars_e5s
 FlashModel wolffstarwars.MuzzleFlash
 FlashTexture sw_redflash
 EjectCasings False

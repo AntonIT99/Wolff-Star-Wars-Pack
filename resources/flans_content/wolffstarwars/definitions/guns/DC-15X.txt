@@ -6,7 +6,7 @@ ShortName blasterDC-15X
 Icon blasterdc15x
 Colour 255 255 255
 Model wolffstarwars.DC15X
-Texture skindc15s
+Texture wolffstarwars_dc15x
 FlashModel wolffstarwars.MuzzleFlash
 FlashTexture sw_blueflash
 EjectCasings False
