@@ -1,0 +1,20 @@
+// Identity
+Name Clone 181st Armor Division Pants Phase 2
+ShortName clone181IIPants
+
+// Item and rendering
+Icon clone181iipants
+Colour 255 255 255
+ArmourTexture clonetrooperii181legs
+Model wolffstarwars.ClonePants181
+
+// Protection
+Type Pants
+Defence 0.12
+BulletDefence 0.14
+PenetrationResistance 1.24
+ArmorPoints 4
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

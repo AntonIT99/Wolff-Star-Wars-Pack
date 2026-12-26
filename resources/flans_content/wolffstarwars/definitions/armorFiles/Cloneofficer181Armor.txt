@@ -1,0 +1,20 @@
+// Identity
+Name Clone 181st Officer Armor
+ShortName cloneofficer181Armor
+
+// Item and rendering
+Icon cloneofficer181armor
+Colour 255 255 255
+ArmourTexture cloneofficer181chestplate
+Model wolffstarwars.CloneChestplateOfficer181
+
+// Protection
+Type Body
+Defence 0.16
+BulletDefence 0.19
+PenetrationResistance 1.90
+ArmorPoints 6
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

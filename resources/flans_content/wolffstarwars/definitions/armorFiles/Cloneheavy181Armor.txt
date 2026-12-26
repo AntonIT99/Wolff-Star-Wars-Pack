@@ -1,0 +1,20 @@
+// Identity
+Name Clone 181st Heavy Trooper Armor
+ShortName cloneheavy181Armor
+
+// Item and rendering
+Icon cloneheavy181armor
+Colour 255 255 255
+ArmourTexture cloneheavy181chestplate
+Model wolffstarwars.CloneChestplateHeavy181
+
+// Protection
+Type Body
+Defence 0.16
+BulletDefence 0.19
+PenetrationResistance 1.90
+ArmorPoints 6
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

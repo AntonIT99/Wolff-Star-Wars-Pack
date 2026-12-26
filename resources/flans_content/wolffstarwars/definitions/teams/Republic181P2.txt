@@ -1,0 +1,22 @@
+// Identity
+Name 181st Armor Division - Phase II
+ShortName WolffStarWars_Republic181P2
+
+// Appearance
+VictoryFlagTexture flag_team_galactic_republic
+TextColour DarkGreen
+TeamColour 43 95 58
+Hat clone181IIHelmet
+Chest clone181IIArmor
+Legs clone181IIPants
+Shoes clonetrooperBoots
+
+// Rounds
+AllowedForRoundsGenerator False
+
+// Classes
+AddClass WolffStarWars_Republic181P2Trooper
+AddClass WolffStarWars_Republic181P2Assault
+AddClass WolffStarWars_Republic181P2Heavy
+AddClass WolffStarWars_Republic181P2Specialist
+AddClass WolffStarWars_Republic181P2Officer

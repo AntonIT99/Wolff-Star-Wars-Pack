@@ -1,0 +1,18 @@
+// Identity
+Name 181st Armor Division Officer - Phase II
+ShortName WolffStarWars_Republic181P2Officer
+SkinOverride wolffstarwars_clone_trooper_1
+Description 181st Armor Division Officer with a DC-15A, DC-17 sidearm, and one thermal detonator.
+
+// Armour
+Hat cloneofficer181Helmet
+Chest cloneofficer181Armor
+Legs clone181IIPants
+Shoes clone181IIBoots
+
+// Items
+AddItem blasterDC-15A
+AddItem blasterDC-17
+AddItem ThermalDetonator
+AddItem Dc15Ammo 4
+AddItem Dc17Ammo 2

@@ -1,0 +1,17 @@
+// Identity
+Name 181st Armor Division Specialist - Phase II
+ShortName WolffStarWars_Republic181P2Specialist
+SkinOverride wolffstarwars_clone_trooper_1
+Description 181st Armor Division Specialist with a DC-15X and DC-17 sidearm.
+
+// Armour
+Hat clonespecialist181Helmet
+Chest clonespecialist181Armor
+Legs clonespecialist181Pants
+Shoes clonespecialist181Boots
+
+// Items
+AddItem blasterDC-15X
+AddItem blasterDC-17
+AddItem Dc15xAmmo 3
+AddItem Dc17Ammo 2

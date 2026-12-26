@@ -1,0 +1,17 @@
+// Identity
+Name Clone 181st Specialist Boots
+ShortName clonespecialist181Boots
+
+// Item and rendering
+Icon clonespecialist181boots
+Colour 255 255 255
+ArmourTexture clonespecialist181boots
+Model wolffstarwars.CloneBootsSpecialist181
+
+// Protection
+Type Boots
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 0.67
+ArmorPoints 2
+Toughness 1

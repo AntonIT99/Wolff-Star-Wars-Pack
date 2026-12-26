@@ -1,0 +1,17 @@
+// Identity
+Name Clone 181st Armor Division Boots Phase 2
+ShortName clone181IIBoots
+
+// Item and rendering
+Icon clone181iiboots
+Colour 255 255 255
+ArmourTexture clonetrooperii181boots
+Model wolffstarwars.CloneBoots
+
+// Protection
+Type Boots
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 0.67
+ArmorPoints 2
+Toughness 1

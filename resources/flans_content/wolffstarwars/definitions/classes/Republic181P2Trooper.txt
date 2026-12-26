@@ -1,0 +1,16 @@
+// Identity
+Name 181st Armor Division Trooper - Phase II
+ShortName WolffStarWars_Republic181P2Trooper
+SkinOverride wolffstarwars_clone_trooper_1
+Description 181st Armor Division Trooper with a standard Republic combat loadout.
+
+// Armour
+Hat clone181IIHelmet
+Chest clone181IIArmor
+Legs clone181IIPants
+Shoes clonetrooperBoots
+
+// Items
+AddItem blasterDC-15A
+AddItem ThermalDetonator
+AddItem Dc15Ammo 4
