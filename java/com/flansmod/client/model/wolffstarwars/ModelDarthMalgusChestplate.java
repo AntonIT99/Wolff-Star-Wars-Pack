@@ -272,7 +272,7 @@ public class ModelDarthMalgusChestplate extends ModelCustomArmour //Same as File
 		bodyModel[62].addShapeBox(3.3F, -0.35F, 3F, 13, 10, 2, 0F, 0F, 0F, -0.1F, -9.8F, -0.2F, -0.25F, -9.8F, -0.2F, -1.38F, 0F, 0F, -1.45F, -0.6F, -8.6F, 0F, -11.2F, -7.8F, -0.05F, -11.2F, -7.8F, -1.55F, -0.6F, -8.6F, -1.6F); // Pauldron rear flap
 		bodyModel[62].setRotationPoint(0F, 0F, 0F);
 
-		leftArmModel = new ModelRendererTurbo[9];
+		leftArmModel = new ModelRendererTurbo[13];
 		leftArmModel[0] = new ModelRendererTurbo(this, 0, 135, textureX, textureY); // Shoulder
 		leftArmModel[1] = new ModelRendererTurbo(this, 120, 87, textureX, textureY); // Sleeve
 		leftArmModel[2] = new ModelRendererTurbo(this, 176, 156, textureX, textureY); // Elbow
@@ -280,8 +280,12 @@ public class ModelDarthMalgusChestplate extends ModelCustomArmour //Same as File
 		leftArmModel[4] = new ModelRendererTurbo(this, 116, 223, textureX, textureY); // Elbow guard
 		leftArmModel[5] = new ModelRendererTurbo(this, 0, 51, textureX, textureY); // Gauntlet
 		leftArmModel[6] = new ModelRendererTurbo(this, 130, 0, textureX, textureY); // Wrist controls
-		leftArmModel[7] = new ModelRendererTurbo(this, 0, 158, textureX, textureY); // Glove
-		leftArmModel[8] = new ModelRendererTurbo(this, 0, 226, textureX, textureY); // Hand plate
+		leftArmModel[7] = new ModelRendererTurbo(this, 244, 5, textureX, textureY); // Wrist light
+		leftArmModel[8] = new ModelRendererTurbo(this, 250, 5, textureX, textureY); // Wrist light
+		leftArmModel[9] = new ModelRendererTurbo(this, 250, 5, textureX, textureY); // Wrist light
+		leftArmModel[10] = new ModelRendererTurbo(this, 244, 5, textureX, textureY); // Wrist light
+		leftArmModel[11] = new ModelRendererTurbo(this, 0, 158, textureX, textureY); // Glove
+		leftArmModel[12] = new ModelRendererTurbo(this, 0, 226, textureX, textureY); // Hand plate
 
 		leftArmModel[0].addShapeBox(-1.07F, -2.02F, -2.36F, 14, 8, 15, 0F, -0.02F, 0F, -0.16F, -9.73F, 0F, -0.16F, -9.73F, 0F, -10.44F, -0.02F, 0F, -10.44F, 0F, -5.38F, 0F, -9.51F, -5.38F, 0F, -9.51F, -5.38F, -10.28F, 0F, -5.38F, -10.28F); // Shoulder
 		leftArmModel[0].setRotationPoint(0F, 0F, 0F);
@@ -304,13 +308,29 @@ public class ModelDarthMalgusChestplate extends ModelCustomArmour //Same as File
 		leftArmModel[6].addShapeBox(3.1F, 4.75F, -1.75F, 5, 20, 21, 0F, 0F, -0.2F, 0F, -4.22F, 0F, 0F, -4.22F, 0F, -17.5F, 0F, -0.2F, -17.5F, 0F, -16.8F, -0.3F, -4.48F, -16.8F, -0.3F, -4.48F, -16.8F, -17.8F, 0F, -16.8F, -17.8F); // Wrist controls
 		leftArmModel[6].setRotationPoint(0F, 0F, 0F);
 
-		leftArmModel[7].addShapeBox(-1.09F, 7.8F, -2.13F, 12, 7, 12, 0F, 0F, 0F, 0F, -7.78F, 0F, 0F, -7.78F, 0F, -7.74F, 0F, 0F, -7.74F, 0F, -4.7F, 0F, -7.78F, -4.7F, 0F, -7.78F, -4.7F, -7.74F, 0F, -4.7F, -7.74F); // Glove
+		leftArmModel[7].addShapeBox(3.669F, 5.38F, -1.15F, 1, 1, 2, 0F, 0F, 0F, 0F, -0.8F, 0F, 0F, -0.8F, 0F, -1.7F, 0F, 0F, -1.7F, 0F, -0.76F, 0F, -0.8F, -0.76F, 0F, -0.8F, -0.76F, -1.7F, 0F, -0.76F, -1.7F); // Wrist light
 		leftArmModel[7].setRotationPoint(0F, 0F, 0F);
+		leftArmModel[7].glow = true;
 
-		leftArmModel[8].addShapeBox(3.05F, 8.35F, -1.25F, 2, 5, 10, 0F, 0F, 0F, 0F, -1.69F, 0F, 0F, -1.69F, 0F, -7.5F, 0F, 0F, -7.5F, 0F, -3.9F, 0F, -1.69F, -3.9F, 0F, -1.69F, -3.9F, -7.5F, 0F, -3.9F, -7.5F); // Hand plate
+		leftArmModel[8].addShapeBox(3.669F, 5.38F, -0.67F, 1, 1, 2, 0F, 0F, 0F, 0F, -0.8F, 0F, 0F, -0.8F, 0F, -1.7F, 0F, 0F, -1.7F, 0F, -0.76F, 0F, -0.8F, -0.76F, 0F, -0.8F, -0.76F, -1.7F, 0F, -0.76F, -1.7F); // Wrist light
 		leftArmModel[8].setRotationPoint(0F, 0F, 0F);
+		leftArmModel[8].glow = true;
 
-		rightArmModel = new ModelRendererTurbo[9];
+		leftArmModel[9].addShapeBox(3.643F, 5.7F, -1.15F, 1, 1, 2, 0F, 0F, 0F, 0F, -0.8F, 0F, 0F, -0.8F, 0F, -1.7F, 0F, 0F, -1.7F, 0F, -0.76F, 0F, -0.8F, -0.76F, 0F, -0.8F, -0.76F, -1.7F, 0F, -0.76F, -1.7F); // Wrist light
+		leftArmModel[9].setRotationPoint(0F, 0F, 0F);
+		leftArmModel[9].glow = true;
+
+		leftArmModel[10].addShapeBox(3.643F, 5.7F, -0.67F, 1, 1, 2, 0F, 0F, 0F, 0F, -0.8F, 0F, 0F, -0.8F, 0F, -1.7F, 0F, 0F, -1.7F, 0F, -0.76F, 0F, -0.8F, -0.76F, 0F, -0.8F, -0.76F, -1.7F, 0F, -0.76F, -1.7F); // Wrist light
+		leftArmModel[10].setRotationPoint(0F, 0F, 0F);
+		leftArmModel[10].glow = true;
+
+		leftArmModel[11].addShapeBox(-1.09F, 7.8F, -2.13F, 12, 7, 12, 0F, 0F, 0F, 0F, -7.78F, 0F, 0F, -7.78F, 0F, -7.74F, 0F, 0F, -7.74F, 0F, -4.7F, 0F, -7.78F, -4.7F, 0F, -7.78F, -4.7F, -7.74F, 0F, -4.7F, -7.74F); // Glove
+		leftArmModel[11].setRotationPoint(0F, 0F, 0F);
+
+		leftArmModel[12].addShapeBox(3.05F, 8.35F, -1.25F, 2, 5, 10, 0F, 0F, 0F, 0F, -1.69F, 0F, 0F, -1.69F, 0F, -7.5F, 0F, 0F, -7.5F, 0F, -3.9F, 0F, -1.69F, -3.9F, 0F, -1.69F, -3.9F, -7.5F, 0F, -3.9F, -7.5F); // Hand plate
+		leftArmModel[12].setRotationPoint(0F, 0F, 0F);
+
+		rightArmModel = new ModelRendererTurbo[13];
 		rightArmModel[0] = new ModelRendererTurbo(this, 186, 133, textureX, textureY); // Shoulder
 		rightArmModel[1] = new ModelRendererTurbo(this, 0, 77, textureX, textureY); // Sleeve
 		rightArmModel[2] = new ModelRendererTurbo(this, 132, 151, textureX, textureY); // Elbow
@@ -318,8 +338,12 @@ public class ModelDarthMalgusChestplate extends ModelCustomArmour //Same as File
 		rightArmModel[4] = new ModelRendererTurbo(this, 92, 220, textureX, textureY); // Elbow guard
 		rightArmModel[5] = new ModelRendererTurbo(this, 182, 0, textureX, textureY); // Gauntlet
 		rightArmModel[6] = new ModelRendererTurbo(this, 78, 0, textureX, textureY); // Wrist controls
-		rightArmModel[7] = new ModelRendererTurbo(this, 110, 112, textureX, textureY); // Glove
-		rightArmModel[8] = new ModelRendererTurbo(this, 182, 224, textureX, textureY); // Hand plate
+		rightArmModel[7] = new ModelRendererTurbo(this, 244, 5, textureX, textureY); // Wrist light
+		rightArmModel[8] = new ModelRendererTurbo(this, 250, 5, textureX, textureY); // Wrist light
+		rightArmModel[9] = new ModelRendererTurbo(this, 250, 5, textureX, textureY); // Wrist light
+		rightArmModel[10] = new ModelRendererTurbo(this, 244, 5, textureX, textureY); // Wrist light
+		rightArmModel[11] = new ModelRendererTurbo(this, 110, 112, textureX, textureY); // Glove
+		rightArmModel[12] = new ModelRendererTurbo(this, 182, 224, textureX, textureY); // Hand plate
 
 		rightArmModel[0].addShapeBox(-3.42F, -2.02F, -2.36F, 14, 8, 15, 0F, -0.22F, 0F, -0.16F, -9.53F, 0F, -0.16F, -9.53F, 0F, -10.44F, -0.22F, 0F, -10.44F, 0F, -5.38F, 0F, -9.51F, -5.38F, 0F, -9.51F, -5.38F, -10.28F, 0F, -5.38F, -10.28F); // Shoulder
 		rightArmModel[0].setRotationPoint(0F, 0F, 0F);
@@ -342,10 +366,26 @@ public class ModelDarthMalgusChestplate extends ModelCustomArmour //Same as File
 		rightArmModel[6].addShapeBox(-3.88F, 4.75F, -1.75F, 5, 20, 21, 0F, 0F, 0F, 0F, -4.22F, -0.2F, 0F, -4.22F, -0.2F, -17.5F, 0F, 0F, -17.5F, -0.26F, -16.8F, -0.3F, -4.22F, -16.8F, -0.3F, -4.22F, -16.8F, -17.8F, -0.26F, -16.8F, -17.8F); // Wrist controls
 		rightArmModel[6].setRotationPoint(0F, 0F, 0F);
 
-		rightArmModel[7].addShapeBox(-3.13F, 7.8F, -2.13F, 12, 7, 12, 0F, 0F, 0F, 0F, -7.78F, 0F, 0F, -7.78F, 0F, -7.74F, 0F, 0F, -7.74F, 0F, -4.7F, 0F, -7.78F, -4.7F, 0F, -7.78F, -4.7F, -7.74F, 0F, -4.7F, -7.74F); // Glove
+		rightArmModel[7].addShapeBox(-3.869F, 5.38F, -1.15F, 1, 1, 2, 0F, 0F, 0F, 0F, -0.8F, 0F, 0F, -0.8F, 0F, -1.7F, 0F, 0F, -1.7F, 0F, -0.76F, 0F, -0.8F, -0.76F, 0F, -0.8F, -0.76F, -1.7F, 0F, -0.76F, -1.7F); // Wrist light
 		rightArmModel[7].setRotationPoint(0F, 0F, 0F);
+		rightArmModel[7].glow = true;
 
-		rightArmModel[8].addShapeBox(-3.36F, 8.35F, -1.25F, 2, 5, 10, 0F, 0F, 0F, 0F, -1.69F, 0F, 0F, -1.69F, 0F, -7.5F, 0F, 0F, -7.5F, 0F, -3.9F, 0F, -1.69F, -3.9F, 0F, -1.69F, -3.9F, -7.5F, 0F, -3.9F, -7.5F); // Hand plate
+		rightArmModel[8].addShapeBox(-3.869F, 5.38F, -0.67F, 1, 1, 2, 0F, 0F, 0F, 0F, -0.8F, 0F, 0F, -0.8F, 0F, -1.7F, 0F, 0F, -1.7F, 0F, -0.76F, 0F, -0.8F, -0.76F, 0F, -0.8F, -0.76F, -1.7F, 0F, -0.76F, -1.7F); // Wrist light
 		rightArmModel[8].setRotationPoint(0F, 0F, 0F);
+		rightArmModel[8].glow = true;
+
+		rightArmModel[9].addShapeBox(-3.843F, 5.7F, -1.15F, 1, 1, 2, 0F, 0F, 0F, 0F, -0.8F, 0F, 0F, -0.8F, 0F, -1.7F, 0F, 0F, -1.7F, 0F, -0.76F, 0F, -0.8F, -0.76F, 0F, -0.8F, -0.76F, -1.7F, 0F, -0.76F, -1.7F); // Wrist light
+		rightArmModel[9].setRotationPoint(0F, 0F, 0F);
+		rightArmModel[9].glow = true;
+
+		rightArmModel[10].addShapeBox(-3.843F, 5.7F, -0.67F, 1, 1, 2, 0F, 0F, 0F, 0F, -0.8F, 0F, 0F, -0.8F, 0F, -1.7F, 0F, 0F, -1.7F, 0F, -0.76F, 0F, -0.8F, -0.76F, 0F, -0.8F, -0.76F, -1.7F, 0F, -0.76F, -1.7F); // Wrist light
+		rightArmModel[10].setRotationPoint(0F, 0F, 0F);
+		rightArmModel[10].glow = true;
+
+		rightArmModel[11].addShapeBox(-3.13F, 7.8F, -2.13F, 12, 7, 12, 0F, 0F, 0F, 0F, -7.78F, 0F, 0F, -7.78F, 0F, -7.74F, 0F, 0F, -7.74F, 0F, -4.7F, 0F, -7.78F, -4.7F, 0F, -7.78F, -4.7F, -7.74F, 0F, -4.7F, -7.74F); // Glove
+		rightArmModel[11].setRotationPoint(0F, 0F, 0F);
+
+		rightArmModel[12].addShapeBox(-3.36F, 8.35F, -1.25F, 2, 5, 10, 0F, 0F, 0F, 0F, -1.69F, 0F, 0F, -1.69F, 0F, -7.5F, 0F, 0F, -7.5F, 0F, -3.9F, 0F, -1.69F, -3.9F, 0F, -1.69F, -3.9F, -7.5F, 0F, -3.9F, -7.5F); // Hand plate
+		rightArmModel[12].setRotationPoint(0F, 0F, 0F);
 	}
 }
