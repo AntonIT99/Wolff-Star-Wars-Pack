@@ -1,0 +1,21 @@
+// Identity
+Name Commander Neyo's Clone Helmet Phase 2
+ShortName neyocloneIIHelmet
+
+// Item and rendering
+Icon neyocloneiihelmet
+Colour 255 255 255
+ArmourTexture clonebarc91helmet
+Model wolffstarwars.CloneHelmetBARC91
+Overlay clonehelmet
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True

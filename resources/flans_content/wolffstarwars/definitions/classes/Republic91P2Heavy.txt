@@ -1,0 +1,17 @@
+// Identity
+Name 91st Reconnaissance Corps Heavy - Phase II
+ShortName WolffStarWars_Republic91P2Heavy
+SkinOverride wolffstarwars_clone_trooper_1
+Description 91st Reconnaissance Corps Heavy with a standard Republic combat loadout.
+
+// Armour
+Hat clone91IIHelmet
+Chest clone91IIArmor
+Legs clone91IIPants
+Shoes clonetrooperBoots
+
+// Items
+AddItem Z6rotaryblaster
+AddItem blasterDC-17
+AddItem Z6Ammo 8
+AddItem Dc17Ammo 2

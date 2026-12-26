@@ -1,0 +1,23 @@
+// Identity
+Name 91st Reconnaissance Corps - Phase II
+ShortName WolffStarWars_Republic91P2
+
+// Appearance
+VictoryFlagTexture flag_team_galactic_republic
+TextColour DarkRed
+TeamColour 142 43 49
+Hat clone91IIHelmet
+Chest clone91IIArmor
+Legs clone91IIPants
+Shoes clonetrooperBoots
+
+// Rounds
+AllowedForRoundsGenerator False
+
+// Classes
+AddClass WolffStarWars_Republic91P2Trooper
+AddClass WolffStarWars_Republic91P2Assault
+AddClass WolffStarWars_Republic91P2Heavy
+AddClass WolffStarWars_Republic91P2Marksman
+AddClass WolffStarWars_Republic91P2BARC
+AddClass WolffStarWars_Republic91P2Neyo

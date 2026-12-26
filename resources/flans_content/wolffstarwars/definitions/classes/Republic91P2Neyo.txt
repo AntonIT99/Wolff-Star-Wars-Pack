@@ -1,0 +1,18 @@
+// Identity
+Name Commander Neyo - Phase II
+ShortName WolffStarWars_Republic91P2Neyo
+SkinOverride wolffstarwars_clone_trooper_1
+Description Commander Neyo with a DC-15A, DC-17 sidearm, and one thermal detonator.
+
+// Armour
+Hat neyocloneIIHelmet
+Chest neyocloneIIArmor
+Legs clone91IIPants
+Shoes clonetrooperBoots
+
+// Items
+AddItem blasterDC-15A
+AddItem blasterDC-17
+AddItem ThermalDetonator
+AddItem Dc15Ammo 4
+AddItem Dc17Ammo 2

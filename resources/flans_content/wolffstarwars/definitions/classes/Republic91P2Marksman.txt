@@ -1,0 +1,17 @@
+// Identity
+Name 91st Reconnaissance Corps Marksman - Phase II
+ShortName WolffStarWars_Republic91P2Marksman
+SkinOverride wolffstarwars_clone_trooper_1
+Description 91st Reconnaissance Corps Marksman with a standard Republic combat loadout.
+
+// Armour
+Hat clone91IIHelmet
+Chest clone91IIArmor
+Legs clone91IIPants
+Shoes clonetrooperBoots
+
+// Items
+AddItem blasterDC-15X
+AddItem blasterDC-17
+AddItem Dc15xAmmo 3
+AddItem Dc17Ammo 2

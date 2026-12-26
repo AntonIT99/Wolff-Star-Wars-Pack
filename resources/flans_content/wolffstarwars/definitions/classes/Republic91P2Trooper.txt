@@ -1,0 +1,16 @@
+// Identity
+Name 91st Reconnaissance Corps Trooper - Phase II
+ShortName WolffStarWars_Republic91P2Trooper
+SkinOverride wolffstarwars_clone_trooper_1
+Description 91st Reconnaissance Corps Trooper with a standard Republic combat loadout.
+
+// Armour
+Hat clone91IIHelmet
+Chest clone91IIArmor
+Legs clone91IIPants
+Shoes clonetrooperBoots
+
+// Items
+AddItem blasterDC-15A
+AddItem ThermalDetonator
+AddItem Dc15Ammo 4

@@ -1,0 +1,20 @@
+// Identity
+Name Clone 91st Reconnaissance Corps Pants Phase 2
+ShortName clone91IIPants
+
+// Item and rendering
+Icon clone91iipants
+Colour 255 255 255
+ArmourTexture clonetrooperii91legs
+Model wolffstarwars.ClonePants91
+
+// Protection
+Type Pants
+Defence 0.12
+BulletDefence 0.14
+PenetrationResistance 1.24
+ArmorPoints 4
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98
