@@ -1,0 +1,15 @@
+// Identity
+Name Support Stormtrooper
+ShortName WolffStarWars_ImperialSupportStormtrooper
+Description Stormtrooper with a T-21 light repeating blaster.
+
+// Armour
+Hat stormtrooperHelmet
+Chest stormtrooperArmor
+Legs stormtrooperPants
+Shoes stormtrooperBoots
+
+// Items
+AddItem blasterT-21
+AddItem ThermalDetonator
+AddItem T-21Ammo 5

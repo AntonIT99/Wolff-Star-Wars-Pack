@@ -1,0 +1,16 @@
+// Identity
+Name Rebel Fleet Rifleman
+ShortName WolffStarWars_RebelFleetRifleman
+Description Rebel Fleet Trooper with an A280 blaster rifle and a DH-17 pistol.
+
+// Armour
+Hat rebelFleetTrooperHelmet
+Chest rebelFleetTrooperArmor
+Legs rebelFleetTrooperPants
+Shoes rebelFleetTrooperBoots
+
+// Items
+AddItem blasterA280
+AddItem blasterDH-17
+AddItem A280Ammo 6
+AddItem DH-17Ammo 2

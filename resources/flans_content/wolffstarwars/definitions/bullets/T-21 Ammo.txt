@@ -1,0 +1,33 @@
+// Identity
+Name T-21 Ammo
+ShortName T-21Ammo
+
+// Item and rendering
+Model wolffstarwars.LaserBeam
+Colour 255 255 255
+Texture wolffstarwars_laser_red
+Icon laserblasterammo
+RoundsPerItem 60
+ModelScale 1.35
+
+// Ballistics
+MuzzleVelocity 300
+FallSpeed 0
+
+// Damage and detonation
+Damage 24
+Explosion 0
+ExplodeOnImpact false
+Fuse 0
+Fire 0
+BreaksGlass True
+HitBoxSize 0.1
+Penetrates False
+
+// Sounds and particles
+FlakParticles 0
+ImpactSparks 8
+ImpactSparkColor 1 0.09 0.03
+ImpactSparkSize 1.4
+HitSound bullet
+SmokeTrail False

@@ -1,6 +1,11 @@
 {
   "version": 2,
   "sounds": {
+    "a280shoot.ogg": {
+      "key": "a280shoot",
+      "size": 10633,
+      "ticks": 16
+    },
     "bazookareload.ogg": {
       "key": "bazookareload",
       "size": 60508,
@@ -45,6 +50,16 @@
       "key": "detonator_explosion",
       "size": 22960,
       "ticks": 33
+    },
+    "dh17shoot.ogg": {
+      "key": "dh17shoot",
+      "size": 9001,
+      "ticks": 12
+    },
+    "dlt19shoot.ogg": {
+      "key": "dlt19shoot",
+      "size": 9874,
+      "ticks": 14
     },
     "droidekashoot.ogg": {
       "key": "droidekashoot",
@@ -245,6 +260,11 @@
       "key": "stg44shoot",
       "size": 29516,
       "ticks": 28
+    },
+    "t21shoot.ogg": {
+      "key": "t21shoot",
+      "size": 12303,
+      "ticks": 20
     },
     "z6blastercooldown.ogg": {
       "key": "z6blastercooldown",

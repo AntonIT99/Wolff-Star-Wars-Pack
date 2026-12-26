@@ -1,0 +1,58 @@
+// Identity
+Name Blaster T-21
+ShortName blasterT-21
+
+// Item and rendering
+Icon blastert21
+Colour 255 255 255
+Model wolffstarwars.T21
+Texture wolffstarwars_t21
+FlashModel wolffstarwars.HeavyMuzzleFlash
+FlashTexture sw_redflash
+animAimOffset 0 2.53 0
+EjectCasings False
+
+// Ammunition
+Ammo T-21Ammo
+Ammo blasterStunAmmo
+ReloadTime 80
+
+// Operation
+RoundsPerMin 450.0
+Mode FullAuto
+Deployable False
+OneHanded False
+MoveSpeedModifier 0.85
+
+// Ballistics
+Recoil 5
+Dispersion 0.17
+MuzzleVelocity 300.0
+
+// Damage and protection
+Damage 1
+
+// Optics
+Scope None
+ZoomLevel 1.0
+FOVZoomLevel 1.25
+
+// Attachments
+AllowAllAttachments true
+NumGenericAttachmentSlots 2
+AllowBarrelAttachments true
+AllowScopeAttachments true
+AllowStockAttachments true
+AllowGripAttachments true
+
+// Sounds
+ShootSound t21shoot
+SoundLength 0
+DistortSound False
+ReloadSound MG42Reload
+
+// Tooltip
+ShowDamage True
+ShowRecoil True
+ShowAccuracy True
+ShowReloadTime True

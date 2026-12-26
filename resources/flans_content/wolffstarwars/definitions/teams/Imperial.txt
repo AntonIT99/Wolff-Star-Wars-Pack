@@ -16,5 +16,7 @@ AllowedForRoundsGenerator False
 
 // Classes
 AddClass WolffStarWars_ImperialStormtrooper
+AddClass WolffStarWars_ImperialHeavyStormtrooper
+AddClass WolffStarWars_ImperialSupportStormtrooper
 AddClass WolffStarWars_ImperialShadowtrooper
 AddClass WolffStarWars_DarthVader

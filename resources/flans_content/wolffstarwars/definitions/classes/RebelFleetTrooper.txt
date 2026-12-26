@@ -10,6 +10,6 @@ Legs rebelFleetTrooperPants
 Shoes rebelFleetTrooperBoots
 
 // Items
-AddItem blasterE-11
+AddItem blasterDH-17
 AddItem ThermalDetonator
-AddItem E-11Ammo 4
+AddItem DH-17Ammo 4

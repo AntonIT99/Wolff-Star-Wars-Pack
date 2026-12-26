@@ -16,3 +16,4 @@ AllowedForRoundsGenerator False
 
 // Classes
 AddClass WolffStarWars_RebelFleetTrooper
+AddClass WolffStarWars_RebelFleetRifleman

@@ -1,0 +1,57 @@
+// Identity
+Name Blaster DH-17
+ShortName blasterDH-17
+
+// Item and rendering
+Icon blasterdh17
+Colour 255 255 255
+Model wolffstarwars.DH17
+Texture wolffstarwars_dh17
+FlashModel wolffstarwars.MuzzleFlash
+FlashTexture sw_redflash
+animAimOffset 0 1.85 0
+EjectCasings False
+
+// Ammunition
+Ammo DH-17Ammo
+Ammo blasterStunAmmo
+ReloadTime 30
+
+// Operation
+RoundsPerMin 400.0
+Mode FullAuto
+Deployable False
+OneHanded True
+
+// Ballistics
+Recoil 2
+Dispersion 0.4
+MuzzleVelocity 250.0
+
+// Damage and protection
+Damage 1
+
+// Optics
+Scope None
+ZoomLevel 1.0
+FOVZoomLevel 1.25
+
+// Attachments
+AllowAllAttachments true
+NumGenericAttachmentSlots 2
+AllowBarrelAttachments true
+AllowScopeAttachments true
+AllowStockAttachments true
+AllowGripAttachments true
+
+// Sounds
+ShootSound dh17shoot
+SoundLength 0
+DistortSound False
+ReloadSound lugerReload
+
+// Tooltip
+ShowDamage True
+ShowRecoil True
+ShowAccuracy True
+ShowReloadTime True

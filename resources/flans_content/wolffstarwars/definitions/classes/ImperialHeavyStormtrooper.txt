@@ -1,0 +1,15 @@
+// Identity
+Name Heavy Stormtrooper
+ShortName WolffStarWars_ImperialHeavyStormtrooper
+Description Stormtrooper with a DLT-19 heavy blaster rifle.
+
+// Armour
+Hat stormtrooperHelmet
+Chest stormtrooperArmor
+Legs stormtrooperPants
+Shoes stormtrooperBoots
+
+// Items
+AddItem blasterDLT-19
+AddItem ThermalDetonator
+AddItem DLT-19Ammo 4

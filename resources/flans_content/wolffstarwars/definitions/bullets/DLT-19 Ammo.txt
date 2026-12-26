@@ -1,0 +1,33 @@
+// Identity
+Name DLT-19 Ammo
+ShortName DLT-19Ammo
+
+// Item and rendering
+Model wolffstarwars.LaserBeam
+Colour 255 255 255
+Texture wolffstarwars_laser_red
+Icon laserblasterammo
+RoundsPerItem 120
+ModelScale 1.2
+
+// Ballistics
+MuzzleVelocity 300
+FallSpeed 0
+
+// Damage and detonation
+Damage 20
+Explosion 0
+ExplodeOnImpact false
+Fuse 0
+Fire 0
+BreaksGlass True
+HitBoxSize 0.1
+Penetrates False
+
+// Sounds and particles
+FlakParticles 0
+ImpactSparks 7
+ImpactSparkColor 1 0.09 0.03
+ImpactSparkSize 1.25
+HitSound bullet
+SmokeTrail False

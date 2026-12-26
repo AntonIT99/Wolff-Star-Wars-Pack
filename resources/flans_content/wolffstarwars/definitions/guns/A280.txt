@@ -1,0 +1,57 @@
+// Identity
+Name Blaster A280
+ShortName blasterA280
+
+// Item and rendering
+Icon blastera280
+Colour 255 255 255
+Model wolffstarwars.A280
+Texture wolffstarwars_a280
+FlashModel wolffstarwars.MuzzleFlash
+FlashTexture sw_redflash
+animAimOffset 0 0.65 0
+EjectCasings False
+
+// Ammunition
+Ammo A280Ammo
+Ammo blasterStunAmmo
+ReloadTime 60
+
+// Operation
+RoundsPerMin 300.0
+Mode FullAuto
+Deployable False
+OneHanded False
+
+// Ballistics
+Recoil 4
+Dispersion 0.11
+MuzzleVelocity 300.0
+
+// Damage and protection
+Damage 1
+
+// Optics
+Scope None
+ZoomLevel 1.0
+FOVZoomLevel 1.25
+
+// Attachments
+AllowAllAttachments true
+NumGenericAttachmentSlots 2
+AllowBarrelAttachments true
+AllowScopeAttachments true
+AllowStockAttachments true
+AllowGripAttachments true
+
+// Sounds
+ShootSound a280shoot
+SoundLength 0
+DistortSound False
+ReloadSound MG42Reload
+
+// Tooltip
+ShowDamage True
+ShowRecoil True
+ShowAccuracy True
+ShowReloadTime True

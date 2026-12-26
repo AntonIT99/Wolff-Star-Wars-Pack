@@ -136,6 +136,30 @@
       "flansmod:dc17shoot"
     ]
   },
+  "dh17shoot": {
+    "category": "player",
+    "sounds": [
+      "flansmod:dh17shoot"
+    ]
+  },
+  "a280shoot": {
+    "category": "player",
+    "sounds": [
+      "flansmod:a280shoot"
+    ]
+  },
+  "dlt19shoot": {
+    "category": "player",
+    "sounds": [
+      "flansmod:dlt19shoot"
+    ]
+  },
+  "t21shoot": {
+    "category": "player",
+    "sounds": [
+      "flansmod:t21shoot"
+    ]
+  },
   "e5shoot": {
     "category": "player",
     "sounds": [

@@ -1,0 +1,31 @@
+// Identity
+Name DH-17 Ammo
+ShortName DH-17Ammo
+
+// Item and rendering
+Model wolffstarwars.LaserBeam
+Colour 255 255 255
+Texture wolffstarwars_laser_red
+Icon laserblasterammo
+RoundsPerItem 50
+
+// Ballistics
+MuzzleVelocity 250
+FallSpeed 0
+
+// Damage and detonation
+Damage 12
+Explosion 0
+ExplodeOnImpact false
+Fuse 0
+Fire 0
+BreaksGlass True
+HitBoxSize 0.1
+Penetrates False
+
+// Sounds and particles
+FlakParticles 0
+ImpactSparks 5
+ImpactSparkColor 1 0.09 0.03
+HitSound bullet
+SmokeTrail False

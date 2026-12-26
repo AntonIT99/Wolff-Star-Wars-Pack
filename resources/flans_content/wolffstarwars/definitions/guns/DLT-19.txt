@@ -1,0 +1,58 @@
+// Identity
+Name Blaster DLT-19
+ShortName blasterDLT-19
+
+// Item and rendering
+Icon blasterdlt19
+Colour 255 255 255
+Model wolffstarwars.DLT19
+Texture wolffstarwars_dlt19
+FlashModel wolffstarwars.HeavyMuzzleFlash
+FlashTexture sw_redflash
+animAimOffset 0 3.3 0
+EjectCasings False
+
+// Ammunition
+Ammo DLT-19Ammo
+Ammo blasterStunAmmo
+ReloadTime 80
+
+// Operation
+RoundsPerMin 600.0
+Mode FullAuto
+Deployable False
+OneHanded False
+MoveSpeedModifier 0.85
+
+// Ballistics
+Recoil 4
+Dispersion 0.2
+MuzzleVelocity 300.0
+
+// Damage and protection
+Damage 1
+
+// Optics
+Scope None
+ZoomLevel 1.0
+FOVZoomLevel 1.25
+
+// Attachments
+AllowAllAttachments true
+NumGenericAttachmentSlots 2
+AllowBarrelAttachments true
+AllowScopeAttachments true
+AllowStockAttachments true
+AllowGripAttachments true
+
+// Sounds
+ShootSound dlt19shoot
+SoundLength 0
+DistortSound False
+ReloadSound MG42Reload
+
+// Tooltip
+ShowDamage True
+ShowRecoil True
+ShowAccuracy True
+ShowReloadTime True
