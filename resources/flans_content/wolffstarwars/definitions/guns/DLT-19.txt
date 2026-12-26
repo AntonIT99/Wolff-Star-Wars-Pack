@@ -9,7 +9,7 @@ Model wolffstarwars.DLT19
 Texture wolffstarwars_dlt19
 FlashModel wolffstarwars.HeavyMuzzleFlash
 FlashTexture sw_redflash
-animAimOffset 0 3.3 0
+animAimOffset -2 3.2 0
 EjectCasings False
 
 // Ammunition

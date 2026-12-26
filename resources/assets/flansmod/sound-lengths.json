@@ -3,7 +3,7 @@
   "sounds": {
     "a280shoot.ogg": {
       "key": "a280shoot",
-      "size": 10633,
+      "size": 10571,
       "ticks": 16
     },
     "bazookareload.ogg": {
@@ -53,13 +53,13 @@
     },
     "dh17shoot.ogg": {
       "key": "dh17shoot",
-      "size": 9001,
-      "ticks": 12
+      "size": 10882,
+      "ticks": 17
     },
     "dlt19shoot.ogg": {
       "key": "dlt19shoot",
-      "size": 9874,
-      "ticks": 14
+      "size": 9895,
+      "ticks": 13
     },
     "droidekashoot.ogg": {
       "key": "droidekashoot",
@@ -263,8 +263,8 @@
     },
     "t21shoot.ogg": {
       "key": "t21shoot",
-      "size": 12303,
-      "ticks": 20
+      "size": 12546,
+      "ticks": 21
     },
     "z6blastercooldown.ogg": {
       "key": "z6blastercooldown",
