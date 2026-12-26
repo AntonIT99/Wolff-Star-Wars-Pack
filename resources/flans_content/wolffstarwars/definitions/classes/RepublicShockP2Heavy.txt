@@ -5,9 +5,9 @@ SkinOverride wolffstarwars_clone_trooper_1
 Description Shock Troopers - Phase II Heavy Trooper with a standard Republic combat loadout.
 
 // Armour
-Hat cloneShockIIHelmet
-Chest cloneShockIIArmor
-Legs cloneShockIIPants
+Hat cloneheavyShockIIHelmet
+Chest cloneheavyShockIIArmor
+Legs cloneheavyShockIIPants
 Shoes cloneShockIIBoots
 
 // Items

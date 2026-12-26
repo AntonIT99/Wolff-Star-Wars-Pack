@@ -1,0 +1,18 @@
+// Identity
+Name Commander Fox - Phase II
+ShortName WolffStarWars_RepublicShockP2Fox
+SkinOverride wolffstarwars_clone_trooper_1
+Description Commander Fox with a DC-15A, DC-17 sidearm, and one thermal detonator.
+
+// Armour
+Hat foxcloneIIHelmet
+Chest foxcloneIIArmor
+Legs foxcloneIIPants
+Shoes foxcloneIIBoots
+
+// Items
+AddItem blasterDC-15A
+AddItem blasterDC-17
+AddItem ThermalDetonator
+AddItem Dc15Ammo 4
+AddItem Dc17Ammo 2

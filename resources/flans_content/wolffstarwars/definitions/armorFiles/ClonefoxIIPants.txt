@@ -1,0 +1,20 @@
+// Identity
+Name Commander Fox's Clone Pants Phase 2
+ShortName foxcloneIIPants
+
+// Item and rendering
+Icon foxcloneiipants
+Colour 255 255 255
+ArmourTexture clonetrooperiifoxlegs
+Model wolffstarwars.ClonePantsIIFox
+
+// Protection
+Type Pants
+Defence 0.12
+BulletDefence 0.14
+PenetrationResistance 1.24
+ArmorPoints 4
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

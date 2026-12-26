@@ -1,0 +1,20 @@
+// Identity
+Name Clone Shock Specialist Pants Phase 2
+ShortName clonespecialistShockIIPants
+
+// Item and rendering
+Icon clonespecialistshockiipants
+Colour 255 255 255
+ArmourTexture clonetrooperiishockspecialistlegs
+Model wolffstarwars.ClonePantsSpecialistShock
+
+// Protection
+Type Pants
+Defence 0.12
+BulletDefence 0.14
+PenetrationResistance 1.24
+ArmorPoints 4
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

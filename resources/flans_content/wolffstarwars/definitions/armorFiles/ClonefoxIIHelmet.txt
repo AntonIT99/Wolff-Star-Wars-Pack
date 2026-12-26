@@ -1,0 +1,21 @@
+// Identity
+Name Commander Fox's Clone Helmet Phase 2
+ShortName foxcloneIIHelmet
+
+// Item and rendering
+Icon foxcloneiihelmet
+Colour 255 255 255
+ArmourTexture clonetrooperiifoxhelmet
+Model wolffstarwars.CloneHelmetIIFox
+Overlay clonehelmet
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True

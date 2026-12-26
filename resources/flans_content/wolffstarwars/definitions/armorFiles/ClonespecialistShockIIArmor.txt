@@ -1,0 +1,20 @@
+// Identity
+Name Clone Shock Specialist Armor Phase 2
+ShortName clonespecialistShockIIArmor
+
+// Item and rendering
+Icon clonespecialistshockiiarmor
+Colour 255 255 255
+ArmourTexture clonetrooperiishockspecialistchestplate
+Model wolffstarwars.CloneChestplateSpecialistShock
+
+// Protection
+Type Body
+Defence 0.16
+BulletDefence 0.19
+PenetrationResistance 1.90
+ArmorPoints 6
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

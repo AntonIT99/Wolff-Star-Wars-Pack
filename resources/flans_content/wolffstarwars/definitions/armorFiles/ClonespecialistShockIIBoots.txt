@@ -1,0 +1,17 @@
+// Identity
+Name Clone Shock Specialist Boots Phase 2
+ShortName clonespecialistShockIIBoots
+
+// Item and rendering
+Icon clonespecialistshockiiboots
+Colour 255 255 255
+ArmourTexture clonetrooperiishockspecialistboots
+Model wolffstarwars.CloneBootsOfficer501
+
+// Protection
+Type Boots
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 0.67
+ArmorPoints 2
+Toughness 1
