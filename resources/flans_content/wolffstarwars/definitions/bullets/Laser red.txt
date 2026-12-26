@@ -24,5 +24,7 @@ Penetrates False
 
 // Sounds and particles
 FlakParticles 0
+ImpactSparks 5
+ImpactSparkColor 1 0.09 0.03
 HitSound bullet
 SmokeTrail False
