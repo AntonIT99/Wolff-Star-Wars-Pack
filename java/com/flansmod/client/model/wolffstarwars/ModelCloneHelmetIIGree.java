@@ -14,13 +14,13 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 
 	public ModelCloneHelmetIIGree() //Same as Filename
 	{
-		headModel = new ModelRendererTurbo[169];
+		headModel = new ModelRendererTurbo[167];
 		headModel[0] = new ModelRendererTurbo(this, 86, 60, textureX, textureY); // Import Box38
 		headModel[1] = new ModelRendererTurbo(this, 33, 1, textureX, textureY); // Import Box39
-		headModel[2] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box41
-		headModel[3] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box42
-		headModel[4] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box43
-		headModel[5] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box44
+		headModel[2] = new ModelRendererTurbo(this, 25, 0, textureX, textureY); // Import Box41
+		headModel[3] = new ModelRendererTurbo(this, 92, 0, textureX, textureY); // Import Box42
+		headModel[4] = new ModelRendererTurbo(this, 5, 0, textureX, textureY); // Import Box43
+		headModel[5] = new ModelRendererTurbo(this, 64, 0, textureX, textureY); // Import Box44
 		headModel[6] = new ModelRendererTurbo(this, 49, 1, textureX, textureY); // Import Box48
 		headModel[7] = new ModelRendererTurbo(this, 65, 1, textureX, textureY); // Import Box49
 		headModel[8] = new ModelRendererTurbo(this, 81, 1, textureX, textureY); // Import Box50
@@ -51,25 +51,25 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[33] = new ModelRendererTurbo(this, 113, 25, textureX, textureY); // Import Box49
 		headModel[34] = new ModelRendererTurbo(this, 1, 33, textureX, textureY); // Import Box50
 		headModel[35] = new ModelRendererTurbo(this, 17, 33, textureX, textureY); // Import Box51
-		headModel[36] = new ModelRendererTurbo(this, 99, 0, textureX, textureY); // Import Box53
-		headModel[37] = new ModelRendererTurbo(this, 99, 7, textureX, textureY); // Import Box56
+		headModel[36] = new ModelRendererTurbo(this, 100, 0, textureX, textureY); // Import Box53
+		headModel[37] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box56
 		headModel[38] = new ModelRendererTurbo(this, 0, 64, textureX, textureY); // Import Box57
 		headModel[39] = new ModelRendererTurbo(this, 61, 72, textureX, textureY); // Import Box58
-		headModel[40] = new ModelRendererTurbo(this, 0, 17, textureX, textureY); // Import Box60
-		headModel[41] = new ModelRendererTurbo(this, 121, 25, textureX, textureY); // Import Box62
-		headModel[42] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import ImportImportBox63
-		headModel[43] = new ModelRendererTurbo(this, 25, 0, textureX, textureY); // Import Box67
+		headModel[40] = new ModelRendererTurbo(this, 99, 7, textureX, textureY); // Import Box60
+		headModel[41] = new ModelRendererTurbo(this, 33, 3, textureX, textureY); // Import Box62
+		headModel[42] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import ImportImportBox63
+		headModel[43] = new ModelRendererTurbo(this, 121, 3, textureX, textureY); // Import Box67
 		headModel[44] = new ModelRendererTurbo(this, 17, 41, textureX, textureY); // Import Box68
 		headModel[45] = new ModelRendererTurbo(this, 97, 41, textureX, textureY); // Import Box69
 		headModel[46] = new ModelRendererTurbo(this, 25, 41, textureX, textureY); // Import Box71
 		headModel[47] = new ModelRendererTurbo(this, 33, 41, textureX, textureY); // Import Box72
 		headModel[48] = new ModelRendererTurbo(this, 105, 41, textureX, textureY); // Import Box73
-		headModel[49] = new ModelRendererTurbo(this, 97, 49, textureX, textureY); // Import Box76
+		headModel[49] = new ModelRendererTurbo(this, 110, 0, textureX, textureY); // Import Box76
 		headModel[50] = new ModelRendererTurbo(this, 105, 49, textureX, textureY); // Import Box77
-		headModel[51] = new ModelRendererTurbo(this, 54, 86, textureX, textureY); // Import Box78
-		headModel[52] = new ModelRendererTurbo(this, 54, 86, textureX, textureY); // Import Box79
-		headModel[53] = new ModelRendererTurbo(this, 54, 86, textureX, textureY); // Import Box80
-		headModel[54] = new ModelRendererTurbo(this, 54, 86, textureX, textureY); // Import Box81
+		headModel[51] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import Box78
+		headModel[52] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import Box79
+		headModel[53] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import Box80
+		headModel[54] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import Box81
 		headModel[55] = new ModelRendererTurbo(this, 54, 86, textureX, textureY); // Import Box82
 		headModel[56] = new ModelRendererTurbo(this, 33, 61, textureX, textureY); // Import Box102
 		headModel[57] = new ModelRendererTurbo(this, 97, 1, textureX, textureY); // Import Box104
@@ -83,12 +83,12 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[65] = new ModelRendererTurbo(this, 113, 1, textureX, textureY); // Import Box93
 		headModel[66] = new ModelRendererTurbo(this, 113, 1, textureX, textureY); // Import Box92
 		headModel[67] = new ModelRendererTurbo(this, 41, 9, textureX, textureY); // Import Box93
-		headModel[68] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import Box93
-		headModel[69] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import ImportImportBox94
+		headModel[68] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box93
+		headModel[69] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import ImportImportBox94
 		headModel[70] = new ModelRendererTurbo(this, 57, 75, textureX, textureY); // Import Box96
 		headModel[71] = new ModelRendererTurbo(this, 50, 75, textureX, textureY); // Import Box98
-		headModel[72] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import Box101
-		headModel[73] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import Box103
+		headModel[72] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box101
+		headModel[73] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box103
 		headModel[74] = new ModelRendererTurbo(this, 81, 30, textureX, textureY); // Import Box106
 		headModel[75] = new ModelRendererTurbo(this, 41, 9, textureX, textureY); // Import Box108
 		headModel[76] = new ModelRendererTurbo(this, 49, 9, textureX, textureY); // Import Box110
@@ -96,9 +96,9 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[78] = new ModelRendererTurbo(this, 41, 9, textureX, textureY); // Import Box113
 		headModel[79] = new ModelRendererTurbo(this, 49, 17, textureX, textureY); // Import Box114
 		headModel[80] = new ModelRendererTurbo(this, 49, 9, textureX, textureY); // Import Box115
-		headModel[81] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import Box108
-		headModel[82] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import Box109
-		headModel[83] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import Box110
+		headModel[81] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box108
+		headModel[82] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box109
+		headModel[83] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box110
 		headModel[84] = new ModelRendererTurbo(this, 42, 75, textureX, textureY); // Import Box111
 		headModel[85] = new ModelRendererTurbo(this, 32, 75, textureX, textureY); // Import Box112
 		headModel[86] = new ModelRendererTurbo(this, 98, 57, textureX, textureY); // Import Box114
@@ -108,8 +108,8 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[90] = new ModelRendererTurbo(this, 56, 70, textureX, textureY); // Import Box120
 		headModel[91] = new ModelRendererTurbo(this, 98, 57, textureX, textureY); // Import Box122
 		headModel[92] = new ModelRendererTurbo(this, 98, 57, textureX, textureY); // Import Box123
-		headModel[93] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import Box124
-		headModel[94] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import Box125
+		headModel[93] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box124
+		headModel[94] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box125
 		headModel[95] = new ModelRendererTurbo(this, 113, 1, textureX, textureY); // Import Box127
 		headModel[96] = new ModelRendererTurbo(this, 113, 1, textureX, textureY); // Import Box128
 		headModel[97] = new ModelRendererTurbo(this, 41, 9, textureX, textureY); // Import Box133
@@ -124,13 +124,13 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[106] = new ModelRendererTurbo(this, 41, 9, textureX, textureY); // Import Box142
 		headModel[107] = new ModelRendererTurbo(this, 49, 9, textureX, textureY); // Import Box143
 		headModel[108] = new ModelRendererTurbo(this, 49, 9, textureX, textureY); // Import Box144
-		headModel[109] = new ModelRendererTurbo(this, 33, 3, textureX, textureY); // Import Box128
-		headModel[110] = new ModelRendererTurbo(this, 10, 17, textureX, textureY); // Import Box147
+		headModel[109] = new ModelRendererTurbo(this, 5, 17, textureX, textureY); // Import Box128
+		headModel[110] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box147
 		headModel[111] = new ModelRendererTurbo(this, 59, 86, textureX, textureY); // Import Box154
 		headModel[112] = new ModelRendererTurbo(this, 59, 86, textureX, textureY); // Import Box156
-		headModel[113] = new ModelRendererTurbo(this, 59, 86, textureX, textureY); // Import Box157
-		headModel[114] = new ModelRendererTurbo(this, 59, 86, textureX, textureY); // Import Box158
-		headModel[115] = new ModelRendererTurbo(this, 59, 86, textureX, textureY); // Import Box160
+		headModel[113] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Import Box157
+		headModel[114] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Import Box158
+		headModel[115] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Import Box160
 		headModel[116] = new ModelRendererTurbo(this, 59, 86, textureX, textureY); // Import Box161
 		headModel[117] = new ModelRendererTurbo(this, 19, 67, textureX, textureY); // Import Box162
 		headModel[118] = new ModelRendererTurbo(this, 19, 67, textureX, textureY); // Import Box163
@@ -145,10 +145,10 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[127] = new ModelRendererTurbo(this, 59, 63, textureX, textureY); // Import Box172
 		headModel[128] = new ModelRendererTurbo(this, 59, 63, textureX, textureY); // Import Box173
 		headModel[129] = new ModelRendererTurbo(this, 59, 86, textureX, textureY); // Import Box174
-		headModel[130] = new ModelRendererTurbo(this, 59, 86, textureX, textureY); // Import Box175
-		headModel[131] = new ModelRendererTurbo(this, 59, 86, textureX, textureY); // Import Box176
+		headModel[130] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Import Box175
+		headModel[131] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Import Box176
 		headModel[132] = new ModelRendererTurbo(this, 59, 86, textureX, textureY); // Import Box177
-		headModel[133] = new ModelRendererTurbo(this, 59, 86, textureX, textureY); // Import Box178
+		headModel[133] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Import Box178
 		headModel[134] = new ModelRendererTurbo(this, 59, 86, textureX, textureY); // Import Box179
 		headModel[135] = new ModelRendererTurbo(this, 19, 67, textureX, textureY); // Import Box180
 		headModel[136] = new ModelRendererTurbo(this, 50, 63, textureX, textureY); // Import Box183
@@ -162,8 +162,8 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[144] = new ModelRendererTurbo(this, 40, 63, textureX, textureY); // Import Box195
 		headModel[145] = new ModelRendererTurbo(this, 19, 67, textureX, textureY); // Import Box196
 		headModel[146] = new ModelRendererTurbo(this, 19, 67, textureX, textureY); // Import Box197
-		headModel[147] = new ModelRendererTurbo(this, 55, 57, textureX, textureY); // Import Box198
-		headModel[148] = new ModelRendererTurbo(this, 55, 57, textureX, textureY); // Import Box199
+		headModel[147] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Import Box198
+		headModel[148] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Import Box199
 		headModel[149] = new ModelRendererTurbo(this, 31, 79, textureX, textureY); // Import Box200
 		headModel[150] = new ModelRendererTurbo(this, 68, 70, textureX, textureY); // Import Box201
 		headModel[151] = new ModelRendererTurbo(this, 50, 75, textureX, textureY); // Import Box202
@@ -171,19 +171,17 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[153] = new ModelRendererTurbo(this, 31, 79, textureX, textureY); // Import Box204
 		headModel[154] = new ModelRendererTurbo(this, 57, 75, textureX, textureY); // Import Box205
 		headModel[155] = new ModelRendererTurbo(this, 42, 75, textureX, textureY); // Import Box206
-		headModel[156] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Import ImportImportBox93
-		headModel[157] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Face stripe
-		headModel[158] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Face stripe
-		headModel[159] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Aerator stripe
-		headModel[160] = new ModelRendererTurbo(this, 0, 76, textureX, textureY); // Rear hash marks
-		headModel[161] = new ModelRendererTurbo(this, 79, 76, textureX, textureY); // Rear indent
-		headModel[162] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Face stripe
-		headModel[163] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Face stripe
-		headModel[164] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Aerator stripe
-		headModel[165] = new ModelRendererTurbo(this, 95, 76, textureX, textureY); // Rear hash marks
-		headModel[166] = new ModelRendererTurbo(this, 24, 81, textureX, textureY); // Rear indent
-		headModel[167] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Antenna base
-		headModel[168] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Antenna
+		headModel[156] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import ImportImportBox93
+		headModel[157] = new ModelRendererTurbo(this, 74, 86, textureX, textureY); // Face stripe
+		headModel[158] = new ModelRendererTurbo(this, 74, 86, textureX, textureY); // Face stripe
+		headModel[159] = new ModelRendererTurbo(this, 74, 86, textureX, textureY); // Face stripe
+		headModel[160] = new ModelRendererTurbo(this, 74, 86, textureX, textureY); // Face stripe
+		headModel[161] = new ModelRendererTurbo(this, 74, 86, textureX, textureY); // Chin stripe
+		headModel[162] = new ModelRendererTurbo(this, 74, 86, textureX, textureY); // Chin stripe
+		headModel[163] = new ModelRendererTurbo(this, 74, 86, textureX, textureY); // Chin stripe
+		headModel[164] = new ModelRendererTurbo(this, 11, 17, textureX, textureY); // Tally marks
+		headModel[165] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Antenna socket
+		headModel[166] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Antenna
 
 		headModel[0].addShapeBox(-5F, -9F, -5F, 8, 8, 8, 0F, -0.99F, -0.61F, -0.99F, 1.01F, -0.61F, -0.99F, 1.01F, -0.61F, 1.2F, -0.99F, -0.61F, 1.2F, -0.99F, 1.01F, -0.99F, 1.01F, 1.01F, -0.99F, 1.01F, 1.01F, 1.2F, -0.99F, 1.01F, 1.2F); // Import Box38
 		headModel[0].setRotationPoint(0F, 0F, 0F);
@@ -191,13 +189,13 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[1].addShapeBox(-4F, -6.19F, -4.4F, 8, 1, 1, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, -0.8F, 0F, 0F, -0.8F, 0F, -0.5F, 0F, 0F, -0.5F, 0F, 0F, -0.5F, -0.8F, 0F, -0.5F, -0.8F); // Import Box39
 		headModel[1].setRotationPoint(0F, 0F, 0F);
 
-		headModel[2].addShapeBox(-4F, -6F, -5F, 1, 1, 1, 0F, -0.5F, -0.61F, -0.6F, 2.5F, -0.61F, -0.6F, 2.5F, -0.61F, -0.2F, -0.5F, -0.61F, -0.2F, -0.5F, 0.61F, -0.6F, 2.5F, 0.11F, -0.6F, 2.5F, 0.11F, -0.2F, -0.5F, 0.61F, -0.2F); // Import Box41
+		headModel[2].addShapeBox(-4F, -6F, -5F, 3, 1, 1, 0F, -0.5F, -0.61F, -0.6F, 0.5F, -0.61F, -0.6F, 0.5F, -0.61F, -0.2F, -0.5F, -0.61F, -0.2F, -0.5F, 0.61F, -0.6F, 0.5F, 0.11F, -0.6F, 0.5F, 0.11F, -0.2F, -0.5F, 0.61F, -0.2F); // Import Box41
 		headModel[2].setRotationPoint(0F, 0F, 0F);
 
-		headModel[3].addShapeBox(0F, -6F, -5F, 1, 1, 1, 0F, -0.5F, -0.61F, -0.6F, 2.5F, -0.61F, -0.6F, 2.5F, -0.61F, -0.2F, -0.5F, -0.61F, -0.2F, -0.5F, 0.11F, -0.6F, 2.5F, 0.61F, -0.6F, 2.5F, 0.61F, -0.2F, -0.5F, 0.11F, -0.2F); // Import Box42
+		headModel[3].addShapeBox(0F, -6F, -5F, 3, 1, 1, 0F, -0.5F, -0.61F, -0.6F, 0.5F, -0.61F, -0.6F, 0.5F, -0.61F, -0.2F, -0.5F, -0.61F, -0.2F, -0.5F, 0.11F, -0.6F, 0.5F, 0.61F, -0.6F, 0.5F, 0.61F, -0.2F, -0.5F, 0.11F, -0.2F); // Import Box42
 		headModel[3].setRotationPoint(0F, 0F, 0F);
 
-		headModel[4].addShapeBox(-1F, -5F, -5F, 1, 1, 1, 0F, -0.5F, -0.61F, -0.6F, 0.5F, -0.61F, -0.6F, 0.5F, -0.61F, -0.2F, -0.5F, -0.61F, -0.2F, -0.8F, 1.36F, -0.6F, 0.2F, 1.36F, -0.6F, 0.2F, 1.36F, -0.2F, -0.8F, 1.36F, -0.2F); // Import Box43
+		headModel[4].addShapeBox(-1F, -5F, -5F, 1, 2, 1, 0F, -0.5F, -0.61F, -0.6F, 0.5F, -0.61F, -0.6F, 0.5F, -0.61F, -0.2F, -0.5F, -0.61F, -0.2F, -0.8F, 0.36F, -0.6F, 0.2F, 0.36F, -0.6F, 0.2F, 0.36F, -0.2F, -0.8F, 0.36F, -0.2F); // Import Box43
 		headModel[4].setRotationPoint(0F, 0F, 0F);
 
 		headModel[5].addShapeBox(-1F, -6F, -5F, 1, 1, 1, 0F, -0.3F, -0.61F, -0.6F, 0.7F, -0.61F, -0.6F, 0.7F, -0.61F, -0.2F, -0.3F, -0.61F, -0.2F, -0.5F, 0.61F, -0.6F, 0.5F, 0.61F, -0.6F, 0.5F, 0.61F, -0.2F, -0.5F, 0.61F, -0.2F); // Import Box44
@@ -296,7 +294,7 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[36].addShapeBox(-5F, -9F, -5F, 4, 6, 1, 0F, -0.8F, -0.61F, -0.8F, 0F, -0.61F, -0.8F, 0F, -0.61F, 0F, -0.8F, -0.61F, 0F, -0.8F, -0.99F, -0.8F, 0F, 0.61F, -0.8F, 0F, 0.81F, 0F, -0.8F, -0.99F, 0F); // Import Box53
 		headModel[36].setRotationPoint(0F, 0F, 0F);
 
-		headModel[37].addShapeBox(-5F, -6F, -5F, 1, 2, 6, 0F, -0.8F, -0.31F, -0.99F, 0F, -0.31F, -0.99F, 0F, -0.31F, 1.15F, -0.8F, -0.31F, 0.95F, -0.8F, 0.01F, -0.99F, 0F, 0.01F, -0.99F, 0F, -0.84F, 0.65F, -0.8F, -0.99F, 0.45F); // Import Box56
+		headModel[37].addShapeBox(-5F, -6F, -5F, 1, 1, 1, 0F, -0.8F, -0.31F, -0.99F, 0F, -0.31F, -0.99F, 0F, -0.31F, 6.15F, -0.8F, -0.31F, 5.95F, -0.8F, 1.01F, -0.99F, 0F, 1.01F, -0.99F, 0F, 0.16F, 5.65F, -0.8F, 0.01F, 5.45F); // Import Box56
 		headModel[37].setRotationPoint(0F, 0F, 0F);
 
 		headModel[38].addShapeBox(4F, -9F, -5F, 1, 2, 8, 0F, 0F, -0.61F, -0.99F, -0.8F, -0.61F, -0.99F, -0.8F, -0.61F, 1.2F, 0F, -0.61F, 1.2F, 0F, 1.01F, -0.99F, -0.8F, 1.01F, -0.99F, -0.8F, 1.01F, 1.2F, 0F, 1.01F, 1.2F); // Import Box57
@@ -308,7 +306,7 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[40].addShapeBox(1F, -9F, -5F, 4, 6, 1, 0F, 0F, -0.61F, -0.8F, -0.8F, -0.61F, -0.8F, -0.8F, -0.61F, 0F, 0F, -0.61F, 0F, 0F, 0.61F, -0.8F, -0.8F, -0.99F, -0.8F, -0.8F, -0.99F, 0F, 0F, 0.81F, 0F); // Import Box60
 		headModel[40].setRotationPoint(0F, 0F, 0F);
 
-		headModel[41].addShapeBox(-0.5F, -7.99F, -4F, 1, 7, 1, 0F, 0F, 0.4F, 0.2F, 0F, 0.4F, 0.2F, 0F, 0.4F, -1F, 0F, 0.4F, -1F, 0F, 0.4F, 0.2F, 0F, 0.4F, 0.2F, 0F, 0.4F, -1F, 0F, 0.4F, -1F); // Import Box62
+		headModel[41].addShapeBox(-1F, -9F, -5F, 1, 8, 1, 0F, -0.5F, -0.61F, -0.8F, 0.5F, -0.61F, -0.8F, 0.5F, -0.61F, 0F, -0.5F, -0.61F, 0F, -0.5F, 0.41F, -0.8F, 0.5F, 0.41F, -0.8F, 0.5F, 0.41F, 0F, -0.5F, 0.41F, 0F); // Import Box62
 		headModel[41].setRotationPoint(0F, 0F, 0F);
 
 		headModel[42].addShapeBox(-3F, -3F, -5F, 1, 1, 1, 0F, -0.75F, -1.71F, -0.5F, 1.75F, -0.81F, -0.5F, 1.75F, -0.51F, 0F, -0.75F, -1.41F, 0F, -0.75F, 2.01F, -0.5F, 1.75F, 2.01F, -0.5F, 1.75F, 2.01F, 0F, -0.75F, 2.01F, 0F); // Import ImportImportBox63
@@ -332,7 +330,7 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[48].addShapeBox(-0.5F, -0.989999999999999F, -4F, 1, 1, 1, 0F, -0.8F, -0.4F, 0.2F, 0F, -0.4F, 0.2F, 0F, -0.4F, -1F, -0.8F, -0.4F, -1F, -0.8F, 0F, 0.2F, 0F, 0F, 0.2F, 0F, 0F, -1F, -0.8F, 0F, -1F); // Import Box73
 		headModel[48].setRotationPoint(0F, 0F, 0F);
 
-		headModel[49].addShapeBox(-0.5F, -7.99F, -4F, 1, 2, 1, 0F, 0F, 0.41F, 0.21F, 0F, 0.41F, 0.21F, 0F, 0.41F, 0F, 0F, 0.41F, 0F, 0F, 0F, 0.21F, 0F, 0F, 0.21F, 0F, 0F, 0F, 0F, 0F, 0F); // Import Box76
+		headModel[49].addShapeBox(-1F, -9F, -5F, 1, 2, 1, 0F, -0.5F, -0.6F, -0.79F, 0.5F, -0.6F, -0.79F, 0.5F, -0.6F, 1F, -0.5F, -0.6F, 1F, -0.5F, 1.01F, -0.79F, 0.5F, 1.01F, -0.79F, 0.5F, 1.01F, 1F, -0.5F, 1.01F, 1F); // Import Box76
 		headModel[49].setRotationPoint(0F, 0F, 0F);
 
 		headModel[50].addShapeBox(-0.5F, -4.39F, 3.21F, 6, 3, 1, 0F, 0F, -0.2F, 0F, -5F, -0.2F, 0F, -5F, -0.2F, 0F, 0F, -0.2F, 0F, 0F, -0.2F, 0F, -5F, -0.2F, 0F, -5F, -0.2F, 0F, 0F, -0.2F, 0F); // Import Box77
@@ -515,7 +513,7 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[109].addShapeBox(0F, -9F, -5F, 2, 8, 1, 0F, -0.5F, -0.61F, -0.8F, -0.5F, -0.61F, -0.8F, -0.4F, -0.61F, 0F, -0.5F, -0.61F, 0F, -0.5F, 1.01F, -0.8F, 0.5F, 1.01F, -0.8F, 0.6F, 1.01F, 0F, -0.5F, 1.01F, 0F); // Import Box128
 		headModel[109].setRotationPoint(0F, 0F, 0F);
 
-		headModel[110].addShapeBox(4F, -6F, -5F, 1, 2, 6, 0F, 0F, -0.31F, -0.99F, -0.8F, -0.31F, -0.99F, -0.8F, -0.31F, 0.95F, 0F, -0.31F, 1.15F, 0F, 0.01F, -0.99F, -0.8F, 0.01F, -0.99F, -0.8F, -0.99F, 0.45F, 0F, -0.84F, 0.65F); // Import Box147
+		headModel[110].addShapeBox(4F, -6F, -5F, 1, 1, 1, 0F, 0F, -0.31F, -0.99F, -0.8F, -0.31F, -0.99F, -0.8F, -0.31F, 5.95F, 0F, -0.31F, 6.15F, 0F, 1.01F, -0.99F, -0.8F, 1.01F, -0.99F, -0.8F, 0.01F, 5.45F, 0F, 0.16F, 5.65F); // Import Box147
 		headModel[110].setRotationPoint(0F, 0F, 0F);
 
 		headModel[111].addShapeBox(-5F, -6F, -1F, 1, 1, 1, 0F, -0.4F, -0.71F, -0.7F, 0.4F, -0.71F, -0.7F, 0.4F, -0.71F, 0.7F, -0.4F, -0.71F, 0.7F, -0.4F, 0.11F, -0.7F, 0.4F, 0.11F, -0.7F, 0.4F, 0.11F, 0.7F, -0.4F, 0.11F, 0.7F); // Import Box154
@@ -626,10 +624,10 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[146].addShapeBox(4.1F, -6.59F, -1.6F, 1, 6, 3, 0F, 0F, -2F, -1.4F, -0.8F, -2F, -1.4F, -0.8F, -2F, -1.4F, 0F, -2F, -1.4F, 0F, -1.4F, -1.4F, -0.4F, -1.4F, -1.4F, -0.4F, -1.4F, -1.4F, 0F, -1.4F, -1.4F); // Import Box197
 		headModel[146].setRotationPoint(0F, 0F, 0F);
 
-		headModel[147].addShapeBox(-4.65F, -5.59F, -0.3F, 1, 1, 1, 0F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F); // Import Box198
+		headModel[147].addShapeBox(-5F, -6F, -1F, 1, 1, 1, 0F, -0.35F, -0.76F, -0.9F, 0.35F, -0.76F, -0.9F, 0.35F, -0.76F, 0.5F, -0.35F, -0.76F, 0.5F, -0.35F, 0.06F, -0.9F, 0.35F, 0.06F, -0.9F, 0.35F, 0.06F, 0.5F, -0.35F, 0.06F, 0.5F); // Import Box198
 		headModel[147].setRotationPoint(0F, 0F, 0F);
 
-		headModel[148].addShapeBox(3.65F, -5.59F, -0.3F, 1, 1, 1, 0F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F, 0F, -0.35F, -0.2F); // Import Box199
+		headModel[148].addShapeBox(3F, -6F, -1F, 1, 1, 1, 0F, -0.65F, -0.76F, -0.9F, 0.65F, -0.76F, -0.9F, 0.65F, -0.76F, 0.5F, -0.65F, -0.76F, 0.5F, -0.65F, 0.06F, -0.9F, 0.65F, 0.06F, -0.9F, 0.65F, 0.06F, 0.5F, -0.65F, 0.06F, 0.5F); // Import Box199
 		headModel[148].setRotationPoint(0F, 0F, 0F);
 
 		headModel[149].addShapeBox(-3.7F, -0.9F, -4.71F, 1, 1, 1, 0F, -0.35F, -0.6F, 0.2F, -0.4F, -0.6F, 0.2F, -0.4F, -0.6F, -1F, -0.25F, -0.6F, -1F, -0.35F, -0.6F, 0.2F, -0.4F, -0.6F, 0.2F, -0.4F, -0.6F, -1F, -0.35F, -0.6F, -1F); // Import Box200
@@ -656,40 +654,34 @@ public class ModelCloneHelmetIIGree extends ModelCustomArmour //Same as Filename
 		headModel[156].addShapeBox(-1F, -3F, -5F, 1, 1, 1, 0F, -0.75F, -0.81F, -0.5F, 0.25F, -0.81F, -0.5F, 0.25F, -0.51F, 0F, -0.75F, -0.51F, 0F, -0.75F, 2.01F, -0.5F, 0.25F, 2.01F, -0.5F, 0.25F, 2.01F, 0F, -0.75F, 2.01F, 0F); // Import ImportImportBox93
 		headModel[156].setRotationPoint(0F, 0F, 0F);
 
-		headModel[157].addShapeBox(0F, -6F, -5F, 1, 1, 1, 0F, -0.72F, -0.61F, -0.64F, 0.35F, -0.61F, -0.64F, 0.35F, -0.61F, -0.1F, -0.72F, -0.61F, -0.1F, -0.52F, 0.6F, -0.64F, 0.2F, 0.3F, -0.64F, 0.2F, 0.3F, -0.1F, -0.52F, 0.6F, -0.1F); // Face stripe
+		headModel[157].addShapeBox(0F, -6F, -5F, 1, 1, 1, 0F, -0.5F, -0.8F, -0.66F, 0.2F, -0.8F, -0.66F, 0.2F, -0.8F, -0.1F, -0.5F, -0.8F, -0.1F, -0.4F, 0.6F, -0.66F, 0.106F, 0.6F, -0.66F, 0.106F, 0.6F, -0.1F, -0.4F, 0.6F, -0.1F); // Face stripe
 		headModel[157].setRotationPoint(0F, 0F, 0F);
 
-		headModel[158].addShapeBox(0F, -5F, -5F, 1, 1, 1, 0F, -0.5F, -0.6F, -0.64F, 0.2F, -0.3F, -0.64F, 0.2F, -0.3F, -0.1F, -0.5F, -0.6F, -0.1F, -0.2F, 1.34F, -0.64F, -0.05F, 1.4F, -0.64F, -0.05F, 1.4F, -0.1F, -0.2F, 1.34F, -0.1F); // Face stripe
+		headModel[158].addShapeBox(0F, -5F, -5F, 1, 1, 1, 0F, -0.4F, -0.6F, -0.66F, 0.106F, -0.6F, -0.66F, 0.106F, -0.6F, -0.1F, -0.4F, -0.6F, -0.1F, -0.1F, 1.5F, -0.66F, -0.1F, 1.8F, -0.66F, -0.1F, 1.8F, -0.1F, -0.1F, 1.5F, -0.1F); // Face stripe
 		headModel[158].setRotationPoint(0F, 0F, 0F);
 
-		headModel[159].addShapeBox(0F, -3F, -6F, 1, 1, 1, 0F, -0.02F, -0.8F, -0.97F, -0.45F, -1F, -0.97F, -0.45F, -1F, 0.4F, -0.02F, -0.8F, 0.4F, -0.02F, 1.15F, -0.97F, -0.5F, 1.15F, -0.97F, -0.5F, 1.15F, 0.4F, -0.02F, 1.15F, 0.4F); // Aerator stripe
+		headModel[159].addShapeBox(-2F, -6F, -5F, 1, 1, 1, 0F, -0.8F, -0.8F, -0.66F, 0.5F, -0.8F, -0.66F, 0.5F, -0.8F, -0.1F, -0.8F, -0.8F, -0.1F, -0.894F, 0.6F, -0.66F, 0.6F, 0.6F, -0.66F, 0.6F, 0.6F, -0.1F, -0.894F, 0.6F, -0.1F); // Face stripe
 		headModel[159].setRotationPoint(0F, 0F, 0F);
 
-		headModel[160].addShapeBox(5F, -2F, 2F, 10, 6, 1, 0F, -0.1F, -0.6F, -0.1F, -9.9F, -0.6F, -2.7F, -9.95F, -0.6F, 1.7F, -0.05F, -0.6F, -0.9F, -0.1F, -3.9F, -0.1F, -9.9F, -3.9F, -2.7F, -9.95F, -3.9F, 1.7F, -0.05F, -3.9F, -0.9F); // Rear hash marks
+		headModel[160].addShapeBox(-2F, -5F, -5F, 1, 1, 1, 0F, -0.894F, -0.6F, -0.66F, 0.6F, -0.6F, -0.66F, 0.6F, -0.6F, -0.1F, -0.894F, -0.6F, -0.1F, -1.1F, 1.8F, -0.66F, 0.9F, 1.5F, -0.66F, 0.9F, 1.5F, -0.1F, -1.1F, 1.8F, -0.1F); // Face stripe
 		headModel[160].setRotationPoint(0F, 0F, 0F);
 
-		headModel[161].addShapeBox(4F, -6F, 1F, 6, 9, 1, 0F, -0.06F, -0.4F, -0.5F, -5.94F, -0.4F, -3F, -5.99F, -0.4F, 2F, -0.01F, -0.4F, -0.5F, -0.06F, -5.1F, -0.5F, -5.94F, -5.1F, -3F, -5.99F, -5.1F, 2F, -0.01F, -5.1F, -0.5F); // Rear indent
+		headModel[161].addShapeBox(-1F, -3F, -6F, 1, 1, 1, 0F, -0.75F, -0.79F, -1.465F, 0.25F, -0.79F, -1.465F, 0.25F, -0.85F, 0.665F, -0.75F, -0.85F, 0.665F, -0.75F, 1.19F, -0.965F, 0.25F, 1.19F, -0.965F, 0.25F, 1.25F, 0.165F, -0.75F, 1.25F, 0.165F); // Chin stripe
 		headModel[161].setRotationPoint(0F, 0F, 0F);
 
-		headModel[162].addShapeBox(-2F, -6F, -5F, 1, 1, 1, 0F, -0.65F, -0.61F, -0.64F, 0.28F, -0.61F, -0.64F, 0.28F, -0.61F, -0.1F, -0.65F, -0.61F, -0.1F, -0.8F, 0.3F, -0.64F, 0.48F, 0.6F, -0.64F, 0.48F, 0.6F, -0.1F, -0.8F, 0.3F, -0.1F); // Face stripe
+		headModel[162].addShapeBox(-1F, -3F, -6F, 1, 1, 1, 0F, -0.35F, -0.97F, -1.465F, -0.25F, -0.79F, -1.465F, -0.25F, -0.85F, 0.665F, -0.35F, -1.03F, 0.665F, -0.5F, 1.128F, -1.027F, -0.25F, 1.19F, -0.965F, -0.25F, 1.25F, 0.165F, -0.5F, 1.188F, 0.228F); // Chin stripe
 		headModel[162].setRotationPoint(0F, 0F, 0F);
 
-		headModel[163].addShapeBox(-2F, -5F, -5F, 1, 1, 1, 0F, -0.8F, -0.3F, -0.64F, 0.5F, -0.6F, -0.64F, 0.5F, -0.6F, -0.1F, -0.8F, -0.3F, -0.1F, -1.05F, 1.4F, -0.64F, 0.8F, 1.34F, -0.64F, 0.8F, 1.34F, -0.1F, -1.05F, 1.4F, -0.1F); // Face stripe
+		headModel[163].addShapeBox(0F, -3F, -6F, 1, 1, 1, 0F, -0.25F, -0.79F, -1.465F, -0.35F, -0.97F, -1.465F, -0.35F, -1.03F, 0.665F, -0.25F, -0.85F, 0.665F, -0.25F, 1.19F, -0.965F, -0.5F, 1.128F, -1.027F, -0.5F, 1.188F, 0.228F, -0.25F, 1.25F, 0.165F); // Chin stripe
 		headModel[163].setRotationPoint(0F, 0F, 0F);
 
-		headModel[164].addShapeBox(-1F, -3F, -6F, 1, 1, 1, 0F, -0.45F, -1F, -0.97F, -0.02F, -0.8F, -0.97F, -0.02F, -0.8F, 0.4F, -0.45F, -1F, 0.4F, -0.5F, 1.15F, -0.97F, -0.02F, 1.15F, -0.97F, -0.02F, 1.15F, 0.4F, -0.5F, 1.15F, 0.4F); // Aerator stripe
+		headModel[164].addShapeBox(-6F, -2F, 2F, 8, 4, 1, 0F, -0.91F, -0.7F, -2.1F, -7.09F, -0.7F, -0.2F, -7.04F, -0.7F, -0.8F, -0.96F, -0.7F, 1.1F, -0.91F, -2.2F, -2.1F, -7.09F, -2.2F, -0.2F, -7.04F, -2.2F, -0.8F, -0.96F, -2.2F, 1.1F); // Tally marks
 		headModel[164].setRotationPoint(0F, 0F, 0F);
 
-		headModel[165].addShapeBox(-6F, -2F, 2F, 10, 6, 1, 0F, -0.9F, -0.6F, -2.7F, -9.1F, -0.6F, -0.1F, -9.05F, -0.6F, -0.9F, -0.95F, -0.6F, 1.7F, -0.9F, -3.9F, -2.7F, -9.1F, -3.9F, -0.1F, -9.05F, -3.9F, -0.9F, -0.95F, -3.9F, 1.7F); // Rear hash marks
+		headModel[165].addShapeBox(0F, -7F, 4F, 1, 1, 1, 0F, -0.8F, -0.95F, -0.15F, 0.2F, -0.95F, -0.15F, 0.2F, -0.95F, -0.2F, -0.8F, -0.95F, -0.2F, -0.8F, 0.85F, -0.15F, 0.2F, 0.85F, -0.15F, 0.2F, 0.85F, -0.2F, -0.8F, 0.85F, -0.2F); // Antenna socket
 		headModel[165].setRotationPoint(0F, 0F, 0F);
 
-		headModel[166].addShapeBox(-5F, -6F, 1F, 6, 9, 1, 0F, -0.94F, -0.4F, -3F, -5.06F, -0.4F, -0.5F, -5.01F, -0.4F, -0.5F, -0.99F, -0.4F, 2F, -0.94F, -5.1F, -3F, -5.06F, -5.1F, -0.5F, -5.01F, -5.1F, -0.5F, -0.99F, -5.1F, 2F); // Rear indent
+		headModel[166].addShapeBox(0F, -14F, 4F, 1, 1, 1, 0F, -0.92F, -0.8F, -0.47F, 0.08F, -0.8F, -0.47F, 0.08F, -0.8F, -0.37F, -0.92F, -0.8F, -0.37F, -0.92F, 6.95F, -0.47F, 0.08F, 6.95F, -0.47F, 0.08F, 6.95F, -0.37F, -0.92F, 6.95F, -0.37F); // Antenna
 		headModel[166].setRotationPoint(0F, 0F, 0F);
-
-		headModel[167].addShapeBox(-2F, -4F, 4F, 1, 1, 1, 0F, -0.4F, -0.1F, -0.7F, 0F, -0.1F, -0.7F, 0F, -0.1F, 0.2F, -0.4F, -0.1F, 0.2F, -0.4F, 0.4F, -0.7F, 0F, 0.4F, -0.7F, 0F, 0.4F, 0.2F, -0.4F, 0.4F, 0.2F); // Antenna base
-		headModel[167].setRotationPoint(0F, 0F, 0F);
-
-		headModel[168].addShapeBox(-2F, -14F, 4F, 1, 1, 1, 0F, -0.62F, -0.8F, -0.95F, -0.22F, -0.8F, -0.95F, -0.22F, -0.8F, 0.11F, -0.62F, -0.8F, 0.11F, -0.62F, 10F, -0.95F, -0.22F, 10F, -0.95F, -0.22F, 10F, 0.11F, -0.62F, 10F, 0.11F); // Antenna
-		headModel[168].setRotationPoint(0F, 0F, 0F);
 	}
 }
