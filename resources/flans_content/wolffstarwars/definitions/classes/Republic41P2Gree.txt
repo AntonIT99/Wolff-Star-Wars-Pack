@@ -1,0 +1,18 @@
+// Identity
+Name Commander Gree - Phase II
+ShortName WolffStarWars_Republic41P2Gree
+SkinOverride wolffstarwars_clone_trooper_1
+Description Commander Gree with a DC-15A, DC-17 sidearm, and one thermal detonator.
+
+// Armour
+Hat greecloneIIHelmet
+Chest greecloneIIArmor
+Legs greecloneIIPants
+Shoes greecloneIIBoots
+
+// Items
+AddItem blasterDC-15A
+AddItem blasterDC-17
+AddItem ThermalDetonator
+AddItem Dc15Ammo 4
+AddItem Dc17Ammo 2

@@ -1,0 +1,20 @@
+// Identity
+Name Clone 41st Elite Corps Armor Phase 2
+ShortName clone41IIArmor
+
+// Item and rendering
+Icon clone41iiarmor
+Colour 255 255 255
+ArmourTexture clonetrooperii41chestplate
+Model wolffstarwars.CloneChestplateII41
+
+// Protection
+Type Body
+Defence 0.16
+BulletDefence 0.19
+PenetrationResistance 1.90
+ArmorPoints 6
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

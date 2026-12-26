@@ -1,0 +1,17 @@
+// Identity
+Name 41st Elite Corps Heavy - Phase II
+ShortName WolffStarWars_Republic41P2Heavy
+SkinOverride wolffstarwars_clone_trooper_1
+Description 41st Elite Corps Heavy with a standard Republic combat loadout.
+
+// Armour
+Hat clone41IIHelmet
+Chest clone41IIArmor
+Legs clone41IIPants
+Shoes clone41IIBoots
+
+// Items
+AddItem Z6rotaryblaster
+AddItem blasterDC-17
+AddItem Z6Ammo 8
+AddItem Dc17Ammo 2

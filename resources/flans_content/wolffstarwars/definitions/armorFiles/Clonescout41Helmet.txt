@@ -1,0 +1,21 @@
+// Identity
+Name Clone 41st Scout Trooper Helmet
+ShortName clonescout41Helmet
+
+// Item and rendering
+Icon clonescout41helmet
+Colour 255 255 255
+ArmourTexture clonescout41helmet
+Model wolffstarwars.CloneScoutHelmet
+Overlay clonehelmet
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True

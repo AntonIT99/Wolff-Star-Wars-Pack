@@ -1,0 +1,17 @@
+// Identity
+Name 41st Elite Corps Scout Marksman - Phase II
+ShortName WolffStarWars_Republic41P2ScoutMarksman
+SkinOverride wolffstarwars_clone_trooper_1
+Description 41st Elite Corps clone scout trooper with a DC-15X and DC-17 sidearm.
+
+// Armour
+Hat clonescout41Helmet
+Chest clonescout41Armor
+Legs clonescout41Pants
+Shoes clonescout41Boots
+
+// Items
+AddItem blasterDC-15X
+AddItem blasterDC-17
+AddItem Dc15xAmmo 3
+AddItem Dc17Ammo 2

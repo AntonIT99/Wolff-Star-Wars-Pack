@@ -1,0 +1,17 @@
+// Identity
+Name Clone 41st Scout Trooper Boots
+ShortName clonescout41Boots
+
+// Item and rendering
+Icon clonescout41boots
+Colour 255 255 255
+ArmourTexture clonescout41boots
+Model wolffstarwars.CloneScoutBoots
+
+// Protection
+Type Boots
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 0.67
+ArmorPoints 2
+Toughness 1

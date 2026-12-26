@@ -1,0 +1,16 @@
+// Identity
+Name 41st Elite Corps Assault - Phase II
+ShortName WolffStarWars_Republic41P2Assault
+SkinOverride wolffstarwars_clone_trooper_1
+Description 41st Elite Corps Assault with a standard Republic combat loadout.
+
+// Armour
+Hat clone41IIHelmet
+Chest clone41IIArmor
+Legs clone41IIPants
+Shoes clone41IIBoots
+
+// Items
+AddItem blasterDC-15S
+AddItem ThermalDetonator 3
+AddItem Dc15sAmmo 4
