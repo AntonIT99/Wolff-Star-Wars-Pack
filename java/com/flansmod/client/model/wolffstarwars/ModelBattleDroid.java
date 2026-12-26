@@ -239,11 +239,11 @@ public class ModelBattleDroid extends ModelBattleDroidBase //Same as Filename
 		bodyModel[29].addShapeBox(2F, -7F, 2.75F, 1, 1, 1, 0F, -0.4F, 0F, -0.4F, -0.4F, 0F, -0.4F, -0.4F, 0F, -0.4F, -0.4F, 0F, -0.4F, -0.4F, 0F, -0.4F, -0.4F, 0F, -0.4F, -0.4F, 0F, -0.4F, -0.4F, 0F, -0.4F); // Box 113
 		bodyModel[29].setRotationPoint(0F, 0F, 0F);
 
-		bodyModel[30].addShapeBox(-1.5F, -5F, 0F, 18, 9, 1, 0F, 0F, -7.5F, -0.3F, -15F, -7.5F, -0.3F, -15F, -7.5F, 0F, 0F, -7.5F, 0F, 0F, 0F, 0F, -15F, 0F, 0F, -15F, 0F, 0F, 0F, 0F, 0F); // Box 96
-		bodyModel[30].setRotationPoint(0F, 0F, -2F);
+		bodyModel[30].addShapeBox(-1.5F, -5F, -2F, 18, 9, 1, 0F, 0F, -7.5F, -0.3F, -15F, -7.5F, -0.3F, -15F, -7.5F, 0F, 0F, -7.5F, 0F, 0F, 0F, 0F, -15F, 0F, 0F, -15F, 0F, 0F, 0F, 0F, 0F); // Box 96
+		bodyModel[30].setRotationPoint(0F, 0F, 0F);
 
-		bodyModel[31].addShapeBox(-1.5F, -3.4F, 0.55F, 18, 9, 1, 0F, 0F, -7.5F, 0F, -15F, -7.5F, 0F, -15F, -7.5F, 0F, 0F, -7.5F, 0F, 0F, 0F, -0.2F, -15F, 0F, -0.2F, -15F, 0F, 0F, 0F, 0F, 0F); // Box 97
-		bodyModel[31].setRotationPoint(0F, 0F, -2F);
+		bodyModel[31].addShapeBox(-1.5F, -3.4F, -1.45F, 18, 9, 1, 0F, 0F, -7.5F, 0F, -15F, -7.5F, 0F, -15F, -7.5F, 0F, 0F, -7.5F, 0F, 0F, 0F, -0.2F, -15F, 0F, -0.2F, -15F, 0F, 0F, 0F, 0F, 0F); // Box 97
+		bodyModel[31].setRotationPoint(0F, 0F, 0F);
 
 		bodyModel[32].addShapeBox(-1.5F, 4F, -2F, 3, 1, 1, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, -1F, 0F, 0F, -1F, 0F, 0F, -0.5F, 0F, 0F, -0.5F, 0F); // Box 98
 		bodyModel[32].setRotationPoint(0F, 0F, 0F);

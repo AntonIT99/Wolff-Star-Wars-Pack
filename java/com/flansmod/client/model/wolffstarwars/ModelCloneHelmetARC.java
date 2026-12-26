@@ -224,8 +224,8 @@ public class ModelCloneHelmetARC extends ModelCustomArmour //Same as Filename
 		headModel[34].addShapeBox(1.2F, -4.69F, 4F, 3, 4, 1, 0F, 0F, 1F, 0F, -2F, 1F, 0F, -2F, 1F, -0.6F, 0F, 1F, -0.6F, 0.5F, -0.5F, 0F, -0.2F, -0.5F, 0F, -0.2F, -0.5F, -0.4F, 0.5F, -0.5F, -0.4F); // Box 78
 		headModel[34].setRotationPoint(0F, 0F, 0F);
 
-		headModel[35].addShapeBox(4F, -6.19F, -0.4F, 1, 1, 5, 0F, 0F, 0F, 0F, -0.6F, 0F, 0F, -0.6F, 0F, -1.2F, 0F, 0F, -1.2F, 0F, -0.5F, 0F, -0.6F, -0.5F, 0F, -0.6F, -0.5F, -1.2F, 0F, -0.5F, -1.2F); // Box 79
-		headModel[35].setRotationPoint(0F, 0F, 1F);
+		headModel[35].addShapeBox(4F, -6.19F, 0.6F, 1, 1, 5, 0F, 0F, 0F, 0F, -0.6F, 0F, 0F, -0.6F, 0F, -1.2F, 0F, 0F, -1.2F, 0F, -0.5F, 0F, -0.6F, -0.5F, 0F, -0.6F, -0.5F, -1.2F, 0F, -0.5F, -1.2F); // Box 79
+		headModel[35].setRotationPoint(0F, 0F, 0F);
 
 		headModel[36].addShapeBox(-4F, -6.19F, 4.2F, 8, 1, 1, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, 0F, -0.8F, 0F, 0F, -0.8F, 0F, -0.5F, 0F, 0F, -0.5F, 0F, 0F, -0.5F, -0.8F, 0F, -0.5F, -0.8F); // Box 80
 		headModel[36].setRotationPoint(0F, 0F, 0F);
