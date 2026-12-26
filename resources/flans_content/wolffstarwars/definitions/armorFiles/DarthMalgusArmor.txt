@@ -1,0 +1,21 @@
+// Identity
+Name Darth Malgus Armor
+ShortName darthMalgusArmor
+
+// Item and rendering
+Icon darthmalgusarmor
+Colour 255 255 255
+ArmourTexture darthmalguschestplate
+Model wolffstarwars.DarthMalgusChestplate
+CapeTexture wolffstarwars_cape_malgus
+
+// Protection
+Type Body
+Defence 0.26
+BulletDefence 0.26
+PenetrationResistance 2.40
+ArmorPoints 9
+Toughness 3
+
+// Movement
+MoveSpeedModifier 0.95

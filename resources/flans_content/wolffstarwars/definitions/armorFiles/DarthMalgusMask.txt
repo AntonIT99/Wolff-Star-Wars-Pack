@@ -1,0 +1,20 @@
+// Identity
+Name Darth Malgus Mask
+ShortName darthMalgusMask
+
+// Item and rendering
+Icon darthmalgusmask
+Colour 255 255 255
+ArmourTexture darthmalgusmask
+Model wolffstarwars.DarthMalgusMask
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.05
+PenetrationResistance 1.50
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True

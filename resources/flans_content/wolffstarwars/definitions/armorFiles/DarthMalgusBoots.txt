@@ -1,0 +1,17 @@
+// Identity
+Name Darth Malgus Boots
+ShortName darthMalgusBoots
+
+// Item and rendering
+Icon darthmalgusboots
+Colour 255 255 255
+ArmourTexture darthmalgusboots
+Model wolffstarwars.DarthMalgusBoots
+
+// Protection
+Type Boots
+Defence 0.10
+BulletDefence 0.10
+PenetrationResistance 0.84
+ArmorPoints 3
+Toughness 3
