@@ -1,52 +1,38 @@
-//This File was created with the Minecraft-SMP Modelling Toolbox 2.3.0.0
-// Copyright (C) 2019 Minecraft-SMP.de
-// This file is for Flan's Flying Mod Version 4.0.x+
-
-// Model: 
-// Model Creator: 
-// Created on: 31.10.2019 - 22:23:12
-// Last changed on: 31.10.2019 - 22:23:12
-
 package com.flansmod.client.model.wolffstarwars;
 
-import com.flansmod.client.model.ModelGun;
-import com.flansmod.client.tmt.ModelRendererTurbo;
-
-public class ModelLightsaber extends ModelGun
+/** Classic hilt: flared emitter, thin brass neck, control box and a ribbed black grip. */
+public class ModelLightsaber extends ModelLightsaberBase
 {
-	int textureX = 64;
-	int textureY = 64;
-
 	public ModelLightsaber()
 	{
-		gunModel = new ModelRendererTurbo[2];
-		toggleModel = new ModelRendererTurbo[3];
-		gunModel[0] = new ModelRendererTurbo(this, 0, 21, textureX, textureY); // Box 0
-		toggleModel[0] = new ModelRendererTurbo(this, 10, 0, textureX, textureY); // Box 1
-		toggleModel[1] = new ModelRendererTurbo(this, 15, 0, textureX, textureY); // Box 2
-		toggleModel[2] = new ModelRendererTurbo(this, 21, 0, textureX, textureY); // Box 3
-		gunModel[1] = new ModelRendererTurbo(this, 0, 0, textureX, textureY); // Box 6
-
-		gunModel[0].addShapeBox(0F, 0F, 0F, 16, 6, 16, 0F, 0F, 0F, 0F, -14F, 0F, 0F, -14F, 0F, -14F, 0F, 0F, -14F, 0F, -0.5F, 0F, -14F, -0.5F, 0F, -14F, -0.5F, -14F, 0F, -0.5F, -14F); // Box 0
-		gunModel[0].setRotationPoint(-1.5F, -3F, -1F);
-
-		toggleModel[0].addShapeBox(0F, 0F, 0F, 1, 16, 1, 0F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0F, 0.2F, 0.2F, 0F, 0.2F, 0.2F, 0F, 0.2F, 0.2F, 0F, 0.2F); // Box 1
-		toggleModel[0].setRotationPoint(-1F, -19F, -0.5F);
-		toggleModel[0].glowNoDepthWrite = true;
-
-		toggleModel[1].addShapeBox(0F, 0F, 0F, 1, 16, 1, 0F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0.2F, 0F, 0.2F, 0.2F, 0F, 0.2F, 0.2F, 0F, 0.2F, 0.2F, 0F, 0.2F); // Box 2
-		toggleModel[1].setRotationPoint(-1F, -19F, -0.5F);
-		toggleModel[1].glowAdditive = true;
-		
-		toggleModel[2].addShapeBox(0F, 0F, 0F, 1, 16, 1, 0F, -0.2F, -0.2F, -0.2F, -0.2F, -0.2F, -0.2F, -0.2F, -0.2F, -0.2F, -0.2F, -0.2F, -0.2F, -0.2F, 0F, -0.2F, -0.2F, 0F, -0.2F, -0.2F, 0F, -0.2F, -0.2F, 0F, -0.2F); // Box 3
-		toggleModel[2].setRotationPoint(-1F, -19F, -0.5F);
-		toggleModel[2].glow = true;
-		
-		gunModel[1].addShapeBox(-0.1F, -1.8F, -0.2F, 1, 1, 1, 0F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F, -0.25F); // Box 6
-		gunModel[1].setRotationPoint(0F, 0F, 0F);
-
-		translateAll(0F, 0F, 0F);
-
-		flipAll();
+		tube(0, 17, 12, 1, 12, 3.3F, 3F, 0.92F, 0.8F);
+		tube(72, 17, 12, 1, 12, 3F, 2.75F, 0.8F, 0.62F);
+		tube(24, 0, 12, 2, 12, 2.75F, 2.15F, 0.52F, 0.52F);
+		tube(72, 17, 12, 1, 12, 2.15F, 1.9F, 0.7F, 0.95F);
+		tube(72, 17, 12, 1, 12, 1.9F, 1.75F, 0.95F, 0.95F);
+		tube(0, 0, 12, 5, 12, 1.75F, 0.5F, 0.8F, 0.8F);
+		tube(96, 0, 12, 1, 12, 0.5F, 0.35F, 0.88F, 0.88F);
+		tube(48, 17, 12, 1, 12, 0.35F, 0.119F, 0.86F, 0.86F);
+		tube(24, 17, 12, 1, 12, 0.119F, 0F, 0.7F, 0.7F);
+		tube(48, 17, 12, 1, 12, 0F, -0.231F, 0.86F, 0.86F);
+		tube(24, 17, 12, 1, 12, -0.231F, -0.35F, 0.7F, 0.7F);
+		tube(48, 17, 12, 1, 12, -0.35F, -0.581F, 0.86F, 0.86F);
+		tube(24, 17, 12, 1, 12, -0.581F, -0.7F, 0.7F, 0.7F);
+		tube(48, 17, 12, 1, 12, -0.7F, -0.931F, 0.86F, 0.86F);
+		tube(24, 17, 12, 1, 12, -0.931F, -1.05F, 0.7F, 0.7F);
+		tube(48, 17, 12, 1, 12, -1.05F, -1.281F, 0.86F, 0.86F);
+		tube(24, 17, 12, 1, 12, -1.281F, -1.4F, 0.7F, 0.7F);
+		tube(48, 17, 12, 1, 12, -1.4F, -1.631F, 0.86F, 0.86F);
+		tube(24, 17, 12, 1, 12, -1.631F, -1.75F, 0.7F, 0.7F);
+		tube(72, 0, 12, 2, 12, -1.75F, -2.3F, 0.88F, 0.88F);
+		tube(96, 0, 12, 1, 12, -2.3F, -2.42F, 0.7F, 0.7F);
+		tube(48, 0, 12, 2, 12, -2.42F, -2.85F, 0.84F, 0.6F);
+		box(96, 17, 2, 3, 3, 0.6F, 1.12F, 1.55F, 0.7F, -0.34F, 0.34F, 0F, 0F);
+		box(14, 30, 1, 1, 1, 1.12F, 1.26F, 1.43F, 1.16F, -0.14F, 0.14F, 0F, 0F);
+		box(18, 30, 1, 1, 1, 1.12F, 1.2F, 1.02F, 0.84F, -0.1F, 0.1F, 0F, 0F);
+		box(8, 30, 1, 1, 2, -1.05F, -0.7F, 1.3F, 0.95F, -0.2F, 0.2F, 0F, 0F);
+		box(0, 30, 1, 2, 3, -0.14F, 0.14F, -2.85F, -3.25F, -0.42F, 0.42F, 0F, 0F);
+		roundBlade(114, 17, 106, 17);
+		assemble();
 	}
 }

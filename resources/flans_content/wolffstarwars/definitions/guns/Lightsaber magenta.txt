@@ -5,8 +5,13 @@ ShortName LightSaberMagenta
 // Item and rendering
 Icon lightsabermagenta
 Colour 255 255 255
-Model wolffstarwars.Lightsaber
+Model wolffstarwars.LightsaberSith
 Texture lightsabermagenta
+BladeGlowColor 1.0 0.1 0.75
+BladeGlowSize 3.2
+BladeFlicker 0.18
+BladeTrailTime 4
+HeldLight 11
 
 // Ammunition
 ReloadTime 0
@@ -16,6 +21,8 @@ ShootDelay 15
 Mode SemiAuto
 OneHanded True
 Toggleable True
+ToggleOnTime 5
+ToggleOffTime 7
 
 // Ballistics
 Recoil 0
@@ -25,6 +32,9 @@ Accuracy 0
 Damage 0
 MeleeDamage 12
 MeleeSpeed 1.8
+MeleeSparks 12
+MeleeSparkColor 1.0 0.33 0.81
+MeleeSparkSize 0.8
 
 // Optics
 Scope None
