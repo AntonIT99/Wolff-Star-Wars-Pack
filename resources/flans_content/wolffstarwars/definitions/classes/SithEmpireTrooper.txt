@@ -1,0 +1,15 @@
+// Identity
+Name Sith Empire Trooper
+ShortName WolffStarWars_SithEmpireTrooper
+Description Sith Empire Trooper with matching armor and a combat loadout.
+
+// Armour
+Hat sithEmpireTrooperHelmet
+Chest sithEmpireTrooperArmor
+Legs sithEmpireTrooperPants
+Shoes sithEmpireTrooperBoots
+
+// Items
+AddItem blasterE-11
+AddItem ThermalDetonator
+AddItem E-11Ammo 4

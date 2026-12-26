@@ -1,0 +1,18 @@
+// Identity
+Name Sith Empire
+ShortName WolffStarWars_SithEmpire
+
+// Appearance
+VictoryFlagTexture flag_team_sith
+TextColour Red
+TeamColour 176 44 48
+Hat sithEmpireTrooperHelmet
+Chest sithEmpireTrooperArmor
+Legs sithEmpireTrooperPants
+Shoes sithEmpireTrooperBoots
+
+// Rounds
+AllowedForRoundsGenerator False
+
+// Classes
+AddClass WolffStarWars_SithEmpireTrooper
