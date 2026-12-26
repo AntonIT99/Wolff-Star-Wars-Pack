@@ -1,0 +1,16 @@
+// Identity
+Name Darth Malgus
+ShortName WolffStarWars_DarthMalgus
+Description Sith Lord in heavy armor with a respirator, wielding a red lightsaber.
+
+// Availability
+ClassLimit 1
+
+// Armour
+Hat darthMalgusMaskWithSithEyes
+Chest darthMalgusArmor
+Legs darthMalgusPants
+Shoes darthMalgusBoots
+
+// Items
+AddItem LightSaberRed

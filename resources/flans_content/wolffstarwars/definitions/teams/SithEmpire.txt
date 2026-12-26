@@ -16,3 +16,4 @@ AllowedForRoundsGenerator False
 
 // Classes
 AddClass WolffStarWars_SithEmpireTrooper
+AddClass WolffStarWars_DarthMalgus
