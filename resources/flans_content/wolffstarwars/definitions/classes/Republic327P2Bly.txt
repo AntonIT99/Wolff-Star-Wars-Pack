@@ -1,0 +1,18 @@
+// Identity
+Name Commander Bly - Phase II
+ShortName WolffStarWars_Republic327P2Bly
+SkinOverride wolffstarwars_clone_trooper_1
+Description Commander Bly with a DC-15A, DC-17 sidearm, and one thermal detonator.
+
+// Armour
+Hat blycloneIIHelmet
+Chest blycloneIIArmor
+Legs blycloneIIPants
+Shoes blycloneBoots
+
+// Items
+AddItem blasterDC-15A
+AddItem blasterDC-17
+AddItem ThermalDetonator
+AddItem Dc15Ammo 4
+AddItem Dc17Ammo 2

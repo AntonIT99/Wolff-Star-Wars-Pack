@@ -1,0 +1,21 @@
+// Identity
+Name Clone 327th Star Corps Helmet Phase 2
+ShortName clone327IIHelmet
+
+// Item and rendering
+Icon clone327iihelmet
+Colour 255 255 255
+ArmourTexture clonetrooperii327helmet
+Model wolffstarwars.CloneHelmetII327
+Overlay clonehelmet
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True

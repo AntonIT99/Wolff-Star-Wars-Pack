@@ -1,0 +1,16 @@
+// Identity
+Name 327th Star Corps Assault - Phase II
+ShortName WolffStarWars_Republic327P2Assault
+SkinOverride wolffstarwars_clone_trooper_1
+Description 327th Star Corps Assault with a standard Republic combat loadout.
+
+// Armour
+Hat clone327IIHelmet
+Chest clone327IIArmor
+Legs clone327IIPants
+Shoes clone327IIBoots
+
+// Items
+AddItem blasterDC-15S
+AddItem ThermalDetonator 3
+AddItem Dc15sAmmo 4

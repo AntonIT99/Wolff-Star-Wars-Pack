@@ -1,0 +1,17 @@
+// Identity
+Name Clone 327th Star Corps Boots Phase 2
+ShortName clone327IIBoots
+
+// Item and rendering
+Icon clone327iiboots
+Colour 255 255 255
+ArmourTexture clonetrooper327legs
+Model wolffstarwars.CloneBoots212
+
+// Protection
+Type Boots
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 0.67
+ArmorPoints 2
+Toughness 1

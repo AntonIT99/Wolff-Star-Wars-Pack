@@ -1,0 +1,20 @@
+// Identity
+Name Commander Bly's Clone Armor Phase 2
+ShortName blycloneIIArmor
+
+// Item and rendering
+Icon blycloneiiarmor
+Colour 255 255 255
+ArmourTexture blyiichestplate
+Model wolffstarwars.CloneChestplate327
+
+// Protection
+Type Body
+Defence 0.16
+BulletDefence 0.19
+PenetrationResistance 1.90
+ArmorPoints 6
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

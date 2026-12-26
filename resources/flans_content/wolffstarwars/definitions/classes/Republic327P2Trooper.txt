@@ -1,0 +1,16 @@
+// Identity
+Name 327th Star Corps Trooper - Phase II
+ShortName WolffStarWars_Republic327P2Trooper
+SkinOverride wolffstarwars_clone_trooper_1
+Description 327th Star Corps Trooper with a standard Republic combat loadout.
+
+// Armour
+Hat clone327IIHelmet
+Chest clone327IIArmor
+Legs clone327IIPants
+Shoes clone327IIBoots
+
+// Items
+AddItem blasterDC-15A
+AddItem ThermalDetonator
+AddItem Dc15Ammo 4

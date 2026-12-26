@@ -19,3 +19,4 @@ AddClass WolffStarWars_Republic327P1Trooper
 AddClass WolffStarWars_Republic327P1Assault
 AddClass WolffStarWars_Republic327P1Heavy
 AddClass WolffStarWars_Republic327P1Marksman
+AddClass WolffStarWars_Republic327P1Bly

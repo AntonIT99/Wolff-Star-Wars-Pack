@@ -1,0 +1,22 @@
+// Identity
+Name 327th Star Corps - Phase II
+ShortName WolffStarWars_Republic327P2
+
+// Appearance
+VictoryFlagTexture flag_team_galactic_republic
+TextColour Gold
+TeamColour 224 192 64
+Hat clone327IIHelmet
+Chest clone327IIArmor
+Legs clone327IIPants
+Shoes clone327IIBoots
+
+// Rounds
+AllowedForRoundsGenerator False
+
+// Classes
+AddClass WolffStarWars_Republic327P2Trooper
+AddClass WolffStarWars_Republic327P2Assault
+AddClass WolffStarWars_Republic327P2Heavy
+AddClass WolffStarWars_Republic327P2Marksman
+AddClass WolffStarWars_Republic327P2Bly

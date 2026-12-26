@@ -1,0 +1,21 @@
+// Identity
+Name Commander Bly's Clone Helmet
+ShortName blycloneHelmet
+
+// Item and rendering
+Icon blyclonehelmet
+Colour 255 255 255
+ArmourTexture blyhelmet
+Model wolffstarwars.CloneHelmetBly
+Overlay clonehelmet
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True

@@ -1,0 +1,17 @@
+// Identity
+Name 327th Star Corps Marksman - Phase II
+ShortName WolffStarWars_Republic327P2Marksman
+SkinOverride wolffstarwars_clone_trooper_1
+Description 327th Star Corps Marksman with a standard Republic combat loadout.
+
+// Armour
+Hat clone327IIHelmet
+Chest clone327IIArmor
+Legs clone327IIPants
+Shoes clone327IIBoots
+
+// Items
+AddItem blasterDC-15X
+AddItem blasterDC-17
+AddItem Dc15xAmmo 3
+AddItem Dc17Ammo 2
