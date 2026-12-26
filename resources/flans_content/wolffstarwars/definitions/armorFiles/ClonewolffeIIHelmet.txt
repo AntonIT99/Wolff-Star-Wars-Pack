@@ -1,0 +1,21 @@
+// Identity
+Name Commander Wolffe's Clone Helmet Phase 2
+ShortName wolffecloneIIHelmet
+
+// Item and rendering
+Icon wolffecloneiihelmet
+Colour 255 255 255
+ArmourTexture wolffeiihelmet
+Model wolffstarwars.CloneHelmetIIWolffe
+Overlay clonehelmet
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True

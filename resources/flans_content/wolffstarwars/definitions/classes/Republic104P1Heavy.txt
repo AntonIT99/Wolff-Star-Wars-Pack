@@ -1,0 +1,17 @@
+// Identity
+Name Heavy Trooper
+ShortName WolffStarWars_Republic104P1Heavy
+SkinOverride wolffstarwars_clone_trooper_1
+Description Suppression specialist with a Z-6 rotary blaster and DC-17 sidearm.
+
+// Armour
+Hat clone104Helmet
+Chest clone104Armor
+Legs clonetrooperPants
+Shoes clone104Boots
+
+// Items
+AddItem Z6rotaryblaster
+AddItem blasterDC-17
+AddItem Z6Ammo 8
+AddItem Dc17Ammo 2

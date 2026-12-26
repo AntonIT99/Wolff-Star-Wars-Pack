@@ -1,0 +1,22 @@
+// Identity
+Name 104th Battalion - Phase II
+ShortName WolffStarWars_Republic104P2
+
+// Appearance
+VictoryFlagTexture flag_team_galactic_republic
+TextColour Gray
+TeamColour 96 108 122
+Hat clone104IIHelmet
+Chest clone104IIArmor
+Legs clonetrooperPants
+Shoes clone104IIBoots
+
+// Rounds
+AllowedForRoundsGenerator False
+
+// Classes
+AddClass WolffStarWars_Republic104P2Trooper
+AddClass WolffStarWars_Republic104P2Assault
+AddClass WolffStarWars_Republic104P2Heavy
+AddClass WolffStarWars_Republic104P2Marksman
+AddClass WolffStarWars_Republic104P2Wolffe

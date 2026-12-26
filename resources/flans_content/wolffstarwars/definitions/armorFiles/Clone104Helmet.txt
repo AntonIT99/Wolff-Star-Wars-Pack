@@ -1,0 +1,21 @@
+// Identity
+Name Clone 104th Battalion Helmet
+ShortName clone104Helmet
+
+// Item and rendering
+Icon clone104helmet
+Colour 255 255 255
+ArmourTexture clonetrooper104helmet
+Model wolffstarwars.CloneHelmet104
+Overlay clonehelmet
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True

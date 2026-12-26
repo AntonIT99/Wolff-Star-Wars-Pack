@@ -1,0 +1,18 @@
+// Identity
+Name Commander Wolffe - Phase I
+ShortName WolffStarWars_Republic104P1Wolffe
+SkinOverride wolffstarwars_clone_trooper_1
+Description Commander Wolffe with a DC-15A, DC-17 sidearm, and one thermal detonator.
+
+// Armour
+Hat wolffecloneHelmet
+Chest wolffecloneArmor
+Legs wolffeclonePants
+Shoes wolffecloneBoots
+
+// Items
+AddItem blasterDC-15A
+AddItem blasterDC-17
+AddItem ThermalDetonator
+AddItem Dc15Ammo 4
+AddItem Dc17Ammo 2

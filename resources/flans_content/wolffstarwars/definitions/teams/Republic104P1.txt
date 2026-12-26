@@ -1,0 +1,22 @@
+// Identity
+Name 104th Battalion - Phase I
+ShortName WolffStarWars_Republic104P1
+
+// Appearance
+VictoryFlagTexture flag_team_galactic_republic
+TextColour DarkRed
+TeamColour 144 40 56
+Hat clone104Helmet
+Chest clone104Armor
+Legs clonetrooperPants
+Shoes clone104Boots
+
+// Rounds
+AllowedForRoundsGenerator False
+
+// Classes
+AddClass WolffStarWars_Republic104P1Trooper
+AddClass WolffStarWars_Republic104P1Assault
+AddClass WolffStarWars_Republic104P1Heavy
+AddClass WolffStarWars_Republic104P1Marksman
+AddClass WolffStarWars_Republic104P1Wolffe
