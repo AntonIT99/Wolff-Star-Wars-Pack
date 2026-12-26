@@ -1,0 +1,21 @@
+// Identity
+Name Sith Empire Trooper Helmet
+ShortName sithEmpireTrooperHelmet
+
+// Item and rendering
+Icon sithempiretrooperhelmet
+Colour 255 255 255
+ArmourTexture sithempiretrooperhelmet
+Model wolffstarwars.SithEmpireTrooperHelmet
+Overlay clonehelmet
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True
