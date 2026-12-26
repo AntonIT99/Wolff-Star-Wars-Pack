@@ -1,0 +1,21 @@
+// Identity
+Name ARC Trooper Fives' Clone Helmet Phase 2
+ShortName fivescloneIIHelmet
+
+// Item and rendering
+Icon fivescloneiihelmet
+Colour 255 255 255
+ArmourTexture clonetrooperiifiveshelmet
+Model wolffstarwars.CloneHelmetIIFives
+Overlay clonehelmet
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True

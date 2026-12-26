@@ -1,0 +1,19 @@
+// Identity
+Name ARC Trooper Fives - Phase II
+ShortName WolffStarWars_Republic501P2Fives
+SkinOverride wolffstarwars_clone_trooper_1
+Description ARC Trooper Fives with a DC-15S, two DC-17 sidearms, and two thermal detonators.
+
+// Armour
+Hat fivescloneIIHelmet
+Chest fivescloneIIArmor
+Legs fivescloneIIPants
+Shoes fivescloneIIBoots
+
+// Items
+AddItem blasterDC-15S
+AddItem blasterDC-17
+AddItem blasterDC-17
+AddItem ThermalDetonator 2
+AddItem Dc15sAmmo 4
+AddItem Dc17Ammo 4

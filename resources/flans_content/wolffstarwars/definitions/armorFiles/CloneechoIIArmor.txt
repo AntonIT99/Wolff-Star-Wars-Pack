@@ -1,0 +1,20 @@
+// Identity
+Name ARC Trooper Echo's Clone Armor Phase 2
+ShortName echocloneIIArmor
+
+// Item and rendering
+Icon echocloneiiarmor
+Colour 255 255 255
+ArmourTexture clonetrooperiiechochestplate
+Model wolffstarwars.CloneChestplateIIEcho
+
+// Protection
+Type Body
+Defence 0.16
+BulletDefence 0.19
+PenetrationResistance 1.90
+ArmorPoints 6
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

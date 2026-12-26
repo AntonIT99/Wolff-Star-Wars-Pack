@@ -1,0 +1,19 @@
+// Identity
+Name ARC Trooper Jesse - Phase II
+ShortName WolffStarWars_Republic501P2Jesse
+SkinOverride wolffstarwars_clone_trooper_1
+Description ARC Trooper Jesse with a DC-15S, two DC-17 sidearms, and two thermal detonators.
+
+// Armour
+Hat jessecloneIIHelmet
+Chest jessecloneIIArmor
+Legs jessecloneIIPants
+Shoes jessecloneIIBoots
+
+// Items
+AddItem blasterDC-15S
+AddItem blasterDC-17
+AddItem blasterDC-17
+AddItem ThermalDetonator 2
+AddItem Dc15sAmmo 4
+AddItem Dc17Ammo 4

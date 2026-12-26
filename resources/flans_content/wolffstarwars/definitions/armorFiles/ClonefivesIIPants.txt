@@ -1,0 +1,20 @@
+// Identity
+Name ARC Trooper Fives' Clone Pants Phase 2
+ShortName fivescloneIIPants
+
+// Item and rendering
+Icon fivescloneiipants
+Colour 255 255 255
+ArmourTexture clonetrooperiifiveslegs
+Model wolffstarwars.ClonePantsIIFives
+
+// Protection
+Type Pants
+Defence 0.12
+BulletDefence 0.14
+PenetrationResistance 1.24
+ArmorPoints 4
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

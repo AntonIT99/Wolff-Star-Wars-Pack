@@ -1,0 +1,20 @@
+// Identity
+Name ARC Trooper Jesse's Clone Armor Phase 2
+ShortName jessecloneIIArmor
+
+// Item and rendering
+Icon jessecloneiiarmor
+Colour 255 255 255
+ArmourTexture clonetrooperiijessechestplate
+Model wolffstarwars.CloneChestplateIIJesse
+
+// Protection
+Type Body
+Defence 0.16
+BulletDefence 0.19
+PenetrationResistance 1.90
+ArmorPoints 6
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98
