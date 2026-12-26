@@ -14,7 +14,7 @@ public class ModelCloneHelmetIIWolffe extends ModelCustomArmour //Same as Filena
 
 	public ModelCloneHelmetIIWolffe() //Same as Filename
 	{
-		headModel = new ModelRendererTurbo[182];
+		headModel = new ModelRendererTurbo[190];
 		headModel[0] = new ModelRendererTurbo(this, 1, 1, textureX, textureY); // Import Box38
 		headModel[1] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box39
 		headModel[2] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Import Box48
@@ -166,37 +166,45 @@ public class ModelCloneHelmetIIWolffe extends ModelCustomArmour //Same as Filena
 		headModel[148] = new ModelRendererTurbo(this, 0, 95, textureX, textureY); // Wolf teeth on the side
 		headModel[149] = new ModelRendererTurbo(this, 64, 86, textureX, textureY); // Visor
 		headModel[150] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Face plate
-		headModel[151] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Nose strip
-		headModel[152] = new ModelRendererTurbo(this, 99, 0, textureX, textureY); // Face plate teeth
-		headModel[153] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Frown slot
-		headModel[154] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Frown slot
-		headModel[155] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Chin ring
-		headModel[156] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Cheek aerator
-		headModel[157] = new ModelRendererTurbo(this, 74, 86, textureX, textureY); // Cheek aerator tip
-		headModel[158] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Face plate
-		headModel[159] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Nose strip
-		headModel[160] = new ModelRendererTurbo(this, 33, 3, textureX, textureY); // Face plate teeth
-		headModel[161] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Frown slot
-		headModel[162] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Frown slot
-		headModel[163] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Chin ring
-		headModel[164] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Cheek aerator
-		headModel[165] = new ModelRendererTurbo(this, 74, 86, textureX, textureY); // Cheek aerator tip
-		headModel[166] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Chin
-		headModel[167] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Chin block
-		headModel[168] = new ModelRendererTurbo(this, 54, 86, textureX, textureY); // Chin block groove
-		headModel[169] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rear
-		headModel[170] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rear centre
-		headModel[171] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rear centre
-		headModel[172] = new ModelRendererTurbo(this, 79, 86, textureX, textureY); // Left ear cap block
-		headModel[173] = new ModelRendererTurbo(this, 79, 86, textureX, textureY); // Left ear cap block
-		headModel[174] = new ModelRendererTurbo(this, 79, 86, textureX, textureY); // Left ear cap block
-		headModel[175] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
-		headModel[176] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
-		headModel[177] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
-		headModel[178] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
-		headModel[179] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
-		headModel[180] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
-		headModel[181] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
+		headModel[151] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Face plate, inner
+		headModel[152] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Visor brow
+		headModel[153] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Nose strip
+		headModel[154] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Chin side
+		headModel[155] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Chin centre
+		headModel[156] = new ModelRendererTurbo(this, 99, 0, textureX, textureY); // Fangs and mouth grid
+		headModel[157] = new ModelRendererTurbo(this, 65, 0, textureX, textureY); // Fangs and mouth grid
+		headModel[158] = new ModelRendererTurbo(this, 93, 0, textureX, textureY); // Mouth grid
+		headModel[159] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Cheek edge
+		headModel[160] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Cheek aerator
+		headModel[161] = new ModelRendererTurbo(this, 54, 86, textureX, textureY); // Cheek aerator tip
+		headModel[162] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Face plate
+		headModel[163] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Face plate, inner
+		headModel[164] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Visor brow
+		headModel[165] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Nose strip
+		headModel[166] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Chin side
+		headModel[167] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Chin centre
+		headModel[168] = new ModelRendererTurbo(this, 93, 45, textureX, textureY); // Fangs and mouth grid
+		headModel[169] = new ModelRendererTurbo(this, 33, 3, textureX, textureY); // Fangs and mouth grid
+		headModel[170] = new ModelRendererTurbo(this, 39, 3, textureX, textureY); // Mouth grid
+		headModel[171] = new ModelRendererTurbo(this, 44, 86, textureX, textureY); // Cheek edge
+		headModel[172] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Cheek aerator
+		headModel[173] = new ModelRendererTurbo(this, 54, 86, textureX, textureY); // Cheek aerator tip
+		headModel[174] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Chin block recess
+		headModel[175] = new ModelRendererTurbo(this, 54, 86, textureX, textureY); // Chin block
+		headModel[176] = new ModelRendererTurbo(this, 69, 86, textureX, textureY); // Chin block groove
+		headModel[177] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rear
+		headModel[178] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rear centre
+		headModel[179] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rear centre
+		headModel[180] = new ModelRendererTurbo(this, 74, 86, textureX, textureY); // Left ear cap block
+		headModel[181] = new ModelRendererTurbo(this, 74, 86, textureX, textureY); // Left ear cap block
+		headModel[182] = new ModelRendererTurbo(this, 74, 86, textureX, textureY); // Left ear cap block
+		headModel[183] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
+		headModel[184] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
+		headModel[185] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
+		headModel[186] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
+		headModel[187] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
+		headModel[188] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
+		headModel[189] = new ModelRendererTurbo(this, 49, 86, textureX, textureY); // Rangefinder
 
 		headModel[0].addShapeBox(-4F, -8.19F, -4F, 8, 8, 8, 0F, 0.01F, 0.2F, 0.01F, 0.01F, 0.2F, 0.01F, 0.01F, 0.2F, 0.2F, 0.01F, 0.2F, 0.2F, 0.01F, 0.2F, 0.01F, 0.01F, 0.2F, 0.01F, 0.01F, 0.2F, 0.2F, 0.01F, 0.2F, 0.2F); // Import Box38
 		headModel[0].setRotationPoint(0F, 0F, 0F);
@@ -645,103 +653,127 @@ public class ModelCloneHelmetIIWolffe extends ModelCustomArmour //Same as Filena
 		headModel[148].addShapeBox(-5F, -6F, -5F, 25, 11, 1, 0F, -0.77F, -0.31F, -9.2F, -24.23F, -0.31F, -0.8F, -24.18F, -0.31F, -0.2F, -0.82F, -0.31F, 8.2F, -0.77F, -6.9F, -9.2F, -24.23F, -6.9F, -0.8F, -24.18F, -6.9F, -0.2F, -0.82F, -6.9F, 8.2F); // Wolf teeth on the side
 		headModel[148].setRotationPoint(0F, 0F, 0F);
 
-		headModel[149].addShapeBox(-5F, -6F, -5F, 1, 1, 1, 0F, -0.8F, -0.31F, -0.6F, 8.2F, -0.31F, -0.6F, 8.2F, -0.31F, -0.1F, -0.8F, -0.31F, -0.1F, -0.8F, 1.4F, -0.6F, 8.2F, 1.4F, -0.6F, 8.2F, 1.4F, -0.1F, -0.8F, 1.4F, -0.1F); // Visor
+		headModel[149].addShapeBox(-5F, -6F, -5F, 1, 1, 1, 0F, -0.8F, -0.31F, -0.74F, 8.2F, -0.31F, -0.74F, 8.2F, -0.31F, -0.1F, -0.8F, -0.31F, -0.1F, -0.8F, 0.7F, -0.74F, 8.2F, 0.7F, -0.74F, 8.2F, 0.7F, -0.1F, -0.8F, 0.7F, -0.1F); // Visor
 		headModel[149].setRotationPoint(0F, 0F, 0F);
 
-		headModel[150].addShapeBox(1F, -6F, -6F, 1, 1, 1, 0F, -0.1F, -0.8F, -1.484F, 1.95F, -1.4F, -1.386F, 2.22F, -1.4F, 0.9F, -0.1F, -0.8F, 0.9F, -0.1F, 3.4F, -0.9F, 1.75F, 3.4F, -0.9F, 2.22F, 3.4F, 0.9F, -0.1F, 3.4F, 0.9F); // Face plate
+		headModel[150].addShapeBox(1F, -6F, -6F, 1, 1, 1, 0F, -0.25F, -1.28F, -1.326F, 2.2F, -0.54F, -1.695F, 2.2F, -0.54F, 0.9F, -0.25F, -1.28F, 0.9F, -0.25F, 1.8F, -0.992F, 1.95F, 2.88F, -0.943F, 1.95F, 2.88F, 0.9F, -0.25F, 1.8F, 0.9F); // Face plate
 		headModel[150].setRotationPoint(0F, 0F, 0F);
 
-		headModel[151].addShapeBox(0F, -6F, -6F, 1, 1, 1, 0F, 0F, -1.55F, -1.362F, 0.1F, -0.8F, -1.484F, 0.1F, -0.8F, 0.9F, 0F, -1.55F, 0.9F, 0F, 3.4F, -0.9F, 0.1F, 3.4F, -0.9F, 0.1F, 3.4F, 0.9F, 0F, 3.4F, 0.9F); // Nose strip
+		headModel[151].addShapeBox(0F, -5F, -6F, 1, 1, 1, 0F, -0.8F, -0.14F, -1.325F, 0.25F, -0.28F, -1.326F, 0.25F, -0.28F, 0.9F, -0.8F, -0.14F, 0.9F, -0.8F, 0.62F, -1F, 0.25F, 0.8F, -0.992F, 0.25F, 0.8F, 0.9F, -0.8F, 0.62F, 0.9F); // Face plate, inner
 		headModel[151].setRotationPoint(0F, 0F, 0F);
 
-		headModel[152].addShapeBox(1F, -4F, -6F, 9, 6, 1, 0F, -0.1F, -0.8F, -1.139F, -6.25F, -0.8F, -1.139F, -6.25F, -0.8F, 0.189F, -0.1F, -0.8F, 0.189F, -0.1F, -3.6F, -0.88F, -6.25F, -3.6F, -0.88F, -6.25F, -3.6F, -0.07F, -0.1F, -3.6F, -0.07F); // Face plate teeth
+		headModel[152].addShapeBox(1F, -6F, -5F, 1, 1, 1, 0F, -0.25F, -1.27F, -0.238F, 2.2F, -0.53F, -0.607F, 2.2F, -0.53F, -0.3F, -0.25F, -1.27F, -0.3F, -0.25F, 0.53F, -0.181F, 2.2F, -0.27F, -0.563F, 2.2F, -0.27F, -0.3F, -0.25F, 0.53F, -0.3F); // Visor brow
 		headModel[152].setRotationPoint(0F, 0F, 0F);
 
-		headModel[153].addShapeBox(0F, -3F, -6F, 1, 1, 1, 0F, -0.18F, -0.55F, -0.97F, -0.52F, -0.55F, -0.97F, -0.52F, -0.55F, 0.1F, -0.18F, -0.55F, 0.1F, -0.18F, -0.2F, -0.97F, -0.52F, -0.2F, -0.97F, -0.52F, -0.2F, 0.1F, -0.18F, -0.2F, 0.1F); // Frown slot
+		headModel[153].addShapeBox(0F, -5F, -6F, 1, 1, 1, 0F, 0F, 0F, -1.356F, -0.2F, -0.14F, -1.325F, -0.2F, -0.14F, 0.9F, 0F, 0F, 0.9F, 0F, 0.55F, -1.015F, -0.2F, 0.62F, -1F, -0.2F, 0.62F, 0.9F, 0F, 0.55F, 0.9F); // Nose strip
 		headModel[153].setRotationPoint(0F, 0F, 0F);
 
-		headModel[154].addShapeBox(0F, -3F, -6F, 1, 1, 1, 0F, -0.62F, -0.55F, -0.97F, -0.08F, -0.55F, -0.97F, -0.08F, -0.55F, 0.1F, -0.62F, -0.55F, 0.1F, -0.62F, -0.2F, -0.97F, -0.08F, -0.2F, -0.97F, -0.08F, -0.2F, 0.1F, -0.62F, -0.2F, 0.1F); // Frown slot
+		headModel[154].addShapeBox(0F, -4F, -6F, 1, 1, 1, 0F, -0.8F, -0.52F, -1.156F, 2.75F, -1.7F, -1.357F, 2.75F, -1.7F, 1F, -0.8F, -0.52F, 1F, -0.8F, 3.36F, -0.849F, 1.7F, 3.36F, -1.039F, 1.7F, 3.36F, 1F, -0.8F, 3.36F, 1F); // Chin side
 		headModel[154].setRotationPoint(0F, 0F, 0F);
 
-		headModel[155].addShapeBox(0F, -2F, -6F, 1, 1, 1, 0F, -0.85F, -0.25F, -0.85F, 1.6F, -0.25F, -1.3F, 1.6F, -0.25F, 1F, -0.85F, -0.25F, 1F, -0.85F, 1.36F, -0.75F, 1.6F, 1.36F, -1.3F, 1.6F, 1.36F, 1F, -0.85F, 1.36F, 1F); // Chin ring
+		headModel[155].addShapeBox(0F, -4F, -6F, 1, 1, 1, 0F, 0F, -0.45F, -1.162F, -0.2F, -0.52F, -1.156F, -0.2F, -0.52F, 1F, 0F, -0.45F, 1F, 0F, 3.36F, -0.849F, -0.2F, 3.36F, -0.849F, -0.2F, 3.36F, 1F, 0F, 3.36F, 1F); // Chin centre
 		headModel[155].setRotationPoint(0F, 0F, 0F);
 
-		headModel[156].addShapeBox(4F, -3F, -5F, 1, 1, 1, 0F, 0F, -0.25F, -0.7F, -0.25F, -0.25F, -0.7F, -0.25F, -0.25F, 0.5F, 0F, -0.25F, 0.5F, 0F, -0.15F, -0.7F, -0.25F, -0.15F, -0.7F, -0.25F, -0.15F, 0.5F, 0F, -0.15F, 0.5F); // Cheek aerator
+		headModel[156].addShapeBox(0F, -4F, -6F, 8, 10, 1, 0F, -0.8F, -0.5F, -1.138F, -4.9F, -0.5F, -1.368F, -4.9F, -0.5F, 0.418F, -0.8F, -0.5F, 0.188F, -0.8F, -6.7F, -0.914F, -4.9F, -6.7F, -1.144F, -4.9F, -6.7F, 0.194F, -0.8F, -6.7F, -0.036F); // Fangs and mouth grid
 		headModel[156].setRotationPoint(0F, 0F, 0F);
 
-		headModel[157].addShapeBox(4F, -3F, -5F, 1, 1, 1, 0F, -0.1F, -0.35F, -0.6F, -0.35F, -0.35F, -0.6F, -0.35F, -0.35F, -0.2F, -0.1F, -0.35F, -0.2F, -0.1F, -0.25F, -0.6F, -0.35F, -0.25F, -0.6F, -0.35F, -0.25F, -0.2F, -0.1F, -0.25F, -0.2F); // Cheek aerator tip
+		headModel[157].addShapeBox(3F, -3F, -5F, 2, 3, 1, 0F, -0.1F, -0.2F, -0.312F, -1.4F, -0.2F, -0.362F, -1.4F, -0.2F, -0.588F, -0.1F, -0.2F, -0.638F, -0.1F, -2F, -0.248F, -1.4F, -2F, -0.298F, -1.4F, -2F, -0.652F, -0.1F, -2F, -0.702F); // Fangs and mouth grid
 		headModel[157].setRotationPoint(0F, 0F, 0F);
 
-		headModel[158].addShapeBox(-5F, -6F, -6F, 1, 1, 1, 0F, -1.05F, -1.4F, -1.386F, 2.9F, -0.8F, -1.484F, 2.9F, -0.8F, 0.9F, -0.78F, -1.4F, 0.9F, -1.25F, 3.4F, -0.9F, 2.9F, 3.4F, -0.9F, 2.9F, 3.4F, 0.9F, -0.78F, 3.4F, 0.9F); // Face plate
+		headModel[158].addShapeBox(0F, -4F, -5F, 3, 2, 1, 0F, 0F, -0.45F, -0.142F, -2.2F, -0.45F, -0.142F, -2.2F, -0.45F, -0.808F, 0F, -0.45F, -0.808F, 0F, -0.9F, -0.09F, -2.2F, -0.9F, -0.09F, -2.2F, -0.9F, -0.86F, 0F, -0.9F, -0.86F); // Mouth grid
 		headModel[158].setRotationPoint(0F, 0F, 0F);
 
-		headModel[159].addShapeBox(-2F, -6F, -6F, 1, 1, 1, 0F, -0.9F, -0.8F, -1.484F, 1F, -1.55F, -1.362F, 1F, -1.55F, 0.9F, -0.9F, -0.8F, 0.9F, -0.9F, 3.4F, -0.9F, 1F, 3.4F, -0.9F, 1F, 3.4F, 0.9F, -0.9F, 3.4F, 0.9F); // Nose strip
+		headModel[159].addShapeBox(3F, -6F, -5F, 1, 1, 1, 0F, -0.6F, -0.6F, -0.72F, 0.215F, -0.6F, -0.72F, 0.215F, -0.6F, -0.1F, -0.6F, -0.6F, -0.1F, -0.6F, 3.05F, -0.72F, 0.215F, 3.05F, -0.72F, 0.215F, 3.05F, -0.1F, -0.6F, 3.05F, -0.1F); // Cheek edge
 		headModel[159].setRotationPoint(0F, 0F, 0F);
 
-		headModel[160].addShapeBox(-4F, -4F, -6F, 9, 6, 1, 0F, -0.25F, -0.8F, -1.139F, -6.1F, -0.8F, -1.139F, -6.1F, -0.8F, 0.189F, -0.25F, -0.8F, 0.189F, -0.25F, -3.6F, -0.88F, -6.1F, -3.6F, -0.88F, -6.1F, -3.6F, -0.07F, -0.25F, -3.6F, -0.07F); // Face plate teeth
+		headModel[160].addShapeBox(3F, -3F, -5F, 1, 1, 1, 0F, -0.95F, -0.25F, -0.7F, 0.65F, -0.25F, -0.7F, 0.65F, -0.25F, 0.5F, -0.95F, -0.25F, 0.5F, -0.95F, -0.15F, -0.7F, 0.65F, -0.15F, -0.7F, 0.65F, -0.15F, 0.5F, -0.95F, -0.15F, 0.5F); // Cheek aerator
 		headModel[160].setRotationPoint(0F, 0F, 0F);
 
-		headModel[161].addShapeBox(-1F, -3F, -6F, 1, 1, 1, 0F, -0.52F, -0.55F, -0.97F, -0.18F, -0.55F, -0.97F, -0.18F, -0.55F, 0.1F, -0.52F, -0.55F, 0.1F, -0.52F, -0.2F, -0.97F, -0.18F, -0.2F, -0.97F, -0.18F, -0.2F, 0.1F, -0.52F, -0.2F, 0.1F); // Frown slot
+		headModel[161].addShapeBox(4F, -3F, -5F, 1, 1, 1, 0F, -0.05F, -0.35F, -0.64F, -0.45F, -0.35F, -0.64F, -0.45F, -0.35F, -0.2F, -0.05F, -0.35F, -0.2F, -0.05F, -0.25F, -0.64F, -0.45F, -0.25F, -0.64F, -0.45F, -0.25F, -0.2F, -0.05F, -0.25F, -0.2F); // Cheek aerator tip
 		headModel[161].setRotationPoint(0F, 0F, 0F);
 
-		headModel[162].addShapeBox(-1F, -3F, -6F, 1, 1, 1, 0F, -0.08F, -0.55F, -0.97F, -0.62F, -0.55F, -0.97F, -0.62F, -0.55F, 0.1F, -0.08F, -0.55F, 0.1F, -0.08F, -0.2F, -0.97F, -0.62F, -0.2F, -0.97F, -0.62F, -0.2F, 0.1F, -0.08F, -0.2F, 0.1F); // Frown slot
+		headModel[162].addShapeBox(-5F, -6F, -6F, 1, 1, 1, 0F, -0.8F, -0.54F, -1.695F, 2.75F, -1.28F, -1.326F, 2.75F, -1.28F, 0.9F, -0.8F, -0.54F, 0.9F, -1.05F, 2.88F, -0.943F, 2.75F, 1.8F, -0.992F, 2.75F, 1.8F, 0.9F, -1.05F, 2.88F, 0.9F); // Face plate
 		headModel[162].setRotationPoint(0F, 0F, 0F);
 
-		headModel[163].addShapeBox(-3F, -2F, -6F, 1, 1, 1, 0F, -0.4F, -0.25F, -1.3F, 1.15F, -0.25F, -0.85F, 1.15F, -0.25F, 1F, -0.4F, -0.25F, 1F, -0.4F, 1.36F, -1.3F, 1.15F, 1.36F, -0.75F, 1.15F, 1.36F, 1F, -0.4F, 1.36F, 1F); // Chin ring
+		headModel[163].addShapeBox(-2F, -5F, -6F, 1, 1, 1, 0F, -0.75F, -0.28F, -1.326F, 0.2F, -0.14F, -1.325F, 0.2F, -0.14F, 0.9F, -0.75F, -0.28F, 0.9F, -0.75F, 0.8F, -0.992F, 0.2F, 0.62F, -1F, 0.2F, 0.62F, 0.9F, -0.75F, 0.8F, 0.9F); // Face plate, inner
 		headModel[163].setRotationPoint(0F, 0F, 0F);
 
-		headModel[164].addShapeBox(-5F, -3F, -5F, 1, 1, 1, 0F, -0.25F, -0.25F, -0.7F, 0F, -0.25F, -0.7F, 0F, -0.25F, 0.5F, -0.25F, -0.25F, 0.5F, -0.25F, -0.15F, -0.7F, 0F, -0.15F, -0.7F, 0F, -0.15F, 0.5F, -0.25F, -0.15F, 0.5F); // Cheek aerator
+		headModel[164].addShapeBox(-5F, -6F, -5F, 1, 1, 1, 0F, -0.8F, -0.53F, -0.607F, 2.75F, -1.27F, -0.238F, 2.75F, -1.27F, -0.3F, -0.8F, -0.53F, -0.3F, -0.8F, -0.27F, -0.563F, 2.75F, 0.53F, -0.181F, 2.75F, 0.53F, -0.3F, -0.8F, -0.27F, -0.3F); // Visor brow
 		headModel[164].setRotationPoint(0F, 0F, 0F);
 
-		headModel[165].addShapeBox(-5F, -3F, -5F, 1, 1, 1, 0F, -0.35F, -0.35F, -0.6F, -0.1F, -0.35F, -0.6F, -0.1F, -0.35F, -0.2F, -0.35F, -0.35F, -0.2F, -0.35F, -0.25F, -0.6F, -0.1F, -0.25F, -0.6F, -0.1F, -0.25F, -0.2F, -0.35F, -0.25F, -0.2F); // Cheek aerator tip
+		headModel[165].addShapeBox(-1F, -5F, -6F, 1, 1, 1, 0F, -0.2F, -0.14F, -1.325F, 0F, 0F, -1.356F, 0F, 0F, 0.9F, -0.2F, -0.14F, 0.9F, -0.2F, 0.62F, -1F, 0F, 0.55F, -1.015F, 0F, 0.55F, 0.9F, -0.2F, 0.62F, 0.9F); // Nose strip
 		headModel[165].setRotationPoint(0F, 0F, 0F);
 
-		headModel[166].addShapeBox(-1F, -2F, -6F, 1, 1, 1, 0F, -0.14F, -0.25F, -0.8F, 0.86F, -0.25F, -0.8F, 0.86F, -0.25F, 1F, -0.14F, -0.25F, 1F, -0.14F, 0F, -0.8F, 0.86F, 0F, -0.8F, 0.86F, 0F, 1F, -0.14F, 0F, 1F); // Chin
+		headModel[166].addShapeBox(-4F, -4F, -6F, 1, 1, 1, 0F, -0.25F, -1.7F, -1.357F, 2.2F, -0.52F, -1.156F, 2.2F, -0.52F, 1F, -0.25F, -1.7F, 1F, -1.3F, 3.36F, -1.039F, 2.2F, 3.36F, -0.849F, 2.2F, 3.36F, 1F, -1.3F, 3.36F, 1F); // Chin side
 		headModel[166].setRotationPoint(0F, 0F, 0F);
 
-		headModel[167].addShapeBox(-1F, -1F, -6F, 1, 1, 1, 0F, -0.16F, 0F, -0.88F, 0.84F, 0F, -0.88F, 0.84F, 0F, 1F, -0.16F, 0F, 1F, -0.16F, 0.3F, -0.88F, 0.84F, 0.3F, -0.88F, 0.84F, 0.3F, 1F, -0.16F, 0.3F, 1F); // Chin block
+		headModel[167].addShapeBox(-1F, -4F, -6F, 1, 1, 1, 0F, -0.2F, -0.52F, -1.156F, 0F, -0.45F, -1.162F, 0F, -0.45F, 1F, -0.2F, -0.52F, 1F, -0.2F, 3.36F, -0.849F, 0F, 3.36F, -0.849F, 0F, 3.36F, 1F, -0.2F, 3.36F, 1F); // Chin centre
 		headModel[167].setRotationPoint(0F, 0F, 0F);
 
-		headModel[168].addShapeBox(-1F, -1F, -6F, 1, 1, 1, 0F, -0.4F, -0.55F, -0.84F, 0.6F, -0.55F, -0.84F, 0.6F, -0.55F, 0F, -0.4F, -0.55F, 0F, -0.4F, -0.3F, -0.84F, 0.6F, -0.3F, -0.84F, 0.6F, -0.3F, 0F, -0.4F, -0.3F, 0F); // Chin block groove
+		headModel[168].addShapeBox(-4F, -4F, -6F, 8, 10, 1, 0F, -0.9F, -0.5F, -1.368F, -4.8F, -0.5F, -1.138F, -4.8F, -0.5F, 0.188F, -0.9F, -0.5F, 0.418F, -0.9F, -6.7F, -1.144F, -4.8F, -6.7F, -0.914F, -4.8F, -6.7F, -0.036F, -0.9F, -6.7F, 0.194F); // Fangs and mouth grid
 		headModel[168].setRotationPoint(0F, 0F, 0F);
 
-		headModel[169].addShapeBox(-5F, -6F, 4F, 1, 1, 1, 0F, -0.785F, -0.31F, -0.1F, 8.215F, -0.31F, -0.1F, 8.215F, -0.31F, -0.78F, -0.785F, -0.31F, -0.78F, -0.785F, 5F, -0.1F, 8.215F, 5F, -0.1F, 8.215F, 5F, -0.78F, -0.785F, 5F, -0.78F); // Rear
+		headModel[169].addShapeBox(-4F, -3F, -5F, 2, 3, 1, 0F, -0.4F, -0.2F, -0.362F, -1.1F, -0.2F, -0.312F, -1.1F, -0.2F, -0.638F, -0.4F, -0.2F, -0.588F, -0.4F, -2F, -0.298F, -1.1F, -2F, -0.248F, -1.1F, -2F, -0.702F, -0.4F, -2F, -0.652F); // Fangs and mouth grid
 		headModel[169].setRotationPoint(0F, 0F, 0F);
 
-		headModel[170].addShapeBox(-1F, -6F, 4F, 1, 1, 1, 0F, -0.5F, -0.31F, -0.1F, 0.5F, -0.31F, -0.1F, 0.5F, -0.31F, -0.6F, -0.5F, -0.31F, -0.6F, -0.5F, 0.81F, -0.1F, 0.5F, 0.81F, -0.1F, 0.5F, 0.81F, -0.6F, -0.5F, 0.81F, -0.6F); // Rear centre
+		headModel[170].addShapeBox(-1F, -4F, -5F, 3, 2, 1, 0F, -0.2F, -0.45F, -0.142F, -2F, -0.45F, -0.142F, -2F, -0.45F, -0.808F, -0.2F, -0.45F, -0.808F, -0.2F, -0.9F, -0.09F, -2F, -0.9F, -0.09F, -2F, -0.9F, -0.86F, -0.2F, -0.9F, -0.86F); // Mouth grid
 		headModel[170].setRotationPoint(0F, 0F, 0F);
 
-		headModel[171].addShapeBox(-1F, -2F, 4F, 1, 1, 1, 0F, -0.5F, -0.41F, -0.1F, 0.5F, -0.41F, -0.1F, 0.5F, -0.41F, -0.6F, -0.5F, -0.41F, -0.6F, -0.5F, 1F, -0.1F, 0.5F, 1F, -0.1F, 0.5F, 1F, -0.6F, -0.5F, 1F, -0.6F); // Rear centre
+		headModel[171].addShapeBox(-5F, -6F, -5F, 1, 1, 1, 0F, -0.785F, -0.6F, -0.72F, 0.4F, -0.6F, -0.72F, 0.4F, -0.6F, -0.1F, -0.785F, -0.6F, -0.1F, -0.785F, 3.05F, -0.72F, 0.4F, 3.05F, -0.72F, 0.4F, 3.05F, -0.1F, -0.785F, 3.05F, -0.1F); // Cheek edge
 		headModel[171].setRotationPoint(0F, 0F, 0F);
 
-		headModel[172].addShapeBox(4F, -5F, -1F, 1, 1, 1, 0F, -0.3F, -0.65F, -0.75F, -0.32F, -0.65F, -0.75F, -0.32F, -0.65F, -0.05F, -0.3F, -0.65F, -0.05F, -0.3F, 0.45F, -0.75F, -0.32F, 0.45F, -0.75F, -0.32F, 0.45F, -0.05F, -0.3F, 0.45F, -0.05F); // Left ear cap block
+		headModel[172].addShapeBox(-5F, -3F, -5F, 1, 1, 1, 0F, -0.35F, -0.25F, -0.7F, 0.05F, -0.25F, -0.7F, 0.05F, -0.25F, 0.5F, -0.35F, -0.25F, 0.5F, -0.35F, -0.15F, -0.7F, 0.05F, -0.15F, -0.7F, 0.05F, -0.15F, 0.5F, -0.35F, -0.15F, 0.5F); // Cheek aerator
 		headModel[172].setRotationPoint(0F, 0F, 0F);
 
-		headModel[173].addShapeBox(4F, -5F, 0F, 1, 1, 1, 0F, -0.3F, -0.65F, -0.05F, -0.32F, -0.65F, -0.05F, -0.32F, -0.65F, -0.75F, -0.3F, -0.65F, -0.75F, -0.3F, 0.45F, -0.05F, -0.32F, 0.45F, -0.05F, -0.32F, 0.45F, -0.75F, -0.3F, 0.45F, -0.75F); // Left ear cap block
+		headModel[173].addShapeBox(-5F, -3F, -5F, 1, 1, 1, 0F, -0.45F, -0.35F, -0.64F, -0.05F, -0.35F, -0.64F, -0.05F, -0.35F, -0.2F, -0.45F, -0.35F, -0.2F, -0.45F, -0.25F, -0.64F, -0.05F, -0.25F, -0.64F, -0.05F, -0.25F, -0.2F, -0.45F, -0.25F, -0.2F); // Cheek aerator tip
 		headModel[173].setRotationPoint(0F, 0F, 0F);
 
-		headModel[174].addShapeBox(4F, -5F, 0F, 1, 1, 1, 0F, -0.3F, -0.65F, -0.35F, -0.32F, -0.65F, -0.35F, -0.32F, -0.65F, -0.45F, -0.3F, -0.65F, -0.45F, -0.3F, 0.45F, -0.35F, -0.32F, 0.45F, -0.35F, -0.32F, 0.45F, -0.45F, -0.3F, 0.45F, -0.45F); // Left ear cap block
+		headModel[174].addShapeBox(-1F, -1F, -6F, 1, 1, 1, 0F, 0F, -0.2F, -0.8F, 1F, -0.2F, -0.8F, 1F, -0.2F, 1F, 0F, -0.2F, 1F, 0F, 0.34F, -0.8F, 1F, 0.34F, -0.8F, 1F, 0.34F, 1F, 0F, 0.34F, 1F); // Chin block recess
 		headModel[174].setRotationPoint(0F, 0F, 0F);
 
-		headModel[175].addShapeBox(-5F, -7F, -1F, 1, 1, 1, 0F, -0.2F, -0.46F, -0.75F, 0.2F, -0.46F, -0.75F, 0.2F, -0.46F, 0.25F, -0.2F, -0.46F, 0.25F, -0.2F, -0.29F, -0.5F, 0.2F, -0.29F, -0.5F, 0.2F, -0.29F, 0.5F, -0.2F, -0.29F, 0.5F); // Rangefinder
+		headModel[175].addShapeBox(-1F, -1F, -6F, 1, 1, 1, 0F, -0.2F, -0.28F, -0.7F, 0.8F, -0.28F, -0.7F, 0.8F, -0.28F, 1F, -0.2F, -0.28F, 1F, -0.2F, 0.4F, -0.7F, 0.8F, 0.4F, -0.7F, 0.8F, 0.4F, 1F, -0.2F, 0.4F, 1F); // Chin block
 		headModel[175].setRotationPoint(0F, 0F, 0F);
 
-		headModel[176].addShapeBox(-5F, -7F, -1F, 1, 1, 1, 0F, -0.2F, -0.71F, -0.5F, 0.2F, -0.71F, -0.5F, 0.2F, -0.71F, 0.5F, -0.2F, -0.71F, 0.5F, -0.2F, 0.06F, -0.5F, 0.2F, 0.06F, -0.5F, 0.2F, 0.06F, 0.5F, -0.2F, 0.06F, 0.5F); // Rangefinder
+		headModel[176].addShapeBox(-1F, -1F, -6F, 1, 1, 1, 0F, -0.44F, -0.45F, -0.67F, 0.56F, -0.45F, -0.67F, 0.56F, -0.45F, -0.2F, -0.44F, -0.45F, -0.2F, -0.44F, -0.4F, -0.67F, 0.56F, -0.4F, -0.67F, 0.56F, -0.4F, -0.2F, -0.44F, -0.4F, -0.2F); // Chin block groove
 		headModel[176].setRotationPoint(0F, 0F, 0F);
 
-		headModel[177].addShapeBox(-5F, -6F, -1F, 1, 1, 1, 0F, -0.2F, -0.06F, -0.5F, 0.2F, -0.06F, -0.5F, 0.2F, -0.06F, 0.5F, -0.2F, -0.06F, 0.5F, -0.2F, -0.69F, -0.75F, 0.2F, -0.69F, -0.75F, 0.2F, -0.69F, 0.25F, -0.2F, -0.69F, 0.25F); // Rangefinder
+		headModel[177].addShapeBox(-5F, -6F, 4F, 1, 1, 1, 0F, -0.785F, -0.31F, -0.1F, 8.215F, -0.31F, -0.1F, 8.215F, -0.31F, -0.78F, -0.785F, -0.31F, -0.78F, -0.785F, 5F, -0.1F, 8.215F, 5F, -0.1F, 8.215F, 5F, -0.78F, -0.785F, 5F, -0.78F); // Rear
 		headModel[177].setRotationPoint(0F, 0F, 0F);
 
-		headModel[178].addShapeBox(-5F, -12F, -1F, 1, 1, 1, 0F, -0.2F, -0.21F, -0.9F, -0.6F, -0.21F, -0.9F, -0.6F, -0.21F, 0.1F, -0.2F, -0.21F, 0.1F, -0.2F, 4.46F, -0.9F, -0.6F, 4.46F, -0.9F, -0.6F, 4.46F, 0.1F, -0.2F, 4.46F, 0.1F); // Rangefinder
+		headModel[178].addShapeBox(-1F, -6F, 4F, 1, 1, 1, 0F, -0.5F, -0.31F, -0.1F, 0.5F, -0.31F, -0.1F, 0.5F, -0.31F, -0.6F, -0.5F, -0.31F, -0.6F, -0.5F, 0.81F, -0.1F, 0.5F, 0.81F, -0.1F, 0.5F, 0.81F, -0.6F, -0.5F, 0.81F, -0.6F); // Rear centre
 		headModel[178].setRotationPoint(0F, 0F, 0F);
 
-		headModel[179].addShapeBox(-6F, -13F, -1F, 1, 1, 1, 0F, -0.75F, -0.71F, -0.6F, 1.75F, -0.71F, -0.6F, 1.75F, -0.71F, 0.4F, -0.75F, -0.71F, 0.4F, -0.75F, -0.04F, -0.6F, 1.75F, -0.04F, -0.6F, 1.75F, -0.04F, 0.4F, -0.75F, -0.04F, 0.4F); // Rangefinder
+		headModel[179].addShapeBox(-1F, -2F, 4F, 1, 1, 1, 0F, -0.5F, -0.41F, -0.1F, 0.5F, -0.41F, -0.1F, 0.5F, -0.41F, -0.6F, -0.5F, -0.41F, -0.6F, -0.5F, 1F, -0.1F, 0.5F, 1F, -0.1F, 0.5F, 1F, -0.6F, -0.5F, 1F, -0.6F); // Rear centre
 		headModel[179].setRotationPoint(0F, 0F, 0F);
 
-		headModel[180].addShapeBox(-6F, -13F, -1F, 1, 1, 1, 0F, -0.95F, -0.96F, -0.6F, 0.95F, -0.96F, -0.6F, 0.95F, -0.96F, 0.4F, -0.95F, -0.96F, 0.4F, -1.2F, 0.21F, -0.6F, 0.7F, 0.21F, -0.6F, 0.7F, 0.21F, 0.4F, -1.2F, 0.21F, 0.4F); // Rangefinder
+		headModel[180].addShapeBox(4F, -5F, -1F, 1, 1, 1, 0F, -0.3F, -0.65F, -0.75F, -0.32F, -0.65F, -0.75F, -0.32F, -0.65F, -0.05F, -0.3F, -0.65F, -0.05F, -0.3F, 0.45F, -0.75F, -0.32F, 0.45F, -0.75F, -0.32F, 0.45F, -0.05F, -0.3F, 0.45F, -0.05F); // Left ear cap block
 		headModel[180].setRotationPoint(0F, 0F, 0F);
 
-		headModel[181].addShapeBox(-6F, -13F, -1F, 1, 1, 1, 0F, -0.85F, -0.51F, -0.6F, 0.5F, -0.51F, -0.6F, 0.5F, -0.51F, 0.4F, -0.85F, -0.51F, 0.4F, -0.75F, -0.29F, -0.6F, 1.75F, -0.29F, -0.6F, 1.75F, -0.29F, 0.4F, -0.75F, -0.29F, 0.4F); // Rangefinder
+		headModel[181].addShapeBox(4F, -5F, 0F, 1, 1, 1, 0F, -0.3F, -0.65F, -0.05F, -0.32F, -0.65F, -0.05F, -0.32F, -0.65F, -0.75F, -0.3F, -0.65F, -0.75F, -0.3F, 0.45F, -0.05F, -0.32F, 0.45F, -0.05F, -0.32F, 0.45F, -0.75F, -0.3F, 0.45F, -0.75F); // Left ear cap block
 		headModel[181].setRotationPoint(0F, 0F, 0F);
+
+		headModel[182].addShapeBox(4F, -5F, 0F, 1, 1, 1, 0F, -0.3F, -0.65F, -0.35F, -0.32F, -0.65F, -0.35F, -0.32F, -0.65F, -0.45F, -0.3F, -0.65F, -0.45F, -0.3F, 0.45F, -0.35F, -0.32F, 0.45F, -0.35F, -0.32F, 0.45F, -0.45F, -0.3F, 0.45F, -0.45F); // Left ear cap block
+		headModel[182].setRotationPoint(0F, 0F, 0F);
+
+		headModel[183].addShapeBox(-5F, -7F, -1F, 1, 1, 1, 0F, -0.2F, -0.46F, -0.75F, 0.2F, -0.46F, -0.75F, 0.2F, -0.46F, 0.25F, -0.2F, -0.46F, 0.25F, -0.2F, -0.29F, -0.5F, 0.2F, -0.29F, -0.5F, 0.2F, -0.29F, 0.5F, -0.2F, -0.29F, 0.5F); // Rangefinder
+		headModel[183].setRotationPoint(0F, 0F, 0F);
+
+		headModel[184].addShapeBox(-5F, -7F, -1F, 1, 1, 1, 0F, -0.2F, -0.71F, -0.5F, 0.2F, -0.71F, -0.5F, 0.2F, -0.71F, 0.5F, -0.2F, -0.71F, 0.5F, -0.2F, 0.06F, -0.5F, 0.2F, 0.06F, -0.5F, 0.2F, 0.06F, 0.5F, -0.2F, 0.06F, 0.5F); // Rangefinder
+		headModel[184].setRotationPoint(0F, 0F, 0F);
+
+		headModel[185].addShapeBox(-5F, -6F, -1F, 1, 1, 1, 0F, -0.2F, -0.06F, -0.5F, 0.2F, -0.06F, -0.5F, 0.2F, -0.06F, 0.5F, -0.2F, -0.06F, 0.5F, -0.2F, -0.69F, -0.75F, 0.2F, -0.69F, -0.75F, 0.2F, -0.69F, 0.25F, -0.2F, -0.69F, 0.25F); // Rangefinder
+		headModel[185].setRotationPoint(0F, 0F, 0F);
+
+		headModel[186].addShapeBox(-5F, -12F, -1F, 1, 1, 1, 0F, -0.2F, -0.21F, -0.9F, -0.6F, -0.21F, -0.9F, -0.6F, -0.21F, 0.1F, -0.2F, -0.21F, 0.1F, -0.2F, 4.46F, -0.9F, -0.6F, 4.46F, -0.9F, -0.6F, 4.46F, 0.1F, -0.2F, 4.46F, 0.1F); // Rangefinder
+		headModel[186].setRotationPoint(0F, 0F, 0F);
+
+		headModel[187].addShapeBox(-6F, -13F, -1F, 1, 1, 1, 0F, -0.75F, -0.71F, -0.6F, 1.75F, -0.71F, -0.6F, 1.75F, -0.71F, 0.4F, -0.75F, -0.71F, 0.4F, -0.75F, -0.04F, -0.6F, 1.75F, -0.04F, -0.6F, 1.75F, -0.04F, 0.4F, -0.75F, -0.04F, 0.4F); // Rangefinder
+		headModel[187].setRotationPoint(0F, 0F, 0F);
+
+		headModel[188].addShapeBox(-6F, -13F, -1F, 1, 1, 1, 0F, -0.95F, -0.96F, -0.6F, 0.95F, -0.96F, -0.6F, 0.95F, -0.96F, 0.4F, -0.95F, -0.96F, 0.4F, -1.2F, 0.21F, -0.6F, 0.7F, 0.21F, -0.6F, 0.7F, 0.21F, 0.4F, -1.2F, 0.21F, 0.4F); // Rangefinder
+		headModel[188].setRotationPoint(0F, 0F, 0F);
+
+		headModel[189].addShapeBox(-6F, -13F, -1F, 1, 1, 1, 0F, -0.85F, -0.51F, -0.6F, 0.5F, -0.51F, -0.6F, 0.5F, -0.51F, 0.4F, -0.85F, -0.51F, 0.4F, -0.75F, -0.29F, -0.6F, 1.75F, -0.29F, -0.6F, 1.75F, -0.29F, 0.4F, -0.75F, -0.29F, 0.4F); // Rangefinder
+		headModel[189].setRotationPoint(0F, 0F, 0F);
 	}
 }
