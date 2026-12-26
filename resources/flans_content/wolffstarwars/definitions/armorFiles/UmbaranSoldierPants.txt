@@ -1,0 +1,20 @@
+// Identity
+Name Umbaran Soldier Pants
+ShortName umbaranSoldierPants
+
+// Item and rendering
+Icon umbaransoldierpants
+Colour 255 255 255
+ArmourTexture umbaransoldierlegs
+Model wolffstarwars.UmbaranSoldierPants
+
+// Protection
+Type Pants
+Defence 0.12
+BulletDefence 0.14
+PenetrationResistance 1.24
+ArmorPoints 4
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

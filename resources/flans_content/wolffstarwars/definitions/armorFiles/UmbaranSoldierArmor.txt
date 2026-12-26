@@ -1,0 +1,20 @@
+// Identity
+Name Umbaran Soldier Armor
+ShortName umbaranSoldierArmor
+
+// Item and rendering
+Icon umbaransoldierarmor
+Colour 255 255 255
+ArmourTexture umbaransoldierchestplate
+Model wolffstarwars.UmbaranSoldierChestplate
+
+// Protection
+Type Body
+Defence 0.16
+BulletDefence 0.19
+PenetrationResistance 1.90
+ArmorPoints 6
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

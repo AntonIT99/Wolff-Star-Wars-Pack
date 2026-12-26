@@ -1,0 +1,17 @@
+// Identity
+Name Umbaran Soldier Boots
+ShortName umbaranSoldierBoots
+
+// Item and rendering
+Icon umbaransoldierboots
+Colour 255 255 255
+ArmourTexture umbaransoldierboots
+Model wolffstarwars.UmbaranSoldierBoots
+
+// Protection
+Type Boots
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 0.67
+ArmorPoints 2
+Toughness 1

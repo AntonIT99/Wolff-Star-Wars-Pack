@@ -1,0 +1,21 @@
+// Identity
+Name Umbaran Soldier Helmet
+ShortName umbaranSoldierHelmet
+
+// Item and rendering
+Icon umbaransoldierhelmet
+Colour 255 255 255
+ArmourTexture umbaransoldierhelmet
+Model wolffstarwars.UmbaranSoldierHelmet
+TranslucentRendering True
+
+// Protection
+Type Helmet
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 1.90
+ArmorPoints 2
+Toughness 1
+
+// Effects
+SmokeProtection True
