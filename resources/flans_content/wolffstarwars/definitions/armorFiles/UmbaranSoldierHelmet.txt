@@ -8,6 +8,7 @@ Colour 255 255 255
 ArmourTexture umbaransoldierhelmet
 Model wolffstarwars.UmbaranSoldierHelmet
 TranslucentRendering True
+Overlay umbaransoldierhelmet
 
 // Protection
 Type Helmet
