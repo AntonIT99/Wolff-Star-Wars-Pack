@@ -1,0 +1,17 @@
+// Identity
+Name Old Republic Trooper Boots
+ShortName oldRepublicTrooperBoots
+
+// Item and rendering
+Icon oldrepublictrooperboots
+Colour 255 255 255
+ArmourTexture oldrepublictrooperboots
+Model wolffstarwars.OldRepublicTrooperBoots
+
+// Protection
+Type Boots
+Defence 0.06
+BulletDefence 0.07
+PenetrationResistance 0.67
+ArmorPoints 2
+Toughness 1

@@ -1,0 +1,15 @@
+// Identity
+Name Old Republic Trooper
+ShortName WolffStarWars_OldRepublicTrooper
+Description Old Republic Trooper with matching armor and a combat loadout.
+
+// Armour
+Hat oldRepublicTrooperHelmet
+Chest oldRepublicTrooperArmor
+Legs oldRepublicTrooperPants
+Shoes oldRepublicTrooperBoots
+
+// Items
+AddItem blasterDC-15A
+AddItem ThermalDetonator
+AddItem Dc15Ammo 4

@@ -1,0 +1,20 @@
+// Identity
+Name Old Republic Trooper Armor
+ShortName oldRepublicTrooperArmor
+
+// Item and rendering
+Icon oldrepublictrooperarmor
+Colour 255 255 255
+ArmourTexture oldrepublictrooperchestplate
+Model wolffstarwars.OldRepublicTrooperChestplate
+
+// Protection
+Type Body
+Defence 0.16
+BulletDefence 0.19
+PenetrationResistance 1.90
+ArmorPoints 6
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98

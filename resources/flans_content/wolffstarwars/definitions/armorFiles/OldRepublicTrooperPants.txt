@@ -1,0 +1,20 @@
+// Identity
+Name Old Republic Trooper Pants
+ShortName oldRepublicTrooperPants
+
+// Item and rendering
+Icon oldrepublictrooperpants
+Colour 255 255 255
+ArmourTexture oldrepublictrooperlegs
+Model wolffstarwars.OldRepublicTrooperPants
+
+// Protection
+Type Pants
+Defence 0.12
+BulletDefence 0.14
+PenetrationResistance 1.24
+ArmorPoints 4
+Toughness 1
+
+// Movement
+MoveSpeedModifier 0.98
